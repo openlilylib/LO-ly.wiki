@@ -1,3 +1,5 @@
+The features described here are still in development state. They are not yet available in a release.
+
 # Insert as separate images
 If the snippet contains multiple lines, OLy can insert each of them as a separate image. 
 
@@ -16,4 +18,11 @@ To edit such a multi-image snippet, just select *one* of its images and click th
 Multi-image objects have a timestamp (date and time) indicating when the Ly file was compiled. Images with the same timestamp are assumed to belong to the same object. 
 
 Attention, there is a trap: If you copy an image from a multi-image object, it still has the same timestamp as the "original". When you edit and compile it, only the "original" image that you copied will remain, the other images that belong to the original object will disappear. Don't worry: The "copy" you just compiled now has a new timestamp. You can now re-compile the remaining image from the "original" object to get the missing images back. Now both object are complete again. 
+
+# Include template in OLy object
+It's now posible to include a template inside the OLy object (the config dialogue offers you a checkbox to switch on this feature).
+
+If you send your document to someone else, now you don't have to worry about missing templates.
+
+To save an included template as `*.ly` file again, click the "Edit" button at the template section of the OLy Editor window. The template editor opens and shows the content of the template. Here you can modify it and save it under the default name or a new name. 
 
