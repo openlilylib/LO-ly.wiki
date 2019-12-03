@@ -57,7 +57,7 @@ Those values can "switch" sections of code on or off. For example, any code betw
 
 Likewise, code between the tags `%{OOoLilyPondOption3False%}` and `%{OOoLilyPondEnd%}` will stay visible to LilyPond if *Option 3* is `##f` and will be commented out if *Option 3* is `##t`.
 
-You can use both those pairs of tags in a template, but only once. 
+You can use both those pairs of tags in a template, but none of them can be used multiple times. 
 
 Here is an example from a [demo template](https://raw.githubusercontent.com/openlilylib/LO-ly/Multiple_images/extension/templates/2.12/Option%20CheckBox%20Demo.ly). When *Option 3* is set to `##t`, this is what will be passed to LilyPond:
 
@@ -91,4 +91,6 @@ A similar mechanism is used for providing a default value in the template:
 
 <pre id="document">% <b>%{OOoLilyPondOption3Value%}</b>##t<b>%{OOoLilyPondEnd%}</b></pre>
 
-A word on backwards compatibility: 
+A word on backwards compatibility: Can templates that contain those new tags be used with older OLy versions? Short answer: It depends. 
+
+Versions up to 0.5.12 don't know those new tags. They will ignore the tag pairs as well as the code enclosed by them. This will only be a problem if both tag pairs (...True and ...False) for a checkbox are in use and may not both be omitted at the same time. 
