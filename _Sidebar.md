@@ -22,7 +22,7 @@
     - [Include statement(s)](https://github.com/openlilylib/LO-ly/wiki/Config#include-statements)
     - [Language file path](https://github.com/openlilylib/LO-ly/wiki/Config#language-file-path)
     - [Template path](https://github.com/openlilylib/LO-ly/wiki/Config#template-path)
-    - [Ext. PDF to SVG conv.](https://github.com/openlilylib/LO-ly/wiki/Config#external-pdf-to-svg-conversion-command)
+    - [External PDF to SVG conversion](https://github.com/openlilylib/LO-ly/wiki/Config#external-pdf-to-svg-conversion-command)
     - [LilyPond Executable](https://github.com/openlilylib/LO-ly/wiki/Config#lilypond-executable)
     - [Ignore messages from LilyPond](https://github.com/openlilylib/LO-ly/wiki/Config#ignore-messages-from-lilypond)
 + [Format](https://github.com/openlilylib/LO-ly/wiki/Config#format)
