@@ -23,7 +23,7 @@ To edit such a multi-image snippet, just select *one* of its images and click th
 
 Multi-image objects have a timestamp (date and time) indicating when the Ly file was compiled. Images with the same timestamp are assumed to belong to the same object. 
 
-Attention, there is a trap: If you copy an image from a multi-image object, it still has the same timestamp as the "original". When you edit and compile it, only the "original" image that you copied will remain, the other images that belong to the original object will disappear. Don't worry: The "copy" you just compiled now has a new timestamp. You can now re-compile the remaining image from the "original" object to get the missing images back. Now both object are complete again. 
+Attention, there is a trap: If you copy an image from a multi-image object, it still has the same timestamp as the "original". When you edit and compile it, only the "original" image that you copied will remain, the other images that belong to the original object will disappear. Don't worry: The "copy" you just compiled now has a new timestamp. You can now re-compile the remaining image from the "original" object to get the missing images back. Now both objects are complete again. 
 
 ## Include template in OLy object
 It's now posible to include a template inside the OLy object (the config dialogue offers you a checkbox to switch on this feature).
@@ -36,7 +36,11 @@ To save an included template as `*.ly` file again, click the "Edit" button at th
 Besides the "OLy" button, there is a new "Batch" button. Currently, it iterates through all OLy objects in the document and recompiles them. In the future, there (hopefully) will be a window that offers further options and of course some buttons to launch or abort batch processing.
 
 ## Input fields auto-change to checkboxes
-The four input fields _Line Width_, _Staff Size_, _Custom 1_ and _Custom 2_ will change from text input fields to checkboxes if they are filled with a boolean value (`##t` or `##f`) AND if the current template intends to use a boolean value there. 
+The four input fields _Line Width_, _Staff Size_, _Custom 1_ and _Custom 2_ will change from text input fields to checkboxes if they are filled with a boolean value (`##t` or `##f`) AND if the current template intends to use a boolean value there. This can be helpful for usages like
+
+`ragged-right = %{OOoLilyPondCustom2%}##t%{OOoLilyPondEnd%}`
+
+As setting the staff size in LilyPond requires a scheme command, the *Staff Size* field uses scheme block comments `#!` and `!#`. Therefore, when turned into a checkbox, it also produces the scheme versions of boolean values: `#t` and `#f`.
 
 ## Customizing captions for input fields
 The captions of the four input fields can be customized inside the template using the new `OOoLilyPond...Label` command. For example, to change the "Custom 1" caption into "Transpose:", put the following line into the template code: 
@@ -45,3 +49,34 @@ The captions of the four input fields can be customized inside the template usin
 
 * The comment sign `%` at the beginning of the line is necessary because otherwise the `Transpose:` string would be "visible" to LilyPond and certainly cause a compilation error. 
 * `OOoLilyPond` tags cannot be nested, so the above `OOoLilyPond...Label` command cannot be used inside another tag pair, e.g. the `OOoLilyPondCode` section.
+
+## "Option" checkboxes
+
+In addition to the input fields, there are four checkboxes that produce the boolean values `##t` or `##f`.
+Those values can "switch" sections of code on or off. For example, any code between the two tags `%{OOoLilyPondOption3True%}` and `%{OOoLilyPondEnd%}` will stay visible to LilyPond if *Option 3* is `##t`. It will be commented out using block comments `%{` and `%}` if *Option 3* is `##f`. Therefore it may not contain any further block comment signs.
+
+Likewise, code between the tags `%{OOoLilyPondOption3False%}` and `%{OOoLilyPondEnd%}` will stay visible to LilyPond if *Option 3* is `##f` and will be commented out if *Option 3* is `##t`.
+
+You can use both those pairs of tags in a template, but only once. 
+
+Here is an example from a [demo template](https://raw.githubusercontent.com/openlilylib/LO-ly/Multiple_images/extension/templates/2.12/Option%20CheckBox%20Demo.ly). When *Option 3* is set to `##t`, this is what will be passed to LilyPond:
+
+
+<pre id="document"><b>\layout {
+  \context {
+    \Staff</b>
+<span class="lilypond-comment comment">    %{OOoLilyPond<u>Option3False</u>%}</span><span class="lilypond-keyword keyword"><b>%{ </b>\remove</span> <span class="lilypond-string string">"Time_signature_engraver"<b> %}</b></span><span class="lilypond-comment comment">%{OOoLilyPondEnd%}</span><span class="lilypond-comment comment">
+    %{OOoLilyPond<u>Option3True</u>%}</span><span class="lilypond-keyword keyword"><b>\numericTimeSignature</b></span><span class="lilypond-comment comment">%{OOoLilyPondEnd%}</span>
+<b>  }
+}</b></pre>
+
+With *Option 3* set to `##f`, you will get
+
+<pre id="document"><b>
+\layout {
+  \context {
+    \Staff</b>
+<span class="lilypond-comment comment">    %{OOoLilyPond<u>Option3False</u>%}</span><b><span class="lilypond-keyword keyword">\remove</span> <span class="lilypond-string string">"Time_signature_engraver"</span></b><span class="lilypond-comment comment">%{OOoLilyPondEnd%}</span>
+<span class="lilypond-comment comment">    %{OOoLilyPond<u>Option3True</u>%}</span><span class="lilypond-keyword keyword"><b>%{ </b>\numericTimeSignature<b> %}</b></span><span class="lilypond-comment comment">%{OOoLilyPondEnd%}</span><b>
+  }
+}</b></pre>
