@@ -80,3 +80,15 @@ With *Option 3* set to `##f`, you will get
 <span class="lilypond-comment comment">    %{OOoLilyPond<u>Option3True</u>%}</span><span class="lilypond-keyword keyword"><b>%{ </b>\numericTimeSignature<b> %}</b></span><span class="lilypond-comment comment">%{OOoLilyPondEnd%}</span><b>
   }
 }</b></pre>
+
+The captions for option checkboxes can be customized as described above:
+
+<pre id="document">% <b>%{OOoLilyPondOption3Label%}</b>Time sig.<b>%{OOoLilyPondEnd%}</b></pre>
+
+Again, don't forget the comment sign `%` at the beginning of the line. 
+
+A similar mechanism is used for providing a default value in the template:
+
+<pre id="document">% <b>%{OOoLilyPondOption3Value%}</b>##t<b>%{OOoLilyPondEnd%}</b></pre>
+
+A word on backwards compatibility: 
