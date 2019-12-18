@@ -53,7 +53,7 @@ The captions of the four input fields can be customized inside the template usin
 ## "Option" checkboxes
 
 In addition to the input fields, there are four checkboxes that produce the boolean values `##t` or `##f`.
-Those values can "switch" sections of code on or off. For example, any code between the two tags `%{OOoLilyPondOption3True%}` and `%{OOoLilyPondEnd%}` will stay visible to LilyPond if *Option 3* is `##t`. It will be commented out using block comments `%{` and `%}` if *Option 3* is `##f`. Therefore it may not contain any further block comment signs.
+Those values can "switch" sections of code on or off. For example, any code between the two tags `%{OOoLilyPondOption3True%}` and `%{OOoLilyPondEnd%}` will stay visible to LilyPond if *Option 3* is `##t`. It will be commented out using block comments `%{` and `%}` if *Option 3* is `##f`. Therefore it must not contain any further block comment signs.
 
 Likewise, code between the tags `%{OOoLilyPondOption3False%}` and `%{OOoLilyPondEnd%}` will stay visible to LilyPond if *Option 3* is `##f` and will be commented out if *Option 3* is `##t`.
 
@@ -93,4 +93,4 @@ A similar mechanism is used for providing a default value in the template:
 
 A word on backwards compatibility: Can templates that contain those new tags be used with older OLy versions? Short answer: It depends. 
 
-Versions up to 0.5.12 don't know those new tags. They will ignore the tag pairs as well as the code enclosed by them. This will only be a problem if both tag pairs (...True and ...False) for a checkbox are in use and may not both be omitted at the same time. 
+Versions up to 0.5.12 don't know those new tags. They will ignore the tag pairs as well as the code enclosed by them. This will only be a problem if both tag pairs (...True and ...False) for a checkbox are in use and must not both be omitted at the same time. 
