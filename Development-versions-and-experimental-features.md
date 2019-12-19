@@ -21,9 +21,14 @@ The contents of the Editor fields (code, staff size, line width etc.) is stored 
 
 To edit such a multi-image snippet, just select *one* of its images and click the OLy button, perform your changes and click the LilyPond button as usual. After compiling, OLy will detect all images belonging to the snippet (except for the one you selected) and erase them (as well as the line breaks between them). After that, the newly created images are inserted at the cursor position. 
 
+How can OLy recognize which images belong to the same snippet?
 Multi-image objects have a timestamp (date and time) indicating when the Ly file was compiled. Images with the same timestamp are assumed to belong to the same object. 
 
 Attention, there is a trap: If you copy an image from a multi-image object, it still has the same timestamp as the "original". When you edit and compile it, only the "original" image that you copied will remain, the other images that belong to the original object will disappear. Don't worry: The "copy" you just compiled now has a new timestamp. You can now re-compile the remaining image from the "original" object to get the missing images back. Now both objects are complete again. 
+
+To avoid this problem, you can uncheck the _"insert as separate images"_ checkbox before compiling the "copy" for the first time. Afterwards, you can re-open and re-compile it using the _"insert as separate images"_ option again.
+
+Alternatively, if you want to create a new snippet based on an existing one, you can copy its _code_ from the OLy editor window into the clipboard. Now create a new OLy object and insert the code from the clipboard.
 
 ## Include template in OLy object
 It's now posible to include a template inside the OLy object (the config dialogue offers you a checkbox to switch on this feature).
