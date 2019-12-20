@@ -37,8 +37,14 @@ If you send your document to someone else, now you don't have to worry about mis
 
 To save an included template as `*.ly` file again, click the "Edit" button at the template section of the OLy Editor window. The template editor opens and shows the content of the template. Here you can modify it and save it under the default name or a new name. 
 
+Below the "Template" field, OLy will now indicate if the template is found in a location other than the template folder, i.e. a subfolder or the containing LO document's folder or included in the OLy object. There is also a hint if no template with the given name is found.
+
+You can now directly type in a template's name. This also works with templates in subfolders or the LO document's folder.
+
 ## Batch button
 Besides the "OLy" button, there is a new "Batch" button. Currently, it iterates through all OLy objects in the document and recompiles them. In the future, there (hopefully) will be a window that offers further options and of course some buttons to launch or abort batch processing.
+
+Regarding multi-image objects (using the "insert as separate images" option), only one of the corresponding images (the one with the lowest image number) is selected and recompiled. During this process, all other images belonging to the same object will be erased and the compilation process will produce new images (see above).
 
 ## Input fields auto-change to checkboxes
 The four input fields _Line Width_, _Staff Size_, _Custom 1_ and _Custom 2_ will change from text input fields to checkboxes if they are filled with a boolean value (`##t` or `##f`) AND if the current template intends to use a boolean value there. This can be helpful for usages like
