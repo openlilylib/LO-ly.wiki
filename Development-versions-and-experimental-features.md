@@ -1,5 +1,7 @@
 # Development versions and experimental features
 
+[OOoLilyPond 0.5.12-03alpha](https://github.com/openlilylib/LO-ly/releases/download/0.5.12-03alpha/OOoLilyPond-0.5.12-03alpha.oxt)
+
 The features described here are still in development state. They are not yet available in a regular release.
 
 Development versions can still be full of bugs.  ;-)
@@ -30,6 +32,10 @@ To avoid this problem, you can uncheck the _"insert as separate images"_ checkbo
 
 Alternatively, if you want to create a new snippet based on an existing one, you can copy its _code_ from the OLy editor window into the clipboard. Now create a new OLy object and insert the code from the clipboard.
 
+ToDo: 
+
+* Find a better name for this feature? "System-by-system" as in lyLuaTEX?
+
 ## Include template in OLy object
 It's now posible to include a template inside the OLy object (the config dialogue offers you a checkbox to switch on this feature).
 
@@ -42,9 +48,19 @@ Below the "Template" field, OLy will now indicate if the template is found in a 
 You can now directly type in a template's name. This also works with templates in subfolders or the LO document's folder.
 
 ## Batch button
-Besides the "OLy" button, there is a new "Batch" button. Currently, it iterates through all OLy objects in the document and recompiles them. In the future, there (hopefully) will be a window that offers further options and of course some buttons to launch or abort batch processing.
+Besides the "OLy" button, there is a new "Batch" button. 
+It opens a new dialogue that lets you specify search-and-replace expressions. Objects that meet the search criteria will automatically be recompiled. Choosing "no condition" will iterate through all OLy objects in the document.
+
+Hint: In the _Code_ field, it's also possible to search for comments, e.g. `% first movement` or `% use smaller staff size` etc.
 
 Regarding multi-image objects (using the "insert as separate images" option), only one of the corresponding images (the one with the lowest image number) is selected and recompiled. During this process, all other images belonging to the same object will be erased and the compilation process will produce new images (see above).
+
+The Batch button is only available in Writer documents.
+
+ToDo:
+
+* Are two search rules enough or do we need a third rule for the batch window?
+* During batch processing, there is no query if the user wants to save an included template. It might be lost when recompiling without including the template. What "intended behavior" would be suitable?
 
 ## Input fields auto-change to checkboxes
 The four input fields _Line Width_, _Staff Size_, _Custom 1_ and _Custom 2_ will change from text input fields to checkboxes if they are filled with a boolean value (`##t` or `##f`) AND if the current template intends to use a boolean value there. This can be helpful for usages like
