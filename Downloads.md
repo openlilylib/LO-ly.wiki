@@ -24,6 +24,7 @@ All downloads including release notes can also be found on the [Release page](ht
 
 ### Development
 
+* [OOoLilyPond 0.5.12-03alpha](https://github.com/openlilylib/LO-ly/releases/download/0.5.12-03alpha/OOoLilyPond-0.5.12-03alpha.oxt)
 * [OOoLilyPond 0.5.12-02alpha](https://github.com/openlilylib/LO-ly/releases/download/0.5.12-02alpha/OOoLilyPond-0.5.12.02-alpha.oxt)
 * [OOoLilyPond 0.4.2rc7 ](http://joramberger.de/files/ooolilypond-0.4.2rc7.oxt)
 * [OOoLilyPond 0.4.2rc7-de](http://joramberger.de/files/ooolilypond-0.4.2rc7-de.oxt)
