@@ -15,7 +15,7 @@ However, there are some requirements:
 * The snippet must include `lilypond-book-preamble.ly`. The preamble not only removes white borders but also produces separate image files. Instead of one file `OOoLilyPond.*` you get multiple files `OOoLilyPond-1.*`, `OOoLilyPond-2.*` etc. OLy inserts them and starts new paragraphs between them.
 * For this to work, the "Anchor" setting must be "as character".
 * The "Insert images" method should be set to "Direct (LibreOffice)". Inserting "via Clipboard" combined with inserting paragraphs sometimes leads to wrong positioning of objects.
-* File format must be "pdf to svg" (recommended) or "eps". (`lilypond-book-preamble.ly` only produces separate `eps` and `pdf` files.)
+* File format must be ["pdf to svg"](https://github.com/openlilylib/LO-ly/wiki/Config#pdf-to-svg) (recommended) or "eps" (not usable in LibreOffice). (`lilypond-book-preamble.ly` only produces separate `eps` and `pdf` files.)
 
 A checkbox in the OLy Editor window lets you choose whether you want your snippet to be inserted as separate images. In the Config dialogue, you can specify a default setting which will be applied to new snippets. (Oly will not change this setting for existing snippets by itself. However, you can also change it during batch processing.)
 
