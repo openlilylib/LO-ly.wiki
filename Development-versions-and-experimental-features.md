@@ -47,15 +47,26 @@ Below the "Template" field, OLy will now indicate if the template is found in a 
 
 You can now directly type in a template's name. This also works with templates in subfolders or the LO document's folder.
 
-## Batch button
+## Batch button (only in Writer)
 Besides the "OLy" button, there is a new "Batch" button. 
-It opens a new dialogue that lets you specify search-and-replace expressions. Objects that meet the search criteria will automatically be recompiled. Choosing "no condition" will iterate through all OLy objects in the document.
+It opens a new dialogue that lets you specify search-and-replace expressions. Objects that meet the search criteria will automatically be recompiled (a dialogue will ask if you want to process the object). Choosing "no condition" will iterate through all OLy objects in the document.
 
 Hint: In the _Code_ field, it's also possible to search for comments, e.g. `% first movement` or `% use smaller staff size` etc.
 
+During batch compilation, "anchor" and "wrap" settings will not be changed. You can choose to "Keep size & crop settings". For "Insert as separate images" and "include template in object", apart from _yes_ or _no_ you can choose to keep the actual object's settings. 
+
+The following settings will be applied as specified in the OLy config dialogue:
+* default template (Writer)
+* default line width and staff size 
+* insert images: Via clipboard (OpenOffice) / Direct (LibreOffice)
+* Include statement(s)
+* template path
+* format for image files
+* (for png format: resolution (dpi) and settings for transparent background)
+
 Regarding multi-image objects (using the "insert as separate images" option), only one of the corresponding images (the one with the lowest image number) is selected and recompiled. During this process, all other images belonging to the same object will be erased and the compilation process will produce new images (see above).
 
-The Batch button is only available in Writer documents.
+The Batch button is only available in Writer documents. (Batch processing requires access to all graphic objects in the document. Unfortunately, in LibreOffice and OpenOffice only Writer documents have that feature, but it's not available in Draw or Impress.)
 
 ToDo:
 
