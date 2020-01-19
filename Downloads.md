@@ -2,6 +2,12 @@
 
 All downloads including release notes can also be found on the [Release page](https://github.com/openlilylib/LO-ly/releases).
 
+The **most recent version** is a pre-release (development version, translations still incomplete): 
+
+* [OOoLilyPond 0.5.12-03alpha](https://github.com/openlilylib/LO-ly/releases/download/0.5.12-03alpha/OOoLilyPond-0.5.12-03alpha.oxt)
+
+Description see https://github.com/openlilylib/LO-ly/wiki/Development-versions-and-experimental-features
+
 ## Download the latest version:
 
 * [OOoLilyPond 0.5.12](https://github.com/openlilylib/LO-ly/releases/download/0.5.12/OOoLilyPond-0.5.12.oxt)
