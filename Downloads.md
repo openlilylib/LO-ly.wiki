@@ -4,7 +4,7 @@ All downloads including release notes can also be found on the [Release page](ht
 
 The **most recent version** is a pre-release (development version, translations still incomplete): 
 
-* [OOoLilyPond 0.5.12-04alpha](https://github.com/openlilylib/LO-ly/releases/download/0.5.12-04alpha/OOoLilyPond-0.5.12-04alpha.oxt)
+* [OOoLilyPond 0.5.12-04alpha](https://github.com/openlilylib/LO-ly/releases/download/0.5.12.04alpha/OOoLilyPond-0.5.12-04alpha.oxt)
 
 Description see https://github.com/openlilylib/LO-ly/wiki/Development-versions-and-experimental-features
 
@@ -30,7 +30,7 @@ Description see https://github.com/openlilylib/LO-ly/wiki/Development-versions-a
 
 ### Development
 
-* [OOoLilyPond 0.5.12-04alpha](https://github.com/openlilylib/LO-ly/releases/download/0.5.12-04alpha/OOoLilyPond-0.5.12-04alpha.oxt)
+* [OOoLilyPond 0.5.12-04alpha](https://github.com/openlilylib/LO-ly/releases/download/0.5.12.04alpha/OOoLilyPond-0.5.12-04alpha.oxt)
 * [OOoLilyPond 0.5.12-03alpha](https://github.com/openlilylib/LO-ly/releases/download/0.5.12-03alpha/OOoLilyPond-0.5.12-03alpha.oxt)
 * [OOoLilyPond 0.5.12-02alpha](https://github.com/openlilylib/LO-ly/releases/download/0.5.12-02alpha/OOoLilyPond-0.5.12.02-alpha.oxt)
 * [OOoLilyPond 0.4.2rc7 ](http://joramberger.de/files/ooolilypond-0.4.2rc7.oxt)
