@@ -46,7 +46,7 @@ Older snippets created with OLy 0.3.x will also work with 0.4.x and 0.5.x, but n
 [LibreOffice]: http://libreoffice.org/
 [OpenOffice]: http://www.openoffice.org/
 [LilyPond]: http://lilypond.org
-[download]: https://github.com/openlilylib/LO-ly/wiki/Downloads
+[download]: https://github.com/openlilylib/LO-ly/wiki/Downloads#downloads
 [introduction]: http://lilypond.org/introduction.html
 [Introduction into OOoLilyPond]: http://lilypondblog.org/2017/04/ooolilypond-creating-musical-snippets-in-libreoffice-documents/
 [Scores of Beauty]: http://lilypondblog.org/
