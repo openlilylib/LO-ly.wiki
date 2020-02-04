@@ -1,13 +1,13 @@
 # Development versions and experimental features
 
-[OOoLilyPond 0.5.12-03alpha](https://github.com/openlilylib/LO-ly/releases/download/0.5.12-03alpha/OOoLilyPond-0.5.12-03alpha.oxt)
+* [OOoLilyPond 0.5.12.05alpha](https://github.com/openlilylib/LO-ly/releases/download/0.5.12.05alpha/OOoLilyPond-0.5.12-05alpha.oxt)
 
 The features described here are still in development state. They are not yet available in a regular release.
 
 Development versions can still be full of bugs.  ;-)
 
-## Insert as separate images
-If the snippet contains multiple lines, OLy can insert each of them as a separate image. 
+## Insert as separate images (system-by-system)
+If the snippet contains multiple lines, OLy can insert each of them as a separate image (like the system-by-system insertion mode does in lyLuaTEX).
 
 However, there are some requirements:
 
@@ -23,18 +23,23 @@ The contents of the Editor fields (code, staff size, line width etc.) are stored
 
 To edit such a multi-image snippet, just select *one* of its images and click the OLy button, perform your changes and click the LilyPond button as usual. After compiling, OLy will detect all images belonging to the snippet (except for the one you selected) and erase them (as well as the line breaks between them). After that, the newly created images are inserted at the cursor position. 
 
+In case you only need a subset of the images belonging to your snippet, you can simply erase the ones you don't want to keep. But once your snippet gets re-compiled, all of the images will be back again. 
+There is a better way to achieve this: Use the "from" and "to" fields to specify a first and a last image number, and OLy will only insert the images belonging to the specified range. 
+
+To quickly find out the image number of an existing image, just select it and launch OLy. If it belongs to a multi-image snippet, you can read its file name in the title bar of the Editor window. If, for example, the file name "OOoLilyPond-5.svg" is displayed, this is the 5th image of your snippet.
+
 How can OLy recognize which images belong to the same snippet?
 Multi-image objects have a timestamp (date and time) indicating when the Ly file was compiled. Images with the same timestamp are assumed to belong to the same object. 
 
 Attention, there is a trap: If you copy an image from a multi-image object, it still has the same timestamp as the "original". When you edit and compile it, only the "original" image that you copied will remain, the other images that belong to the original object will disappear. Don't worry: The "copy" you just compiled has got a new timestamp. You can now re-compile the remaining image from the "original" object to get the missing images back. Now both objects are complete again. 
 
-To avoid this problem, you can uncheck the _"insert as separate images"_ checkbox before compiling the "copy" for the first time. Afterwards, you can re-open and re-compile it using the _"insert as separate images"_ option again.
+To avoid this problem, you can uncheck the _"insert as separate images"_ checkbox and re-compile your snippet before copying it. Afterwards, you can re-open and re-compile both snippets ("original" and "copy") using the _"insert as separate images"_ option again.
 
 Alternatively, if you want to create a new snippet based on an existing one, you can copy its _code_ from the OLy editor window into the clipboard. Now create a new OLy object and insert the code from the clipboard.
 
 ToDo: 
 
-* Find a better name for this feature? "System-by-system" as in lyLuaTEX?
+* Provide an option to prevent erasing the "old" images or to instantly set a new timestamp?
 
 ## Include template in OLy object
 It's now posible to include a template inside the OLy object (the config dialogue offers you a checkbox to switch on this feature).
@@ -131,4 +136,4 @@ A similar mechanism is used for providing a default value in the template:
 
 A word on backwards compatibility: Can templates that contain those new tags be used with older OLy versions? Short answer: It depends. 
 
-Versions up to 0.5.12 don't know those new tags. They will ignore the tag pairs as well as the code enclosed by them. This will only be a problem if both tag pairs (...True and ...False) for a checkbox are in use and must not both be omitted at the same time. 
+Versions up to 0.5.12 don't know those new "Option" tags. They will ignore the tag pairs as well as the code enclosed by them. This will only be a problem if both tag pairs (...True and ...False) for a checkbox are in use and must not both be omitted at the same time. 
