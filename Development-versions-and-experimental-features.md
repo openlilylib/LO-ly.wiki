@@ -40,7 +40,7 @@ There is a better way to achieve this: Use the "from" and "to" fields to specify
 
 To quickly find out the image number of an existing image, just select it and launch OLy. If it belongs to a multi-image snippet, you can read its file name in the title bar of the Editor window. If, for example, the file name "OOoLilyPond-2.svg" is displayed, this is the 2nd image of your snippet.
 
-<img src="https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/title-bar-01.png">
+<img src="https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/title-bar-03.png">
 
 How can OLy recognize which images belong to the same snippet?
 Multi-image objects have a timestamp (date and time) indicating when the Ly file was compiled. Images with the same timestamp are assumed to belong to the same object. 
@@ -121,19 +121,28 @@ The four input fields _Line Width_, _Staff Size_, _Custom 1_ and _Custom 2_ will
 
 `ragged-right = %{OOoLilyPondCustom2%}##t%{OOoLilyPondEnd%}`
 
+which can now be treated like this:
+
 <img src="https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/custom-checkbox-01.png">
 
 As setting the staff size in LilyPond requires a scheme command, the *Staff Size* field uses scheme block comments `#!` and `!#`. Therefore, when turned into a checkbox, it also produces the scheme versions of boolean values: `#t` and `#f`.
 
 ## Customizing captions for input fields
+
+<img src="https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/custom-fields-unlabeled-02.png"> 
+
 The captions of the four input fields can be customized inside the template using the new `OOoLilyPond...Label` command. For example, to change the "Custom 1" caption into "Transpose:", put the following line into the template code: 
 
 `% %{OOoLilyPondCustom1Label%}Transpose:%{OOoLilyPondEnd%}`
+
+<img src="https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/custom-fields-labeled-02.png">
 
 * The comment sign `%` at the beginning of the line is necessary because otherwise the `Transpose:` string would be "visible" to LilyPond and certainly cause a compilation error. 
 * `OOoLilyPond` tags cannot be nested, so the above `OOoLilyPond...Label` command cannot be used inside another tag pair, e.g. the `OOoLilyPondCode` section.
 
 ## "Option" checkboxes
+
+<img src="https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/options-unlabeled-02.png">
 
 In addition to the input fields, there are four checkboxes that produce the boolean values `##t` or `##f`.
 Those values can "switch" sections of code on or off. For example, any code between the two tags `%{OOoLilyPondOption3True%}` and `%{OOoLilyPondEnd%}` will stay visible to LilyPond if *Option 3* is `##t`. It will be commented out using block comments `%{` and `%}` if *Option 3* is `##f`. Therefore it must not contain any further block comment signs.
@@ -169,6 +178,8 @@ The captions for option checkboxes can be customized as described above:
 <pre id="document">% <b>%{OOoLilyPondOption3Label%}</b>Time sig.<b>%{OOoLilyPondEnd%}</b></pre>
 
 Again, don't forget the comment sign `%` at the beginning of the line. 
+
+<img src="https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/options-labeled-02.png">
 
 A similar mechanism is used for providing a default value in the template:
 
