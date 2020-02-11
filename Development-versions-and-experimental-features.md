@@ -25,18 +25,22 @@ A checkbox in the OLy Editor window lets you choose whether you want your snippe
 
 The contents of the Editor fields (code, staff size, line width etc.) are stored in each of the images belonging to the snippet, so you won't lose anything if some of the images are erased. 
 
-When splitting the score into separate images, LilyPond cannot adjust spacing between them. For better looking results, it can be helpful to use a paragraph style in LibreOffice that adds a small amount of space below the paragraph.
+When splitting a score into separate images, LilyPond cannot adjust spacing between them. For better looking results, it can be helpful to use a paragraph style in LibreOffice that adds a small amount of space below the paragraph.
 
 <img src="https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/spacing-below-01.png">
 
 To edit such a multi-image snippet, just select *one* of its images and click the OLy button, perform your changes and click the LilyPond button as usual. After compiling, OLy will detect all images belonging to the snippet (except for the one you selected) and erase them (as well as the line breaks between them). After that, the newly created images are inserted at the cursor position. 
 
-<img src="https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/erase-siblings-01.png">
+<img src="https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/erase-siblings-02.png">
 
 In case you only need a subset of the images belonging to your snippet, you can simply erase the ones you don't want to keep. But once your snippet gets re-compiled, all of the images will be back again. 
 There is a better way to achieve this: Use the "from" and "to" fields to specify a first and a last image number, and OLy will only insert the images belonging to the specified range. 
 
-To quickly find out the image number of an existing image, just select it and launch OLy. If it belongs to a multi-image snippet, you can read its file name in the title bar of the Editor window. If, for example, the file name "OOoLilyPond-5.svg" is displayed, this is the 5th image of your snippet.
+<img src="https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/from-to-01.png">
+
+To quickly find out the image number of an existing image, just select it and launch OLy. If it belongs to a multi-image snippet, you can read its file name in the title bar of the Editor window. If, for example, the file name "OOoLilyPond-2.svg" is displayed, this is the 2nd image of your snippet.
+
+<img src="https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/title-bar-01.png">
 
 How can OLy recognize which images belong to the same snippet?
 Multi-image objects have a timestamp (date and time) indicating when the Ly file was compiled. Images with the same timestamp are assumed to belong to the same object. 
