@@ -81,12 +81,19 @@ When an OLy object is opened for editing, OLy will look for a template with a ma
 You can now directly type in a template's name. This also works with templates in subfolders or the LO document's folder.
 
 ## Batch button (only in Writer)
+
+<img src="https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/batch-button-01.png">
+
 Besides the "OLy" button, there is a new "Batch" button. 
 It opens a new dialogue that lets you specify search-and-replace expressions. Objects that meet the criteria will automatically be recompiled (a dialogue will ask if you want to process the object). Choosing "no condition" will iterate through all OLy objects in the document.
+
+<img src="https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/batch-left-01.png">
 
 Hint: In the _Code_ field, it's also possible to search for comments, e.g. `% first movement` or `% use smaller staff size` etc.
 
 During batch compilation, "anchor" and "wrap" settings will not be changed. You can choose to "Keep size & crop settings". For "Insert as separate images" and "include template in object", apart from _yes_ or _no_ you can choose to keep the actual object's settings. 
+
+<img src="https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/batch-right-02.png">
 
 The following settings will be applied as specified in the OLy config dialogue:
 * default template (Writer)
