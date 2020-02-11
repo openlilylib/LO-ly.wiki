@@ -58,17 +58,31 @@ ToDo:
 ## Include template in OLy object
 It's now posible to include a template inside the OLy object (the config dialogue offers you a checkbox to switch on this feature).
 
+<img src="https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/include-template-checkbox-01.png">
+
 If you send your document to someone else, now you don't have to worry about missing templates.
 
 To save an included template as `*.ly` file again, click the "Edit" button at the template section of the OLy Editor window. The template editor opens and shows the content of the template. Here you can modify it and save it under the default name or a new name. 
 
+<img src="https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/template-included-01.png">
+
 Below the "Template" field, OLy will now indicate if the template is found in a location other than the template folder, i.e. a subfolder or the containing LO document's folder or included in the OLy object. There is also a hint if no template with the given name is found.
+If you have old templates that you don't actively use anymore, but which might still be needed for older documents, you can put them in an subfolder of your regular template folder. They won't be shown in the template list of the editor window, but OLy will still find them if an object needs them.
+
+<img src="https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/template-subfolder-01.png">
+
+When an OLy object is opened for editing, OLy will look for a template with a matching name in the following order: 
+
+1. Templates that are included in the object have highest priority. They will be used even if a template with the same name can be found inside the template folder. 
+2. Next, OLy checks if a matching template file can be found in the folder where the LibreOffice / OpenOffice document file is stored. Templates that are located there will also have priority over the built-in ones. 
+3. Now OLy looks in its regular template folder. 
+4. If the template folder does not contain a matching file, its subfolders will be scanned.
 
 You can now directly type in a template's name. This also works with templates in subfolders or the LO document's folder.
 
 ## Batch button (only in Writer)
 Besides the "OLy" button, there is a new "Batch" button. 
-It opens a new dialogue that lets you specify search-and-replace expressions. Objects that meet the search criteria will automatically be recompiled (a dialogue will ask if you want to process the object). Choosing "no condition" will iterate through all OLy objects in the document.
+It opens a new dialogue that lets you specify search-and-replace expressions. Objects that meet the criteria will automatically be recompiled (a dialogue will ask if you want to process the object). Choosing "no condition" will iterate through all OLy objects in the document.
 
 Hint: In the _Code_ field, it's also possible to search for comments, e.g. `% first movement` or `% use smaller staff size` etc.
 
