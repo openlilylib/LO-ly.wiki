@@ -114,9 +114,14 @@ ToDo:
 * During batch processing, there is no query if the user wants to save an included template. It might be lost when recompiling without including the template. What "intended behavior" would be suitable?
 
 ## Input fields auto-change to checkboxes
+
+<img src="https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/custom-field-01.png">
+
 The four input fields _Line Width_, _Staff Size_, _Custom 1_ and _Custom 2_ will change from text input fields to checkboxes if they are filled with a boolean value (`##t` or `##f`) AND if the current template intends to use a boolean value there. This can be helpful for usages like
 
 `ragged-right = %{OOoLilyPondCustom2%}##t%{OOoLilyPondEnd%}`
+
+<img src="https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/custom-checkbox-01.png">
 
 As setting the staff size in LilyPond requires a scheme command, the *Staff Size* field uses scheme block comments `#!` and `!#`. Therefore, when turned into a checkbox, it also produces the scheme versions of boolean values: `#t` and `#f`.
 
