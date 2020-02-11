@@ -113,6 +113,19 @@ ToDo:
 * Are two search rules enough or do we need a third rule for the batch window?
 * During batch processing, there is no query if the user wants to save an included template. It might be lost when recompiling without including the template. What "intended behavior" would be suitable?
 
+## Customizing captions for input fields
+
+<img src="https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/custom-fields-unlabeled-03.png"> 
+
+The captions of the four input fields can be customized inside the template using the new `OOoLilyPond...Label` command. For example, to change the "Custom 1" caption into "Transpose:", put the following line into the template code: 
+
+`% %{OOoLilyPondCustom1Label%}Transpose:%{OOoLilyPondEnd%}`
+
+<img src="https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/custom-fields-labeled-02.png">
+
+* The comment sign `%` at the beginning of the line is necessary because otherwise the `Transpose:` string would be "visible" to LilyPond and certainly cause a compilation error. 
+* `OOoLilyPond` tags cannot be nested, so the above `OOoLilyPond...Label` command cannot be used inside another tag pair, e.g. the `OOoLilyPondCode` section.
+
 ## Input fields auto-change to checkboxes
 
 <img src="https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/custom-field-01.png">
@@ -126,19 +139,6 @@ which can now be treated like this:
 <img src="https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/custom-checkbox-01.png">
 
 As setting the staff size in LilyPond requires a scheme command, the *Staff Size* field uses scheme block comments `#!` and `!#`. Therefore, when turned into a checkbox, it also produces the scheme versions of boolean values: `#t` and `#f`.
-
-## Customizing captions for input fields
-
-<img src="https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/custom-fields-unlabeled-02.png"> 
-
-The captions of the four input fields can be customized inside the template using the new `OOoLilyPond...Label` command. For example, to change the "Custom 1" caption into "Transpose:", put the following line into the template code: 
-
-`% %{OOoLilyPondCustom1Label%}Transpose:%{OOoLilyPondEnd%}`
-
-<img src="https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/custom-fields-labeled-02.png">
-
-* The comment sign `%` at the beginning of the line is necessary because otherwise the `Transpose:` string would be "visible" to LilyPond and certainly cause a compilation error. 
-* `OOoLilyPond` tags cannot be nested, so the above `OOoLilyPond...Label` command cannot be used inside another tag pair, e.g. the `OOoLilyPondCode` section.
 
 ## "Option" checkboxes
 
