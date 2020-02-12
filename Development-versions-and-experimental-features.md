@@ -55,6 +55,12 @@ ToDo:
 
 * Provide an option to prevent erasing the "old" images or to instantly set a new timestamp?
 
+## New graphic file format: svg [-dcrop]
+
+OLy now offers an additional way to use the **svg** graphic file format together with the `-dcrop` parameter. As with the "normal" **svg** format, it [requires some additional fonts to be installed](https://github.com/KlausBlum/OLy-resources/blob/master/pages/SVG%20requirements%20100.md), but there is automatic cropping due to the `-dcrop` parameter. 
+
+However, the *"insert as separate images (system-by-system)"* option cannot be used with both svg formats.
+
 ## Include template in OLy object
 It's now posible to include a template inside the OLy object (the config dialogue offers you a checkbox to switch on this feature).
 
