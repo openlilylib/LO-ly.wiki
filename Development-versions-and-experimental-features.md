@@ -7,7 +7,7 @@ The features described here are still in development state. They are not yet ava
 Development versions can still be full of bugs.  ;-)
 
 ## Insert as separate images (system-by-system)
-If the snippet contains multiple lines, OLy can insert each of them as a separate image (like the system-by-system insertion mode does in lyLuaTEX).
+If the snippet contains multiple lines, OLy can insert each of them as a separate image (like the system-by-system insertion mode does in lyLuaTEX). Between these images, OLy then starts new paragraphs.
 
 <img src="https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/single-vs-separate-01.png">
 
