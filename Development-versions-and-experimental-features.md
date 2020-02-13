@@ -1,6 +1,6 @@
 # Development versions and experimental features
 
-* [OOoLilyPond 0.5.12.05alpha](https://github.com/openlilylib/LO-ly/releases/download/0.5.12.05alpha/OOoLilyPond-0.5.12-05alpha.oxt)
+* [OOoLilyPond 0.5.12.06-alpha](https://github.com/openlilylib/LO-ly/releases/download/0.5.12.06alpha/OOoLilyPond-0.5.12-06alpha.oxt)
 
 The features described here are still in development state. They are not yet available in a regular release.
 
