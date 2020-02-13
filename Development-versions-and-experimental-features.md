@@ -64,6 +64,9 @@ OLy now offers an additional way to use the **svg** graphic file format together
 
 However, the *"insert as separate images (system-by-system)"* option cannot be used with both svg formats.
 
+ToDo: 
+* Provide a `[SVG -dcrop]` version for every template delivered with OLy
+
 ## Include template in OLy object
 It's now posible to include a template inside the OLy object (the config dialogue offers you a checkbox to switch on this feature).
 
