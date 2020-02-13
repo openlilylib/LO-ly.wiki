@@ -29,13 +29,14 @@ When splitting a score into separate images, LilyPond cannot adjust spacing betw
 
 <img src="https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/spacing-below-01.png">
 
-* To edit such a multi-image snippet, just select *one* of its images and click the OLy button, perform your changes and click the LilyPond button as usual. 
+* To edit such a multi-image snippet, just select *one* of its images and launch OLy, perform your changes and click the LilyPond button as usual. 
 * After compiling, OLy will search for all images belonging to the snippet (except for the one you selected) and erase them (as well as the line breaks between them). 
 * Then the currently selected image (i.e. the last remaining one) is replaced by the newly created images (with new line breaks in between). 
 
 <img src="https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/erase-siblings-03.png">
 
-In case you only need a subset of the images belonging to your snippet, you can simply erase the ones you don't want to keep. But once your snippet gets re-compiled, all of the images will be back again. 
+In case you only need a subset of the images belonging to your snippet, you can simply erase the ones you don't want to keep. But once your snippet gets re-compiled, all of the images will be back again.
+
 There is a better way to achieve this: Use the "from" and "to" fields to specify a first and a last image number, and OLy will only insert the images belonging to the specified range. 
 
 <img src="https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/from-to-01.png">
@@ -75,6 +76,7 @@ To save an included template as `*.ly` file again, click the "Edit" button at th
 <img src="https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/template-included-01.png">
 
 Below the "Template" field, OLy will now indicate if the template is found in a location other than the template folder, i.e. a subfolder or the containing LO document's folder or included in the OLy object. There is also a hint if no template with the given name is found.
+
 If you have old templates that you don't actively use anymore, but which might still be needed for older documents, you can put them in an subfolder of your regular template folder. They won't be shown in the template list of the editor window, but OLy will still find them if an object needs them.
 
 <img src="https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/template-subfolder-01.png">
