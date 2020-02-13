@@ -29,7 +29,9 @@ When splitting a score into separate images, LilyPond cannot adjust spacing betw
 
 <img src="https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/spacing-below-01.png">
 
-To edit such a multi-image snippet, just select *one* of its images and click the OLy button, perform your changes and click the LilyPond button as usual. After compiling, OLy will detect all images belonging to the snippet (except for the one you selected) and erase them (as well as the line breaks between them). After that, the newly created images are inserted at the cursor position. 
+* To edit such a multi-image snippet, just select *one* of its images and click the OLy button, perform your changes and click the LilyPond button as usual. 
+* After compiling, OLy will search for all images belonging to the snippet (except for the one you selected) and erase them (as well as the line breaks between them). 
+* Then the currently selected image (i.e. the last remaining one) is replaced by the newly created images (with new line breaks in between). 
 
 <img src="https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/erase-siblings-03.png">
 
