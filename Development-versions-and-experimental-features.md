@@ -98,11 +98,17 @@ You can now directly type in a template's name. This also works with templates i
 <img src="https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/batch-button-01.png">
 
 Besides the "OLy" button, there is a new "Batch" button. 
-It opens a new dialogue that lets you specify search-and-replace expressions. Objects that meet the criteria will automatically be recompiled (a dialogue will ask if you want to process the object). Choosing "no condition" will iterate through all OLy objects in the document.
+It opens a new dialogue that lets you specify search-and-replace expressions. 
 
 <img src="https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/batch-left-01.png">
 
-Hint: In the _Code_ field, it's also possible to search for comments, e.g. `% first movement` or `% use smaller staff size` etc.
+This "Batch" function will not care about which objects are selected in Writer. Once you hit the "Start" button, it will iterate through all OLy objects in the document. 
+
+
+* OLy reads the object and checks if it matches your search criteria (to have all objects processed, choose "no condition"). You can specify in what field (Code, Line Width, Staff Size, ...) you want to search for a certain expression. Hint: In the _Code_ field, it's also possible to search for comments, e.g. `% first movement` or `% use smaller staff size` etc.
+* If your criteria are fulfilled, you will be asked if the object is to be processed (here you can also abort batch processing or choose to continue without further query).
+* The changes you requested are now applied to the contents of the search field. (You can also choose "No change". This can be useful if you only want objects to be re-compiled, i.e. after editing a template or an include file.)
+* Finally, LilyPond is called to create a new image which will replace the existing one. (Just like when clicking the "LilyPond" button in the OLy editor window)
 
 During batch compilation, "anchor" and "wrap" settings will not be changed. You can choose to "Keep size & crop settings". For "Insert as separate images" and "include template in object", apart from _yes_ or _no_ you can choose to keep the actual object's settings. 
 
