@@ -67,8 +67,7 @@ The snippet you just created is based on the template <code>Default.ly</code> wh
 </span><span class="scheme-scheme">#</span><span class="scheme-delimiter">(</span><span class="scheme-function function">set-global-staff-size</span> <b><span style="background-color: #ffd2aa;"><u>%{OOoLilyPondStaffSize%}</u></span><span style="background-color: #fff5aa;">20</span><span style="background-color: #ffd2aa;"><u>%{OOoLilyPondEnd%}</u></span></b><span class="scheme-delimiter">)
 
 </span><span class="lilypond-keyword keyword">\paper</span> <span class="lilypond-delimiter keyword">{
-  </span><span class="scheme-scheme">#</span><span class="scheme-delimiter">(</span><span class="scheme-keyword keyword">define</span> <span class="scheme-scheme">dump-extents #t</span><span class="scheme-delimiter">)
-  </span><span class="lilypond-variable variable">ragged-right</span> = <span class="scheme-scheme">##t
+  </span><span class="scheme-scheme">#</span><span class="lilypond-variable variable">ragged-right</span> = <span class="scheme-scheme">##t
   </span><span class="lilypond-variable variable">line-width</span> = <b><span style="background-color: #ffd2aa;"><u>%{OOoLilyPondLineWidth%}</u></span><span style="background-color: #fff5aa;">17</span><span style="background-color: #fff5aa;">\cm</span><span style="background-color: #ffd2aa;"><u>%{OOoLilyPondEnd%}</u>
 </span></b><span class="lilypond-delimiter keyword">}
 
