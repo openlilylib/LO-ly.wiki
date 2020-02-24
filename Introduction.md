@@ -26,8 +26,6 @@ Of course, you need to have LilyPond installed on your system. In the "LilyPond 
 
 * If you are working with **Linux**, relax and smile. Usually, you simply need to specify <code>lilypond</code> as command, without any path settings. As far as I know, that also applies for the **Mac OS** family which is based on Unix as well.
 
-On the left side, there are two frames titled "Insert Images". Depending on the Office version you are using (OpenOffice or LibreOffice), you should click the appropriate options.
-
 For the moment, all remaining settings can be left at their default values. In case you've messed up anything, there's also a "Reset to Default" button.
 
 At the right bottom, click "OK" to apply the settings and close the dialog. 
