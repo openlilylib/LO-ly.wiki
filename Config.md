@@ -17,9 +17,13 @@ If the **"From Template"** box is checked, OLy will instead use the values that 
 choose which options will be pre-selected in the OLy editor window. Those settings only exist in Writer documents. 
 
 ### Insert Images
-OLy knows two different methods to insert images into your document. Usually it works best to choose the option that is recommended for your Office version (LibreOffice or OpenOffice).
+OLy knows two different methods to insert images into your document. By default, the "direct" method is used. 
+Usually there should be no need to change this setting. It should work well in LibreOffice and actual versions of OpenOffice. 
+
+Only if you have an old version of OpenOffice (prior to 3.4.1) it might be necessary to choose the "via clipboard" method. (Maybe it's even better to update OpenOffice?) 
 
 ### Keep Size & Crop Settings
+
 choose if this option in the OLy editor will be turned on or off by default.
 
 ## Appearance
