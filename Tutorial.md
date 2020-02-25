@@ -74,8 +74,11 @@ A template must at least have a <em>Code</em> section, other sections are option
 
 Most templates (the ones without <em>[SVG]</em> inside the file name) make use of <code>\include "lilypond-book-preamble.ly</code> which results in a cropped image. Any whitespace around the music is automatically removed.
 
-Below the code view, there is a dropdown field that lets you choose which template to use. Of course, different templates have different default code in their <em>Code</em> sections.
+Below the code view, there is a dropdown field that lets you choose which template to use:
 
+<img src="https://github.com/KlausBlum/OLy-resources/blob/master/images/template-dropdown-01.png">
+
+Of course, different templates have different default code in their <em>Code</em> sections.
 When switching the template, the code field always will update to the corresponding default code as long as you haven't made any edits yet. However, this will not happen automatically if you already made any changes. To have your current code replaced anyway, click the "Default Code" checkbox.
 
 The "Edit" button will open a new dialog where you can edit the current template. Optionally, you can save it under a new file name.
