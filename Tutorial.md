@@ -50,7 +50,7 @@ The Editor window will show the code as it has been entered before. Here you can
 
 To insert a new OLy object, just make sure that no existing object is selected when hitting the "OLy" button.
 
-In Writer, the OLy editor window offers you some "Anchor" and "Wrap" settings that determine how the resulting image will be placed into the text. 
+In Writer, the OLy editor window offers you some "Anchor" and "Wrap" settings that determine how the resulting image will be placed into the text. These are the same settings you probably know from Writer when formatting images inside a text document.
 
 <h2>Templates</h2>
 
