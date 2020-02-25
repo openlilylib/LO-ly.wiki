@@ -1,6 +1,6 @@
 # Advanced features
 
-## Easier editing
+## Using an external editor
 
 Probably you are used to a particular text editor when working on LilyPond files. Of course you can use it for OLy templates as well. The path to the template files can be found (and changed) in the configuration dialog. 
 
@@ -24,7 +24,7 @@ A very last word of caution: If you use a template that is modified or created b
 
 By default, OLy is pre-configured to produce PNG images, but there are more options for file formats. In general, vector formats offer better image quality (you can find an explanation here: [File formats - bitmap vs. vector](https://github.com/openlilylib/LO-ly/wiki/File-formats---bitmap-vs.-vector#file-formats---bitmap-vs-vector))
 
-This wiki has a dedicated page for all graphic file formats that can be used with OLy. Here you can find a detailed comparison with the advantages and disadvantages of each format. See [File formats](https://github.com/openlilylib/LO-ly/wiki/File-formats#file-formats). 
+This wiki has a dedicated page for all graphic file formats that can be used with OLy. Here you can find a detailed comparison with the advantages and disadvantages of each format, as well as a description of additional preparations that might be required. See [File formats](https://github.com/openlilylib/LO-ly/wiki/File-formats#file-formats). 
 
 If you don't mind installing a small piece of additional software, I would recommend to choose the **PDF to SVG** format.
 
