@@ -54,42 +54,19 @@ In Writer, the OLy editor window offers you some "Anchor" and "Wrap" settings th
 
 <h2>Templates</h2>
 
-In the Editor window, you might have noticed that you were not presented an entire LilyPond file, but only an excerpt of it. This is because OLy always works with a template. It allows you to quickly enter short snippets while not having to care about any other settings for layout etc.
+In the Editor window, you might have noticed that you were not presented an entire LilyPond file, but only an excerpt of it. This is because OLy always works with a *template*. 
 
-The snippet you just created is based on the template <code>Default.ly</code> which looks (more or less) like this:
+The concept of templates is to show you only relevant parts of a LilyPond file while other parts that don't need to be changed will not be displayed. 
 
-<pre class="lilypond"><span class="lilypond-command function">\transpose</span> <b><span class="lilypond-comment comment" style="background-color: #ffd2aa;"><u>%{OOoLilyPondCustom1%}</u></span><span style="background-color: #fff5aa;">c c</span><span style="background-color: #fff5aa;">'</span><span class="lilypond-comment comment" style="background-color: #ffd2aa;"><u>%{OOoLilyPondEnd%}</u></b>
-</span><span class="lilypond-delimiter keyword">{
-  </span><b><span style="background-color: #ffd2aa;"><u>%{OOoLilyPondCode%}</u></span><span style="background-color: #fff5aa;">
-  \key </span><span style="background-color: #fff5aa;">e</span><span style="background-color: #fff5aa;"> \major 
-  </span><span style="background-color: #fff5aa;">e</span><span style="background-color: #fff5aa;">8 </span><span style="background-color: #fff5aa;">fis gis e fis</span><span style="background-color: #fff5aa;">8 </span><span style="background-color: #fff5aa;">b</span><span style="background-color: #fff5aa;">,</span><span style="background-color: #fff5aa;">4. </span><span style="background-color: #fff5aa;">| 
-  </span><span style="background-color: #fff5aa;">e</span><span style="background-color: #fff5aa;">2</span><span style="background-color: #fff5aa;">\fermata </span><span style="background-color: #fff5aa;">\bar </span><span style="background-color: #fff5aa;">"|."
-  </span><span style="background-color: #ffd2aa;"><u>%{OOoLilyPondEnd%}</u>
-</span></b><span class="lilypond-delimiter keyword">}
+Let's have a look at an example: The snippet you just created is based on the template <code>Default.ly</code>. The editor window and the template content look (more or less) like this:
 
-</span><span class="lilypond-keyword keyword">\include</span> <span class="lilypond-string string">"lilypond-book-preamble.ly"
-</span><span class="scheme-scheme">#</span><span class="scheme-delimiter">(</span><span class="scheme-function function">set-global-staff-size</span> <b><span style="background-color: #ffd2aa;"><u>%{OOoLilyPondStaffSize%}</u></span><span style="background-color: #fff5aa;">20</span><span style="background-color: #ffd2aa;"><u>%{OOoLilyPondEnd%}</u></span></b><span class="scheme-delimiter">)
+<a href="https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/oly-fields-01.png"><img class="aligncenter size-full wp-image-4673" src="https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/oly-fields-01.png" alt="oly-fields-01" width="509" height="439" /></a>
 
-</span><span class="lilypond-keyword keyword">\paper</span> <span class="lilypond-delimiter keyword">{
-  </span><span class="scheme-scheme">#</span><span class="lilypond-variable variable">ragged-right</span> = <span class="scheme-scheme">##t
-  </span><span class="lilypond-variable variable">line-width</span> = <b><span style="background-color: #ffd2aa;"><u>%{OOoLilyPondLineWidth%}</u></span><span style="background-color: #fff5aa;">17</span><span style="background-color: #fff5aa;">\cm</span><span style="background-color: #ffd2aa;"><u>%{OOoLilyPondEnd%}</u>
-</span></b><span class="lilypond-delimiter keyword">}
-
-</span><span class="lilypond-keyword keyword">\layout</span> <span class="lilypond-delimiter keyword">{
-  </span><span class="lilypond-variable variable">indent</span> = <span class="scheme-scheme">#</span><span class="scheme-number value">0
-  </span><span class="lilypond-keyword keyword">\context</span> <span class="lilypond-delimiter keyword">{
-    </span><span class="lilypond-context">\Score
-    </span><span class="lilypond-keyword keyword">\remove</span> <span class="lilypond-string string">"Bar_number_engraver"
-  </span><span class="lilypond-delimiter keyword">}
-}
-</span>
-<b><span class="lilypond-comment comment" style="background-color: #ffd2aa;">% <u>%{OOoLilyPondCustom1Label%}</u></span><span style="background-color: #fff5aa;">Transpose:</span><span style="background-color: #fff5aa;"></span><span class="lilypond-comment comment" style="background-color: #ffd2aa;"><u>%{OOoLilyPondEnd%}</u></b>
-
-</pre>
+<img src="https://github.com/KlausBlum/OLy-resources/blob/master/images/oly-template-03.svg">
 
 In the Editor window, there are five text fields: the big "Code" area on top, and four additional small fields named "Line Width", "Staff Size", "Custom 1" and "Custom 2" by default. They contain the template parts that are enclosed by <em>tags</em>, i.e. preceeded by <code>%{OOoLilyPond<strong>Code</strong>%}</code>, <code>%{OOoLilyPond<strong>LineWidth</strong>%}</code>, <code>%{OOoLilyPond<strong>StaffSize</strong>%}</code>, <code>%{OOoLilyPond<strong>Custom1</strong>%}</code> and <code>%{OOoLilyPond<strong>Custom2</strong>%}</code> respectively, each terminated by <code>%{OOoLilyPond<strong>End</strong>%}</code>. (Those tags themselves are ignored by LilyPond because they are comments.)
 
-The last line changes the appearance of the editor window. It tells OLy to replace the "Custom 2" caption by "Transpose:". The comment (percent) sign at the beginning is necessary to keep the line invisible for LilyPond. As of version 0.5.12, OLy can use this mechanism to replace the caption of the _Line Width_, _Staff Size_, _Custom 1_ and _Custom 2_ Fields. Older OLy versions will simply ignore that.
+The last line changes the appearance of the editor window. It tells OLy to replace the "Custom 1" caption by "Transpose:". The comment (percent) sign at the beginning is necessary to keep the line invisible for LilyPond. As of version 0.5.12, OLy can use this mechanism to replace the caption of the _Line Width_, _Staff Size_, _Custom 1_ and _Custom 2_ Fields. Older OLy versions will simply ignore that.
 
 All remaining parts of the template stay "invisible" to the user and cannot be changed. Don't worry, you can modify existing templates and create your own.
 
@@ -103,21 +80,4 @@ When switching the template, the code field always will update to the correspond
 
 The "Edit" button will open a new dialog where you can edit the current template. Optionally, you can save it under a new file name.
 
-## Easier editing
 
-Probably you are used to a particular text editor when working on LilyPond files. Of course you can use it for OLy templates as well. The path to the template files can be found (and changed) in the configuration dialog. Here you can also specify where your text editor's executable file is located. You can use any text editor like Mousepad, Notepad etc., but if you don't yet know <a href="http://frescobaldi.org/">Frescobaldi</a>, you really should give it a try.
-
-Back in the main OLy window, another button might be useful: "Open as temp. file in Ext. Editor". It saves the <em>entire</em> snippet into a <code>*.ly</code> file - not only the contents of the "Code" field, but including the other fields and the "invisible" parts between them. This file is opened in the external editor you've specified before. If you use an IDE like Frescobaldi, you can instantly preview your changes.
-
-As soon as editing is finished, save your changes (without changing the file name). You can now close your external editor.
-
-Back in OLy, hit the "Import from temp. file" button to load the updated file back into OLy. In the text fields you will recognize the changes you have applied. Hit the "LilyPond" button to insert the graphic into your document.
-
-A word of caution: Only changes to the <em>Code,</em> <em>Line Width</em>, <em>Staff Size</em>, <em>Custom 1</em> and <em>Custom 2</em> fields are recognized. Changes to the "invisible" parts of the template are ignored! If you intend to modify those sections as well, you need to create a new template.
-
-A very last word of caution: If you use a template that is modified or created by yourself, and you share your Office document with other collaborators, you have to share your template as well.
-
-## Graphic file formats
-By default, OLy is pre-configured to produce PNG images, but there are more options for file formats. The basic difference between them is explained here: 
-
-[File formats - bitmap vs. vector](https://github.com/openlilylib/LO-ly/wiki/File-formats---bitmap-vs.-vector#file-formats-bitmap-vs-vector)
