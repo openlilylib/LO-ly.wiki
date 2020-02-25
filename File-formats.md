@@ -15,6 +15,12 @@ Currently, OLy supports the following formats:
 * `-` does not support inserting as separate images (system-by-system)
 * `+` usable in both LibreOffice and OpenOffice
 
+**[PDF to SVG](#pdf-to-svg)** (recommended)
+* `+` good image quality (vector format)
+* `+` no dedicated templates and no additional fonts required
+* `-`  requires third-party conversion software
+* `+` supports inserting as separate images (system-by-system)
+
 **[EPS](#eps)**
 * `+` good image quality (vector format)
 * `-`  only usable in OpenOffice (not in LibreOffice)
@@ -36,13 +42,6 @@ Currently, OLy supports the following formats:
 * `-` does not support inserting as separate images (system-by-system)
 * only usable in LibreOffice (not in OpenOffice)
 
-
-**[PDF to SVG](#pdf-to-svg)** (recommended)
-* `+` good image quality (vector format)
-* `+` no dedicated templates and no additional fonts required
-* `-`  requires third-party conversion software
-* `+` supports inserting as separate images (system-by-system)
-
 ### **PNG**
 
 This file format is used by default, because it works equally in LibreOffice and OpenOffice, on Windows, Linux or Mac. 
@@ -53,28 +52,6 @@ The **Resolution** for PNG images can be specified. The default value (300) shou
 However, PNG is not the best choice with regard to image quality: [File formats - bitmap vs. vector](https://github.com/openlilylib/LO-ly/wiki/File-formats:-bitmap-vs.-vector#file-formats-bitmap-vs-vector).
 
 Furthermore, PNG does not support the *"insert as separate images (system-by-system)"* option.
-
-### **EPS**
-EPS is a vector format. However, there are several reasons why I would not recommend it for daily use:
-
-At the moment, EPS is only usable in OpenOffice. LibreOffice cannot handle it. 
-
-EPS images are printed correctly, but OpenOffice does not display them on screen. It's helpful to use PNG format at first. Once the musical snippets look as indended, they can be recompiled using the EPS format.
-
-EPS images also are missing in PDF export. At least on Windows, there is a workaround for that: Printing the document with a "print to pdf" driver leads to correct results. Those printer drivers create a PDF file instead of printing on paper. 
-Windows 10 has a built-in printer driver named _"Microsoft Print to PDF"_ that works well here. 
-
-### **SVG** and **SVG [-dcrop]**
-There are two different ways to use the SVG file format. It is only supported by LibreOffice (and not by OpenOffice which cannot import SVG files produced by LilyPond). 
-
-Using it also requires some important preparations that are described in detail here: 
-[SVG requirements](https://github.com/openlilylib/LO-ly/wiki/SVG-requirements#svg-requirements).
-
-In short: 
-* probably you have to install some fonts. 
-* SVG format requires templates marked [SVG] in their name, SVG [-dcrop] format requires templates marked [SVG -dcrop].
-
-The "SVG [-dcrop]" format might be the recommended option for you if you don't want to install additional conversion software (which would be necessary for using "PDF to SVG", see below.)
 
 ### **PDF to SVG**
 
@@ -123,4 +100,26 @@ In my case ("Klaus" is my user name) the resulting command line is:
 That's it. 
 
 If you know any other tools for that conversion task, I'd be happy to mention them here. (Inkscape cannot [yet?] be used for this.)
+
+### **EPS**
+EPS is a vector format. However, there are several reasons why I would not recommend it for daily use:
+
+At the moment, EPS is only usable in OpenOffice. LibreOffice cannot handle it. 
+
+EPS images are printed correctly, but OpenOffice does not display them on screen. It's helpful to use PNG format at first. Once the musical snippets look as indended, they can be recompiled using the EPS format.
+
+EPS images also are missing in PDF export. At least on Windows, there is a workaround for that: Printing the document with a "print to pdf" driver leads to correct results. Those printer drivers create a PDF file instead of printing on paper. 
+Windows 10 has a built-in printer driver named _"Microsoft Print to PDF"_ that works well here. 
+
+### **SVG** and **SVG [-dcrop]**
+There are two different ways to use the SVG file format. It is only supported by LibreOffice (and not by OpenOffice which cannot import SVG files produced by LilyPond). 
+
+Using it also requires some important preparations that are described in detail here: 
+[SVG requirements](https://github.com/openlilylib/LO-ly/wiki/SVG-requirements#svg-requirements).
+
+In short: 
+* probably you have to install some fonts. 
+* SVG format requires templates marked [SVG] in their name, SVG [-dcrop] format requires templates marked [SVG -dcrop].
+
+The "SVG [-dcrop]" format might be the recommended option for you if you don't want to install additional conversion software (which would be necessary for using "PDF to SVG", see below.)
 
