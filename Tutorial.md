@@ -49,7 +49,11 @@ If you want to modify an existing OLy object, click on it to select it in Writer
 The Editor window will show the code as it has been entered before. Here you can modify it, e.g. change some pitches (there's also no need to keep the comments) and click the "LilyPond" button again. OLy will generate a new image and replace the old one.
 
 To insert a new OLy object, just make sure that no existing object is selected when hitting the "OLy" button.
+
+In Writer, the OLy editor window offers you some "Anchor" and "Wrap" settings that determine how the resulting image will be placed into the text. 
+
 <h2>Templates</h2>
+
 In the Editor window, you might have noticed that you were not presented an entire LilyPond file, but only an excerpt of it. This is because OLy always works with a template. It allows you to quickly enter short snippets while not having to care about any other settings for layout etc.
 
 The snippet you just created is based on the template <code>Default.ly</code> which looks (more or less) like this:
