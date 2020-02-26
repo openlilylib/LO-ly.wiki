@@ -1,10 +1,6 @@
 # Installation
 
-The newest release will always be found at <a href="https://github.com/openlilylib/LO-ly/releases">github.com/openlilylib/LO-ly/releases</a> here on GitHub. Look for an <code>*.oxt</code> file with a name similar to <code>OOoLilyPond-0.X.X.oxt</code> and download it:
-
-<a href="http://lilypondblog.org/wp-content/uploads/2017/03/OLy-Downloads-01.gif"><img class="aligncenter wp-image-4658 size-medium" src="http://lilypondblog.org/wp-content/uploads/2017/03/OLy-Downloads-01-300x211.gif" alt="OLy-Downloads-01" width="300" height="211" /></a>
-
-For anyone who doesn't want to read the release notes, there's a simple <a href="https://github.com/openlilylib/LO-ly/wiki/Downloads">Download</a> page as well.
+The most recent OLy version can always be found at the top of the <a href="https://github.com/openlilylib/LO-ly/wiki/Downloads">Download</a> page. (You can also look at the [Releases](https://github.com/openlilylib/LO-ly/releases) page.)
 
 In LibreOffice, 
 * open the extension manager (Tools -&gt; Extension Manager),
@@ -16,10 +12,9 @@ In LibreOffice,
 * After successful installing, close the extension manager.
 * Probably you will now be requested to restart LibreOffice.
 
-After restarting, LibreOffice will have a new "OLy" toolbar. It contains a single "OLy" button that launches the extension.
+After restarting, LibreOffice will have a new "OLy" toolbar in Writer, Draw and Impress. It contains an "OLy" button that launches the extension. (The "Batch" button will only appear in Writer.)
 
-
-<a href="http://lilypondblog.org/wp-content/uploads/2017/03/OLy-Toolbar-01.gif"><img class="aligncenter size-full wp-image-4673" src="http://lilypondblog.org/wp-content/uploads/2017/03/OLy-Toolbar-01.gif" alt="OLy-Toolbar-01" width="181" height="118" /></a>
+![OLy button](https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/oly-button-01.png)
 
 * By the way: Please make sure that you have [LilyPond](http://www.lilypond.org/) installed on your Computer. ;-)
 
