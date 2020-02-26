@@ -58,6 +58,8 @@ Copyright © 2005 Geoffroy Piroux
 Copyright © 2009 Samuel Hartmann  
 Copyright © 2017 Klaus Blum
 
+![a](https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/score-a.png)![b](https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/score-b.png)![c](https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/score-c.png)![d](https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/score-d.png)![e](https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/score-e.png)![f](https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/score-f.png)
+
 ## License
 
 This program is free software. It is licensed under the [GPL3].
