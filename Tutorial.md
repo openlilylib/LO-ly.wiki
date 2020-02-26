@@ -83,6 +83,6 @@ When switching the template, the code field always will update to the correspond
 
 The "Edit" button will open a new dialog where you can edit the current template. Optionally, you can save it under a new file name.
 
-If you want to modify existing templates or create your own, here is a detailed explanation of OLy's template concept: Understanding templates.
+If you want to modify existing templates or create your own, here is a detailed explanation of OLy's template concept: [Understanding templates](https://github.com/openlilylib/LO-ly/wiki/Understanding-templates#understanding-templates).
 
 
