@@ -2,7 +2,7 @@
 
 OOoLilyPond (OLy) is a LibreOffice/OpenOffice extension to include LilyPond music fragments in text documents.
 
-<a href="http://lilypondblog.org/wp-content/uploads/2017/03/OLy-Editor-Window-02-1.gif"><img class="aligncenter wp-image-4674 size-medium" src="http://lilypondblog.org/wp-content/uploads/2017/03/OLy-Editor-Window-02-1-300x276.gif" width="300" height="276" /></a>
+![editor object](https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/editor-object-01.png)
 
 ## Installation
 
@@ -58,7 +58,7 @@ Copyright © 2005 Geoffroy Piroux
 Copyright © 2009 Samuel Hartmann  
 Copyright © 2017 Klaus Blum
 
-![a](https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/score-a.png)![b](https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/score-b.png)![c](https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/score-c.png)![d](https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/score-d.png)![e](https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/score-e.png)![f](https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/score-f.png)
+<a id="envelope">![a](https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/score-a.png)</a>![b](https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/score-b.png)![c](https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/score-c.png)![d](https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/score-d.png)![e](https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/score-e.png)![f](https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/score-f.png)
 
 ## License
 
