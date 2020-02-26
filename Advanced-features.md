@@ -1,5 +1,7 @@
 # Advanced features
 
+OLy has some features that go beyond the basic use you have learned in the [tutorial](https://github.com/openlilylib/LO-ly/wiki/Tutorial#tutorial). 
+
 ## Using an external editor
 
 Probably you are used to a particular text editor when working on LilyPond files. Of course you can use it for OLy templates as well. The path to the template files can be found (and changed) in the configuration dialog. 
@@ -8,7 +10,7 @@ Probably you are used to a particular text editor when working on LilyPond files
 
 Here you can also specify where your text editor's executable file is located. You can use any text editor like Mousepad, Notepad etc., but if you don't yet know <a href="http://frescobaldi.org/">Frescobaldi</a>, you really should give it a try.
 
-Back in the main OLy window, another button might be useful: "Open as temp. file in Ext. Editor". It saves the <em>entire</em> snippet into a <code>*.ly</code> file - not only the contents of the "Code" field, but including the other fields and the "invisible" parts between them. This file is opened in the external editor you've specified before. If you use an IDE like Frescobaldi, you can instantly preview your changes.
+Back in the main OLy window, another button might be useful: "Open as temp. file in Ext. Editor". It saves the <em>entire</em> snippet into a temporary <code>*.ly</code> file - not only the contents of the "Code" field, but including the other fields and the "invisible" parts between them. This file is opened in the external editor you've specified before. If you use an IDE like Frescobaldi, you can instantly preview your changes.
 
 ![external editor](https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/external-editor-01.png)
 
@@ -24,9 +26,13 @@ A very last word of caution: If you use a template that is modified or created b
 
 By default, OLy is pre-configured to produce PNG images, but there are more options for file formats. In general, vector formats offer better image quality (you can find an explanation here: [File formats - bitmap vs. vector](https://github.com/openlilylib/LO-ly/wiki/File-formats---bitmap-vs.-vector#file-formats---bitmap-vs-vector))
 
+<a href="http://lilypondblog.org/wp-content/uploads/2017/04/OLy02-png150-e1491491286329.gif"><img src="http://lilypondblog.org/wp-content/uploads/2017/04/OLy02-png150-e1491491286329-300x254.gif" alt="OLy02 - png150" class="aligncenter size-medium wp-image-4732" width="300" height="254"></a>
+<a href="http://lilypondblog.org/wp-content/uploads/2017/04/OLy02-svg-e1491491229526.gif"><img src="http://lilypondblog.org/wp-content/uploads/2017/04/OLy02-svg-e1491491229526-300x241.gif" alt="OLy02 - svg" class="aligncenter size-medium wp-image-4735" width="300" height="241"></a>
+
+
 This wiki has a dedicated page for all graphic file formats that can be used with OLy. Here you can find a detailed comparison with the advantages and disadvantages of each format, as well as a description of additional preparations that might be required. See [File formats](https://github.com/openlilylib/LO-ly/wiki/File-formats#file-formats). 
 
-If you don't mind installing a small piece of additional software, I would recommend to choose the **PDF to SVG** format.
+If you don't mind installing a small piece of additional software, I would recommend to choose the **[PDF to SVG](https://github.com/openlilylib/LO-ly/wiki/File-formats#pdf-to-svg)** format.
 
 ## Insert as separate images (system-by-system)
 
@@ -77,6 +83,40 @@ To avoid this problem, you can uncheck the _"insert as separate images"_ checkbo
 
 Alternatively, if you want to create a new snippet based on an existing one, you can copy its _code_ from the OLy editor window into the clipboard. Now create a new OLy object and insert the code from the clipboard.
 
-## Include template in OLy object
-
 ## Batch button (only in Writer)
+
+
+<img src="https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/batch-button-01.png">
+
+Besides the "OLy" button, there is a new "Batch" button. 
+It opens a new dialogue that lets you specify search-and-replace expressions. 
+
+<img src="https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/batch-left-01.png">
+
+This "Batch" function will not care about which objects are selected in Writer. Once you hit the "Start" button, it will iterate through all OLy objects in the document. 
+
+
+* OLy reads the object and checks if it matches your search criteria (to have all objects processed, choose "no condition"). You can specify in what field (Code, Line Width, Staff Size, ...) you want to search for a certain expression. Hint: In the _Code_ field, it's also possible to search for comments, e.g. `% first movement` or `% use smaller staff size` etc.
+* If your criteria are fulfilled, you will be asked if the object is to be processed (apart from "yes" or "no", you can also abort batch processing or choose to continue without further query).
+
+<img src="https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/ask-dialog-01.png">
+
+* The changes you requested are now applied to the content of the search field. (You can also choose "No change". This can be useful if you only want objects to be re-compiled, e.g. after editing a template or an include file.)
+* Finally, LilyPond is called to create a new image which will replace the existing one. (Just like when clicking the "LilyPond" button in the OLy editor window)
+
+During batch compilation, "anchor" and "wrap" settings will not be changed. You can choose to "Keep size & crop settings". For "Insert as separate images" and "include template in object", apart from _yes_ or _no_ you can choose to keep the actual object's settings. 
+
+<img src="https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/batch-right-02.png">
+
+The following settings will be applied as specified in the OLy config dialogue:
+* default template (Writer)
+* default line width and staff size 
+* insert images: Via clipboard (OpenOffice) / Direct (LibreOffice)
+* Include statement(s)
+* template path
+* format for image files
+* (for png format: resolution (dpi) and settings for transparent background)
+
+Regarding multi-image objects (using the "insert as separate images" option), only one of the corresponding images (the one with the lowest image number) is selected and recompiled. During this process, all other images belonging to the same object will be erased and the compilation process will produce new images (see above).
+
+The Batch button is only available in Writer documents. (Batch processing requires access to all graphic objects in the document. Unfortunately, in LibreOffice and OpenOffice only Writer documents have that feature, but it's not available in Draw or Impress.)
