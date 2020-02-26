@@ -117,7 +117,7 @@ The "**SVG [-dcrop]**" format might be the recommended option for you if you don
 
 The "**SVG**" format is the only one that has no automatic cropping, so it requires you to do that manually. See [SVG: Manual cropping](https://github.com/openlilylib/LO-ly/wiki/SVG:-Manual-cropping#svg-manual-cropping).
 
-"[SVG]" templates that date from an OLy version starting with 0.5 need some additional modification. If you haven't already done that in the past, here is a step-by-step guide: [SVG: Adapting older templates](https://github.com/openlilylib/LO-ly/wiki/SVG:-Adapting-older-templates#svg-adapting-older-templates).
+"[SVG]" templates that date from an OLy version starting with 0.5 need some additional modification. If you haven't already done that in the past, here is a step-by-step guide: [SVG - Adapting older templates](https://github.com/openlilylib/LO-ly/wiki/SVG:-Adapting-older-templates#svg-adapting-older-templates).
 
 ------
 
