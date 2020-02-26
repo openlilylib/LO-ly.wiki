@@ -72,7 +72,7 @@ All remaining parts of the template stay "invisible" to the user and cannot be c
 
 A template must at least have a <em>Code</em> section, other sections are optional. There is a template <code>Direct to LilyPond</code> which only consists of a <em>Code</em> section and contains no "invisible" parts at all. You can use it to paste ordinary <code>*.ly</code> files into your document. But please keep in mind that the resulting graphic should be smaller than your paper size.
 
-Most templates (the ones without <em>[SVG]</em> inside the file name) make use of <code>\include "lilypond-book-preamble.ly</code> which results in a cropped image. Any whitespace around the music is automatically removed.
+Most templates (the ones without <em>[SVG]</em> inside the file name) make use of <code>\include "lilypond-book-preamble.ly</code> which results in a cropped image. That means, any whitespace around the music is automatically removed. If you use the `Direct to LilyPond` template, you can manually add this line of code to get a cropped image.
 
 Below the code view, there is a dropdown field that lets you choose which template to use:
 
@@ -82,5 +82,7 @@ Of course, different templates have different default code in their <em>Code</em
 When switching the template, the code field always will update to the corresponding default code as long as you haven't made any edits yet. However, this will not happen automatically if you already made any changes. To have your current code replaced anyway, click the "Default Code" checkbox.
 
 The "Edit" button will open a new dialog where you can edit the current template. Optionally, you can save it under a new file name.
+
+If you want to modify existing templates or create your own, here is a detailed explanation of OLy's template concept: Understanding templates.
 
 
