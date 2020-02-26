@@ -76,7 +76,7 @@ Most templates (the ones without <em>[SVG]</em> inside the file name) make use o
 
 Below the code view, there is a dropdown field that lets you choose which template to use:
 
-<img src="https://github.com/KlausBlum/OLy-resources/blob/master/images/template-dropdown-01.png">
+<img src="https://github.com/KlausBlum/OLy-resources/blob/master/images/template-dropdown-02.png">
 
 Of course, different templates have different default code in their <em>Code</em> sections.
 When switching the template, the code field always will update to the corresponding default code as long as you haven't made any edits yet. However, this will not happen automatically if you already made any changes. To have your current code replaced anyway, click the "Default Code" checkbox.
