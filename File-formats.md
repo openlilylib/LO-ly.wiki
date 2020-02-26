@@ -77,13 +77,11 @@ That's all. The resulting command line will look similar to this (replace "klaus
 Between the contents of the two edit fields, OLy inserts the filename `OOoLilyPond.pdf` preceeded by the correct path, wrapped in quotation marks - and (if the checkbox is activated) the same with `OOoLilyPond.svg`.
 
 **For Windows**, a suitable third-party tool has to be installed at your own risk. 
-At the moment, the only one I know of can be found here: 
+At the moment, the only one I know of can be found <a id=footnote1source>here</a>[\*<sup>1</sup>](#footnote1): 
 
 http://blog.alivate.com.au/poppler-windows/
 
 Direct download: http://blog.alivate.com.au/wp-content/uploads/2018/10/poppler-0.68.0_x86.7z
-
-(While I don't know if I should recommend a software I barely know, all I can say is, I've been using it for several months now and to me it performs allright. Apparently it consists of the same two libraries as pdf2svg, ported to windows.) 
 
 There is no installation, you just unpack its contents to a location of your choice (for example `C:\Portable\`).
 
@@ -114,12 +112,25 @@ Windows 10 has a built-in printer driver named _"Microsoft Print to PDF"_ that w
 ### **SVG** and **SVG [-dcrop]**
 There are two different ways to use the SVG file format. It is only supported by LibreOffice (and not by OpenOffice. The latter cannot import SVG files produced by LilyPond). 
 
-Using it also requires some important preparations that are described in detail here: 
-[SVG requirements](https://github.com/openlilylib/LO-ly/wiki/SVG-requirements#svg-requirements).
-
-In short: 
-* probably you have to install some fonts. 
 * SVG format requires templates marked [SVG] in their name, SVG [-dcrop] format requires templates marked [SVG -dcrop].
+* probably you have to install some fonts, for detailed instructions see [SVG formats: Providing fonts](https://github.com/openlilylib/LO-ly/wiki/SVG-formats:-Providing-fonts#svg-formats-providing-fonts)
 
-The "SVG [-dcrop]" format might be the recommended option for you if you don't want to install additional conversion software (which would be necessary for using "PDF to SVG", see below.)
+The "**SVG [-dcrop]**" format might be the recommended option for you if you don't want to install additional conversion software (which would be necessary for using "PDF to SVG", see below.)
 
+The "**SVG**" format is the only one that has no automatic cropping, so it requires you to do that manually. See [SVG: Manual cropping](https://github.com/openlilylib/LO-ly/wiki/SVG:-Manual-cropping#svg-manual-cropping).
+
+"[SVG]" templates that date from an OLy version starting with 0.5 need some additional modification. If you haven't already done that in the past, here is a step-by-step guide: [SVG: Adapting older templates](https://github.com/openlilylib/LO-ly/wiki/SVG:-Adapting-older-templates#svg-adapting-older-templates).
+
+------
+
+<a id="footnote1">\*<sup>1)</sup></a>
+While I don't know if I should recommend a software I barely know, all I can say is, I've been using it for several months now and to me it performs allright. 
+
+Apparently it consists of the same two libraries (*poppler* and *cairo*) as pdf2svg, ported to windows. 
+
+There is no license information for this software, but as the [poppler](https://poppler.freedesktop.org/) library is licensed under [GPL v2 or v3](https://gitlab.freedesktop.org/poppler/poppler/-/blob/master/README.md#poppler-a-pdf-rendering-library), the same ought to apply as well for any software that is using it.
+
+In other words: There should be no restrictions to download and use it for OLy.
+[<sup>(back)</sup>](#footnote1source)
+
+------
