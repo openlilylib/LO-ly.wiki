@@ -62,7 +62,7 @@ Also, no additional fonts have to be installed. _Therefore, this is the file for
 However, as a second step, this PDF file has to be converted into an SVG file which then will be inserted into your LO document. 
 That means, you will have to install an additional conversion software. In OLy's Config dialogue, you need to specify the exact command line to be called. 
 
-**For Linux and Mac**, this is easy: You can install the "pdf2svg" package via your package manager. In the terminal, you can install it with `sudo apt-get install pdf2svg`.
+**For Linux and Mac**, this is easy: You can install the "pdf2svg" package via your package manager. In the terminal, you should be able to install it with `sudo apt-get install pdf2svg`.
 
 The default settings for the command line to be called should already be visible in the Config dialogue: 
 
@@ -97,8 +97,6 @@ In my case ("Klaus" is my user name) the resulting command line is:
 
 That's it. 
 
-If you know any other tools for that conversion task, I'd be happy to mention them here. (Inkscape cannot [yet?] be used for this.)
-
 ### **EPS**
 EPS is a vector format. However, there are several reasons why I would not recommend it for daily use:
 
@@ -131,6 +129,10 @@ Apparently it consists of the same two libraries (*poppler* and *cairo*) as pdf2
 There is no license information for this software, but as the [poppler](https://poppler.freedesktop.org/) library is licensed under [GPL v2 or v3](https://gitlab.freedesktop.org/poppler/poppler/-/blob/master/README.md#poppler-a-pdf-rendering-library), the same ought to apply as well for any software that is using it.
 
 In other words: There should be no restrictions to download and use it for OLy.
+
+If you know any other tools for that conversion task, I'd be happy to mention them here. (Inkscape cannot [yet?] be used for this.)
+
+
 [<sup>(back)</sup>](#footnote1source)
 
 ------
