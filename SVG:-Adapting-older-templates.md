@@ -4,7 +4,7 @@ If you have updated your templates during the installation of OLy 1.0.0 or later
 
 If your templates come from an OLy version starting with 0.5 and you did not yet prepare the templates with an `[SVG]` in their name, here is some more work for you.
 
-We now have to explicitely <a href="http://lilypond.org/doc/v2.19/Documentation/notation/fonts.html#entire-document-fonts">specify</a> the font families. Therefore we need to go to the template folder (its location can be viewed in the OLy <em>Config</em> dialog) and manually edit the template files that have <em>[SVG]</em> in their name.
+We now have to explicitely <a href="http://lilypond.org/doc/v2.19/Documentation/notation/fonts.html#entire-document-fonts">specify</a> the <a id=footnote1source>font families</a>[\*<sup>1</sup>](#footnote1). Therefore we need to go to the template folder (its location can be viewed in the OLy <em>Config</em> dialog) and manually edit the template files that have <em>[SVG]</em> in their name.
 Inside the <code>paper{...}</code> section, there is a paragraph that has been prepared for that purpose:
 
 <pre class="lilypond"><span class="lilypond-comment comment">% If LilyPond's default fonts are not installed and therefore "invisible" to other applications,
@@ -50,3 +50,11 @@ If your templates date from OLy 0.5.0 to 0.5.3, the paragraph will rather look l
 In that case, just replace it by the code given above.
 
 Phew! Now you should be able to use that SVG feature without further issues.
+
+------
+
+[\*<sup>1)</sup>](#footnote1source)
+<a id="footnote1">Unfortunately</a>, the LilyPond developers decided to make another change after V. 2.18: <code>.svg</code> graphic files created by LilyPond 2.19 no more contain font names by default. Instead, they use aliases like "serif", "sans-serif" and "monospace". While there might be <a href="http://lilypond.1069038.n5.nabble.com/markup-sans-does-not-always-give-sans-serif-output-in-svgs-in-2-19-36-td187143.html">some reasons for that decision</a>, we are therefore required to make the adjustments described above.
+
+To simplify this whole mess, as of version 1.0.0 OLy will assume that you have installed the necessary fonts as described in *[SVG formats: Providing fonts](https://github.com/openlilylib/LO-ly/wiki/SVG-formats:-Providing-fonts#svg-formats-providing-fonts)*. All `[SVG]` and `[SVG -dcrop]` templates already contain the required declarations. 
+[<sup>(back)</sup>](#footnote1source)
