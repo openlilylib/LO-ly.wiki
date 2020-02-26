@@ -131,8 +131,6 @@ There is no license information for this software, but as the [poppler](https://
 In other words: There should be no restrictions to download and use it for OLy.
 
 If you know any other tools for that conversion task, I'd be happy to mention them here. (Inkscape cannot [yet?] be used for this.)
-
-
 [<sup>(back)</sup>](#footnote1source)
 
 ------
