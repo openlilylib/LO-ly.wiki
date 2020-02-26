@@ -1,6 +1,8 @@
 # SVG: Manual cropping
 
-Standard templates in OLy make use of <code>include "lilypond-book-preamble.ly"</code>. This will <em>not</em> work with the <code>.svg</code> backend. Therefore, for every template there is a "[SVG]" version that works without <code>lilypond-book-preamble</code>. That means, however, there's no automatic cropping.
+Standard templates in OLy make use of <code>include "lilypond-book-preamble.ly"</code>. This will <em>not</em> work with the <code>.svg</code> backend. Therefore, for every template there is a "[SVG]" version that works without <code>lilypond-book-preamble</code>. 
+
+That means, however, there's no automatic **cropping** (removing empty whitespace around the musical snippet).
 Those templates use the <em>Line Width</em> field for "paper" width, and a "paper" height must be specified as well:
 
 <img src="https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/image-height-01.png">
