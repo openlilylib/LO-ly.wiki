@@ -167,9 +167,14 @@ With *Option 3* set to `##f`, you will get
   }
 }</b></pre>
 
-The captions for option checkboxes can be customized as described above:
+The captions for option checkboxes can be customized in the same way as for the input fields described above:
 
-<pre id="document">% <b>%{OOoLilyPondOption3Label%}</b>Time sig.<b>%{OOoLilyPondEnd%}</b></pre>
+<pre id="document">
+% <b>%{OOoLilyPondOption1Label%}</b>Bar numbers<b>%{OOoLilyPondEnd%}</b>
+% <b>%{OOoLilyPondOption2Label%}</b>Bars<b>%{OOoLilyPondEnd%}</b>
+% <b>%{OOoLilyPondOption3Label%}</b>Time sig.<b>%{OOoLilyPondEnd%}</b>
+% <b>%{OOoLilyPondOption4Label%}</b>Stems<b>%{OOoLilyPondEnd%}</b>
+</pre>
 
 Again, don't forget the comment sign `%` at the beginning of the line. 
 
@@ -178,11 +183,13 @@ Again, don't forget the comment sign `%` at the beginning of the line.
 A similar mechanism is used for providing a default value in the template:
 
 <pre id="document">
-% <b>%{OOoLilyPondOption1Label%}</b>Bar numbers<b>%{OOoLilyPondEnd%}</b>
-% <b>%{OOoLilyPondOption2Label%}</b>Bars<b>%{OOoLilyPondEnd%}</b>
-% <b>%{OOoLilyPondOption3Label%}</b>Time sig.<b>%{OOoLilyPondEnd%}</b>
-% <b>%{OOoLilyPondOption4Label%}</b>Stems<b>%{OOoLilyPondEnd%}</b>
+% <b>%{OOoLilyPondOption1Value%}</b>##f<b>%{OOoLilyPondEnd%}</b>
+% <b>%{OOoLilyPondOption2Value%}</b>##t<b>%{OOoLilyPondEnd%}</b>
+% <b>%{OOoLilyPondOption3Value%}</b>##f<b>%{OOoLilyPondEnd%}</b>
+% <b>%{OOoLilyPondOption4Value%}</b>##t<b>%{OOoLilyPondEnd%}</b>
 </pre>
+
+<pre id="document">% <b>%{OOoLilyPondOption3Value%}</b>##t<b>%{OOoLilyPondEnd%}</b></pre>
 
 A word on backwards compatibility: Can templates that contain those new tags be used with older OLy versions? Short answer: It depends. 
 
