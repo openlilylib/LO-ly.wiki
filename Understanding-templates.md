@@ -110,9 +110,19 @@ As setting the staff size in LilyPond requires a scheme command, the *Staff Size
 
 The captions of the four input fields can be customized inside the template using the new `OOoLilyPond...Label` command. For example, to change the "Custom 1" caption into "Transpose:", put the following line into the template code: 
 
-`% %{OOoLilyPondCustom1Label%}Transpose:%{OOoLilyPondEnd%}`
+<code>% <b>%{OOoLilyPondCustom1Label%}</b>Transpose:<b>%{OOoLilyPondEnd%}</b></code>
 
 <img src="https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/custom-fields-labeled-02.png">
+
+Similar tag pairs also exist for the "LineWidth", "StaffSize" and "Custom2" fields:
+
+<pre class="lilypond">
+% <b>%{OOoLilyPondLineWidthLabel%}</b> ... <b>%{OOoLilyPondEnd%}</b>
+% <b>%{OOoLilyPondStaffSizeLabel%}</b> ... <b>%{OOoLilyPondEnd%}</b>
+% <b>%{OOoLilyPondCustom2Label%}</b> ..... <b>%{OOoLilyPondEnd%}</b>
+</pre>
+
+
 
 * The comment sign `%` at the beginning of the line is necessary because otherwise the `Transpose:` string would be "visible" to LilyPond and certainly cause a compilation error. 
 * `OOoLilyPond` tags cannot be nested, so the above `OOoLilyPond...Label` command cannot be used inside another tag pair, e.g. the `OOoLilyPondCode` section.
@@ -162,7 +172,12 @@ Again, don't forget the comment sign `%` at the beginning of the line.
 
 A similar mechanism is used for providing a default value in the template:
 
-<pre id="document">% <b>%{OOoLilyPondOption3Value%}</b>##t<b>%{OOoLilyPondEnd%}</b></pre>
+<pre id="document">
+% <b>%{OOoLilyPondOption1Label%}</b>Bar numbers<b>%{OOoLilyPondEnd%}</b>
+% <b>%{OOoLilyPondOption2Label%}</b>Bars<b>%{OOoLilyPondEnd%}</b>
+% <b>%{OOoLilyPondOption3Label%}</b>Time sig.<b>%{OOoLilyPondEnd%}</b>
+% <b>%{OOoLilyPondOption4Label%}</b>Stems<b>%{OOoLilyPondEnd%}</b>
+</pre>
 
 A word on backwards compatibility: Can templates that contain those new tags be used with older OLy versions? Short answer: It depends. 
 
