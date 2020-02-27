@@ -189,8 +189,6 @@ A similar mechanism is used for providing a default value in the template:
 % <b>%{OOoLilyPondOption4Value%}</b>##t<b>%{OOoLilyPondEnd%}</b>
 </pre>
 
-<pre id="document">% <b>%{OOoLilyPondOption3Value%}</b>##t<b>%{OOoLilyPondEnd%}</b></pre>
-
 A word on backwards compatibility: Can templates that contain those new tags be used with older OLy versions? Short answer: It depends. 
 
 Versions up to 0.5.12 don't know those new "Option" tags. They will ignore the tag pairs as well as the code enclosed by them. This will only be a problem if both tag pairs (...True and ...False) for a checkbox are in use and must not both be omitted at the same time. 
