@@ -89,4 +89,4 @@ If you want to modify existing templates or create your own, here is a detailed 
 
 The language of the user interface can be changed by selecting a [language file](https://github.com/openlilylib/LO-ly/wiki/Config#language-file) in the Config dialog. 
 
-At the moment, apart from English, there are complete translations into French and German.
+At the moment, apart from English, there are complete translations into French and German and a partial translation into Spanish.
