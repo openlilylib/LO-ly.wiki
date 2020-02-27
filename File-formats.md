@@ -27,18 +27,19 @@ Currently, OLy supports the following formats:
 * `+` supports inserting as separate images (system-by-system)
 * `-`  images are not displayed on screen and in PDF export (only in printout).
 
+**[SVG [-dcrop]](#svg-and-svg--dcrop)**
+* `+` good image quality (vector format)
+* `-` requires dedicated templates
+* `-` requires installing additional fonts
+* `-` does not support inserting as separate images (system-by-system)
+* only usable in LibreOffice (not in OpenOffice)
+* requires LilyPond v. 2.19 (or newer)
+
 **[SVG](#svg-and-svg--dcrop)**
 * `+` good image quality (vector format)
 * `-` requires dedicated templates
 * `-` requires installing additional fonts
 * `-` no automatic cropping (must be done manually)
-* `-` does not support inserting as separate images (system-by-system)
-* only usable in LibreOffice (not in OpenOffice)
-
-**[SVG [-dcrop]](#svg-and-svg--dcrop)**
-* `+` good image quality (vector format)
-* `-` requires dedicated templates
-* `-` requires installing additional fonts
 * `-` does not support inserting as separate images (system-by-system)
 * only usable in LibreOffice (not in OpenOffice)
 
@@ -114,6 +115,7 @@ There are two different ways to use the SVG file format. It is only supported by
 * probably you have to install some fonts, for detailed instructions see [SVG formats: Providing fonts](https://github.com/openlilylib/LO-ly/wiki/SVG-formats:-Providing-fonts#svg-formats-providing-fonts)
 
 The "**SVG [-dcrop]**" format might be the recommended option for you if you don't want to install additional conversion software (which would be necessary for using "PDF to SVG", see below.)
+Attention, this requires LilyPond V. 2.19 or newer. Older LilyPond versions up to 2.18 didn't yet know the `-dcrop` parameter.
 
 The "**SVG**" format is the only one that has no automatic cropping, so it requires you to do that manually. See [SVG: Manual cropping](https://github.com/openlilylib/LO-ly/wiki/SVG:-Manual-cropping#svg-manual-cropping).
 
