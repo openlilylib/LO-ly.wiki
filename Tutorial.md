@@ -70,20 +70,16 @@ The last line changes the appearance of the editor window. It tells OLy to repla
 
 All remaining parts of the template stay "invisible" to the user and cannot be changed. Don't worry, you can modify existing templates and create your own.
 
-A template must at least have a <em>Code</em> section, other sections are optional. There is a template <code>Direct to LilyPond</code> which only consists of a <em>Code</em> section and contains no "invisible" parts at all. You can use it to paste ordinary <code>*.ly</code> files into your document. But please keep in mind that the resulting graphic should be smaller than your paper size.
-
-Most templates (the ones without <em>[SVG]</em> inside the file name) make use of <code>\include "lilypond-book-preamble.ly</code> which results in a cropped image. That means, any whitespace around the music is automatically removed. If you use the `Direct to LilyPond` template, you can manually add this line of code to get a cropped image.
-
 Below the code view, there is a dropdown field that lets you choose which template to use:
 
 <img src="https://github.com/KlausBlum/OLy-resources/blob/master/images/template-dropdown-02.png">
 
+Now you can select another template, compile (i.e. hit the "LilyPond" button) and see what you'll get. Just make sure you select templates *without* `SVG` in their name (they should only be used if you've switched to a SVG format, see [Advanced features - Other graphic file formats](https://github.com/openlilylib/LO-ly/wiki/Advanced-features#other-graphic-file-formats).
+
 Of course, different templates have different default code in their <em>Code</em> sections.
-When switching the template, the code field always will update to the corresponding default code as long as you haven't made any edits yet. However, this will not happen automatically if you already made any changes. To have your current code replaced anyway, click the "Default Code" checkbox.
+When switching the template, the code field always will update to the corresponding default code - as long as you haven't made any edits yet. However, this will not happen automatically if you already made any changes. To have your current code replaced anyway, click the "Default Code" checkbox.
 
-The "Edit" button will open a new dialog where you can edit the current template. Optionally, you can save it under a new file name.
-
-If you want to modify existing templates or create your own, here is a detailed explanation of OLy's template concept: [Understanding templates](https://github.com/openlilylib/LO-ly/wiki/Understanding-templates#understanding-templates).
+If you want to modify templates or create your own, here is a detailed explanation of OLy's template concept: [Understanding templates](https://github.com/openlilylib/LO-ly/wiki/Understanding-templates#understanding-templates).
 
 ## Language settings
 
