@@ -68,7 +68,7 @@ However, the *"insert as separate images (system-by-system)"* option cannot be u
 
 
 ## Include template in OLy object
-It's now posible to include a template inside the OLy object (the config dialogue offers you a checkbox to switch on this feature).
+It's now possible to include a template inside the OLy object (the config dialogue offers you a checkbox to switch on this feature).
 
 <img src="https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/include-template-checkbox-01.png">
 
