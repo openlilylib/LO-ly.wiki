@@ -86,7 +86,7 @@ The tags themselves don't disturb your Ly file because they are **block comments
 
 You might have noticed above that the "StaffSize" tag pair looks somewhat different: 
 
-<code>#!OOoLilyPond<b>StaffSize</b>!#  ...  #!OOoLilyPond<b>End</b>!#</code>
+<code><b>#!</b>OOoLilyPondStaffSize<b>!#</b>  ...  <b>#!</b>OOoLilyPondEnd<b>!#</b></code>
 
 The sequences `#!` and `!#` are the ***scheme*** block comments. This is required because a line like `#(set-global-staff-size 20)` is a command in *scheme* (a programming language that you don't necessarily have to love, but that you cannot avoid either when working with LilyPond).
 
