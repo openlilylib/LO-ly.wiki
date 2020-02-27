@@ -58,9 +58,9 @@ There are two ways to achieve this:
 
 2. (The easier way) As in other templates, make use of <code>\include "lilypond-book-preamble.ly"</code>.
 
-Most templates (the ones without <em>[SVG]</em> inside the file name) contain the line <code>\include "lilypond-book-preamble.ly"</code> which will make the compilation result in a cropped image. That means, any whitespace around the music is automatically removed. 
+Most templates (the ones without `SVG` inside the file name) contain the line <code>\include "lilypond-book-preamble.ly"</code> which will make the compilation result in a cropped image. That means, any whitespace around the sheet music is automatically removed. 
 
-(In [SVG -dcrop] versions of OLy's templates, you won't find the "preamble" line. Here the cropping is achieved by calling LilyPond with an additional `-dcrop` parameter. 
+(In [SVG -dcrop] versions of OLy's templates, you won't find the "preamble" line. Here the cropping is achieved by calling LilyPond with an additional `-dcrop` parameter. With [SVG] templates, there is no cropping.)
 
 ## Editing templates
 
