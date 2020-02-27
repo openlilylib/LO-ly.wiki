@@ -62,9 +62,14 @@ Most templates (the ones without `SVG` inside the file name) contain the line <c
 
 (In [SVG -dcrop] versions of OLy's templates, you won't find the "preamble" line. Here the cropping is achieved by calling LilyPond with an additional `-dcrop` parameter. With [SVG] templates, there is no cropping.)
 
+
+
+
 ## Editing templates
 
 The "Edit" button  will open a new dialog where you can edit the current template. Optionally, you can save it under a new file name.
+
+![editor object](https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/template-editor-01.png)
 
 Be careful: Changing an existing template will affect **all** OLy objects that are based on it. Therefore it might be preferrable to choose a new name. 
 
