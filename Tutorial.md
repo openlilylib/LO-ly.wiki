@@ -85,4 +85,8 @@ The "Edit" button will open a new dialog where you can edit the current template
 
 If you want to modify existing templates or create your own, here is a detailed explanation of OLy's template concept: [Understanding templates](https://github.com/openlilylib/LO-ly/wiki/Understanding-templates#understanding-templates).
 
+## Language settings
 
+The language of the user interface can be changed by selecting a [language file](https://github.com/openlilylib/LO-ly/wiki/Config#language-file) in the Config dialog. 
+
+At the moment, apart from English, there are complete translations into French and German.
