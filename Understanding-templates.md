@@ -72,10 +72,126 @@ OLy's Template editor window only has very limited capabilities. It will be much
 
 You can have direct access to your template files by opening the template folder in your File Manager / Explorer. All `*.ly` files from there will be listed in OLy's template dropdown box. If you don't know where your template folder is located on your computer, open the Config dialogue and see [Template path](https://github.com/openlilylib/LO-ly/wiki/Config#template-path).
 
+## How to use tags
+
+When you create templates of your own, make sure you have a LilyPond file that compiles without errors. The part of your code that you want to be accessible through the big editor pane in the OLy window must be enclosed in the tag pair
+<code>%{OOoLilyPond<b>Code</b>%}  ...  %{OOoLilyPond<b>End</b>%}</code>. If you want to use the small text fields, do the same with the `LineWidth`, `StaffSize`, `Custom1` and `Custom2` tag pairs. 
+
+The tags themselves don't disturb your Ly file because they are **block comments**, that means anything between the character sequence `%{` and `%}` is ignored by LilyPond upon compilation.
+
+You might have noticed above that the "StaffSize" tag pair looks somewhat different: 
+
+<code>#!OOoLilyPond<b>StaffSize</b>!#  ...  #!OOoLilyPond<b>End</b>!#</code>
+
+The sequences `#!` and `!#` are the ***scheme*** block comments. This is required because a line like `#(set-global-staff-size 20)` is a command in *scheme* (a programming language that you don't necessarily have to love, but that you cannot avoid either when working with LilyPond).
+
+Therefore, no matter if your templates use the <code><b>#!</b>OOoLilyPond...<b>!#</b></code> or <code><b>%{</b>OOoLilyPond...<b>%}</b></code> writing, OLy will use the *scheme* version for the "StaffSize" tags and the normal version for anything else.
+
+## Input fields can be turned to checkboxes
+
+<img src="https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/custom-field-01.png">
+
+The four input fields _Line Width_, _Staff Size_, _Custom 1_ and _Custom 2_ will change from text input fields to checkboxes if they are filled with a boolean value (`##t` or `##f`) AND if the current template intends to use a boolean value there. This can be helpful for usages like
+
+`ragged-right = %{OOoLilyPondCustom2%}##t%{OOoLilyPondEnd%}`
+
+which can now be treated like this:
+
+<img src="https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/custom-checkbox-03.png">
+
+As setting the staff size in LilyPond requires a scheme command, the *Staff Size* field uses scheme block comments `#!` and `!#`. Therefore, when turned into a checkbox, it also produces the scheme versions of boolean values: `#t` and `#f`.
+
 
 
 ## Customizing captions for input fields
 
+
+<img src="https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/custom-fields-unlabeled-03.png"> 
+
+The captions of the four input fields can be customized inside the template using the new `OOoLilyPond...Label` command. For example, to change the "Custom 1" caption into "Transpose:", put the following line into the template code: 
+
+`% %{OOoLilyPondCustom1Label%}Transpose:%{OOoLilyPondEnd%}`
+
+<img src="https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/custom-fields-labeled-02.png">
+
+* The comment sign `%` at the beginning of the line is necessary because otherwise the `Transpose:` string would be "visible" to LilyPond and certainly cause a compilation error. 
+* `OOoLilyPond` tags cannot be nested, so the above `OOoLilyPond...Label` command cannot be used inside another tag pair, e.g. the `OOoLilyPondCode` section.
+
+
+
 ## "Option" checkboxes
 
+<img src="https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/options-unlabeled-02.png">
+
+In addition to the input fields, there are four checkboxes that produce the boolean values `##t` or `##f`.
+Those values can "switch" sections of code on or off. For example, any code between the two tags `%{OOoLilyPondOption3True%}` and `%{OOoLilyPondEnd%}` will stay visible to LilyPond if *Option 3* is `##t`. It will be commented out using block comments `%{` and `%}` if *Option 3* is `##f`. Therefore it must not contain any further block comment signs.
+
+Likewise, code between the tags `%{OOoLilyPondOption3False%}` and `%{OOoLilyPondEnd%}` will stay visible to LilyPond if *Option 3* is `##f` and will be commented out if *Option 3* is `##t`.
+
+You can use both those pairs of tags in a template, but none of them can be used multiple times. 
+
+Here is an example from a [demo template](https://raw.githubusercontent.com/openlilylib/LO-ly/Multiple_images/extension/templates/2.12/Option%20CheckBox%20Demo.ly). When *Option 3* is set to `##t`, this is what will be passed to LilyPond:
+
+
+<pre id="document"><b>\layout {
+  \context {
+    \Staff</b>
+<span class="lilypond-comment comment">    %{OOoLilyPond<u>Option3False</u>%}</span><span class="lilypond-keyword keyword"><b>%{ </b>\remove</span> <span class="lilypond-string string">"Time_signature_engraver"<b> %}</b></span><span class="lilypond-comment comment">%{OOoLilyPondEnd%}</span><span class="lilypond-comment comment">
+    %{OOoLilyPond<u>Option3True</u>%}</span><span class="lilypond-keyword keyword"><b>\numericTimeSignature</b></span><span class="lilypond-comment comment">%{OOoLilyPondEnd%}</span>
+<b>  }
+}</b></pre>
+
+With *Option 3* set to `##f`, you will get
+
+<pre id="document"><b>
+\layout {
+  \context {
+    \Staff</b>
+<span class="lilypond-comment comment">    %{OOoLilyPond<u>Option3False</u>%}</span><b><span class="lilypond-keyword keyword">\remove</span> <span class="lilypond-string string">"Time_signature_engraver"</span></b><span class="lilypond-comment comment">%{OOoLilyPondEnd%}</span>
+<span class="lilypond-comment comment">    %{OOoLilyPond<u>Option3True</u>%}</span><span class="lilypond-keyword keyword"><b>%{ </b>\numericTimeSignature<b> %}</b></span><span class="lilypond-comment comment">%{OOoLilyPondEnd%}</span><b>
+  }
+}</b></pre>
+
+The captions for option checkboxes can be customized as described above:
+
+<pre id="document">% <b>%{OOoLilyPondOption3Label%}</b>Time sig.<b>%{OOoLilyPondEnd%}</b></pre>
+
+Again, don't forget the comment sign `%` at the beginning of the line. 
+
+<img src="https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/options-labeled-02.png">
+
+A similar mechanism is used for providing a default value in the template:
+
+<pre id="document">% <b>%{OOoLilyPondOption3Value%}</b>##t<b>%{OOoLilyPondEnd%}</b></pre>
+
+A word on backwards compatibility: Can templates that contain those new tags be used with older OLy versions? Short answer: It depends. 
+
+Versions up to 0.5.12 don't know those new "Option" tags. They will ignore the tag pairs as well as the code enclosed by them. This will only be a problem if both tag pairs (...True and ...False) for a checkbox are in use and must not both be omitted at the same time. 
+
+
 ## Include template in OLy object
+
+It's also possible to include a template inside the OLy object (the config dialogue offers you a checkbox to switch on this feature).
+
+<img src="https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/include-template-checkbox-01.png">
+
+If you send your document to someone else, now you don't have to worry about missing templates.
+
+To save an included template as `*.ly` file again, click the "Edit" button at the template section of the OLy Editor window. The template editor opens and shows the content of the template. Here you can modify it and save it under the default name or a new name. 
+
+<img src="https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/template-included-01.png">
+
+Below the "Template" field, OLy will now indicate if the template is found in a location other than the template folder, i.e. a subfolder or the containing LO document's folder or included in the OLy object. There is also a hint if no template with the given name is found.
+
+If you have old templates that you don't actively use anymore, but which might still be needed for older documents, you can put them in an subfolder of your regular template folder. They won't be shown in the template list of the editor window, but OLy will still find them if an object needs them.
+
+<img src="https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/template-subfolder-01.png">
+
+When an OLy object is opened for editing, OLy will look for a template with a matching name in the following order: 
+
+1. Templates that are included in the object have highest priority. They will be used even if a template with the same name can be found inside the template folder. 
+2. Next, OLy checks if a matching template file can be found in the folder where the LibreOffice / OpenOffice document file is stored. Templates that are located there will also have priority over the built-in ones. 
+3. Now OLy looks in its regular template folder. 
+4. If the template folder does not contain a matching file, its subfolders will be scanned.
+
+You can also directly type in a template's name. This also works with templates in subfolders or the LO document's folder.
