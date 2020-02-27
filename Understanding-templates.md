@@ -206,7 +206,7 @@ To save an included template as `*.ly` file again, click the "Edit" button at th
 
 <img src="https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/template-included-01.png">
 
-Below the "Template" field, OLy will now indicate if the template is found in a location other than the template folder, i.e. a subfolder or the containing LO document's folder or included in the OLy object. There is also a hint if no template with the given name is found.
+Below the "Template" field, OLy will indicate if the template is found in a location other than the template folder, i.e. a subfolder or the containing LO document's folder or included in the OLy object. There is also a hint if no template with the given name is found.
 
 If you have old templates that you don't actively use anymore, but which might still be needed for older documents, you can put them in an subfolder of your regular template folder. They won't be shown in the template list of the editor window, but OLy will still find them if an object needs them.
 
