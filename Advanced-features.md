@@ -1,6 +1,6 @@
 # Advanced features
 
-OLy has some features that go beyond the basic use you have learned in the [tutorial](https://github.com/openlilylib/LO-ly/wiki/Tutorial#tutorial). 
+OLy has some more features that go beyond the basic use you have learned in the [tutorial](https://github.com/openlilylib/LO-ly/wiki/Tutorial#tutorial). 
 
 ## Using an external editor
 
