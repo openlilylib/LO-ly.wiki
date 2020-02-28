@@ -86,3 +86,9 @@ If you want to modify templates or create your own, here is a detailed explanati
 The language of the user interface can be changed by selecting a [language file](https://github.com/openlilylib/LO-ly/wiki/Config#language-file) in the Config dialog. 
 
 At the moment, apart from English, there are complete translations into French and German and a partial translation into Spanish.
+
+------
+
+Up to here you have learned everything you need to know to use OLy. Now you can start creating exercise sheets, class test etc.  :-)
+
+If you want to know what else OLy can offer you beyond that, you can continue reading here: [Advanced features](https://github.com/openlilylib/LO-ly/wiki/Advanced-features#advanced-features).
