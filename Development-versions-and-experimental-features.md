@@ -1,10 +1,8 @@
 # Development versions and experimental features
 
-* [OOoLilyPond 0.5.12.06-alpha](https://github.com/openlilylib/LO-ly/releases/download/0.5.12.06alpha/OOoLilyPond-0.5.12-06alpha.oxt)
+* [OOoLilyPond 0.5.12rc7](https://github.com/openlilylib/LO-ly/releases/download/0.5.12rc7/OOoLilyPond-0.5.12rc7.oxt)
 
-The features described here are still in development state. They are not yet available in a regular release.
-
-Development versions can still be full of bugs.  ;-)
+The features described here will be available in the next regular release 1.0.0
 
 ## Insert as separate images (system-by-system)
 If the snippet contains multiple lines, OLy can insert each of them as a separate image (like the system-by-system insertion mode does in lyLuaTEX). Between these images, OLy then starts new paragraphs.
