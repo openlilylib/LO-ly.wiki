@@ -98,3 +98,4 @@ Use the left / right arrow buttons here to switch to the previous / next error.
 
 ![editor-error-01](https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/editor-error-01.png)
 
+
