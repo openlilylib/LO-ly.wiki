@@ -6,6 +6,8 @@ The **most recent version** is a pre-release (development version, translations 
 
 * [OOoLilyPond 0.5.12rc7](https://github.com/openlilylib/LO-ly/releases/download/0.5.12rc7/OOoLilyPond-0.5.12rc7.oxt)
 
+Once translations are complete (and no further bugs appear), this version will be released as OOoLilyPond 1.0.0 as I now would consider it as stable.
+
 Description see https://github.com/openlilylib/LO-ly/wiki/Development-versions-and-experimental-features
 
 ## Download the latest version:
