@@ -18,6 +18,6 @@ After restarting, LibreOffice will have a new "OLy" toolbar in Writer, Draw and 
 
 * By the way: Please make sure that you have [LilyPond](http://www.lilypond.org/) installed on your Computer. ;-)
 
-Congratulations - you are now ready for the next chapter: [Introduction](https://github.com/openlilylib/LO-ly/wiki/Introduction#introduction).
+Congratulations - you are now ready for the next chapter: [Tutorial](https://github.com/openlilylib/LO-ly/wiki/Tutorial).
 
 
