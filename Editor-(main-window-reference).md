@@ -7,9 +7,9 @@ The white editor pane at the top offers a simple text editor.
 When editing an existing snippet, you will find its actual LilyPond code here. 
 When creating a new snippet, the editor will contain some default code from the [template](https://github.com/openlilylib/LO-ly/wiki/Editor-(main-window-reference)#template) you've chosen. 
 
-<a href="http://lilypondblog.org/wp-content/uploads/2017/03/OLy-Editor-Window-02-1.gif"><img class="aligncenter wp-image-4674 size-medium" src="http://lilypondblog.org/wp-content/uploads/2017/03/OLy-Editor-Window-02-1-300x276.gif" width="300" height="276" /></a>
+![editor-top-01](https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/editor-top-01.png)
 
-Below the editor pane there are two buttons that support the use of an external code editor (see [Easier editing](https://github.com/openlilylib/LO-ly/wiki/Introduction#easier-editing)):
+Below the editor pane there are two buttons that support the use of an external code editor (see [Using an external editor](https://github.com/openlilylib/LO-ly/wiki/Advanced-features#using-an-external-editor)):
 
 * ### Open as temp. file in Ext. Editor
 saves the current code into a temporary file which is then opened in the external editor.
@@ -21,6 +21,8 @@ re-imports the contents of the same file back into OLy's editor.
 This checkbox shows if the editor still shows the unchanged default code from the selected template. The mark is removed once you apply any change to the code. 
 When clicking on the checkbox, you will be asked if you want to reset your code to the template's default code. Be careful: If you confirm now, your changes will be lost. 
 
+![editor-right-01](https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/editor-right-01.png)
+
 ### Template
 This dropdown box lets you choose a template on which your snippet will be based. 
 
@@ -28,7 +30,7 @@ Changing the template will complete the editor with the default code from the ne
 
 (See [Templates](https://github.com/openlilylib/LO-ly/wiki/Introduction#templates) for more information OLy's template-based concept.)
 
-### Edit
+### "Edit" button
 Clicking this button opens a simple text editor that lets you modify the selected template or create a new one. Attention: Changes will affect every document on your system that uses this template, so be careful! 
 
 * ### Line Width
@@ -39,6 +41,8 @@ These four fields provide access to certain sections of the actual template.
 (See [Templates](https://github.com/openlilylib/LO-ly/wiki/Introduction#templates) for more information OLy's template-based concept.)
 
 The "**Default**" checkboxes below will get unmarked once you apply changes to those fields. Clicking on them brings back the default contents.
+
+![editor-left-01](https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/editor-left-01.png)
 
 ## "Anchor" and "Wrap" options
 (only for Writer documents)
