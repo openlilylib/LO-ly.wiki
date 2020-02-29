@@ -2,8 +2,13 @@
 
 This dialogue window offers the settings to customize OLy to your needs.
 
+![config-default-01](https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/config-default-01.png)
+
 ## Default values for Writer / for Impress and Draw
+
 Here you can set the default values for OLy. There are independent settings for Writer and for Impress/Draw.
+
+![config-default-values-01](https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/config-default-values-01.png)
 
 ### Template
 Choose the template that will be selected when creating a new OLy object. 
@@ -28,11 +33,11 @@ choose if this option in the OLy editor will be turned on or off by default.
 
 ## Appearance
 
+![config-appearance-01](https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/config-appearance-01.png)
+
 ### Language file
 
 The language of the user interface can be changed by selecting a language file in the <em>Config</em> dialog.
-
-<a href="http://lilypondblog.org/wp-content/uploads/2017/04/OLy02-Language01.gif"><img src="http://lilypondblog.org/wp-content/uploads/2017/04/OLy02-Language01-300x297.gif" alt="OLy02-Language01" class="aligncenter size-medium wp-image-4790" width="300" height="297"></a>
 
 At the moment, English, French and German are available, and we have a partial translation into Spanish. OLy will offer you all files that it can find in the [language file path](https://github.com/openlilylib/LO-ly/wiki/Config/_edit#language-file-path) (its location can be found below in the <em>Config</em> dialog). Those language files contain all the strings that OLy needs for dialogs and messages.
 
@@ -44,6 +49,8 @@ If you are interested in doing such a work, you can [contact me](https://github.
 Here you can specify what font will be used in the editor pane of OLy's main window. Unfortunately, LibreOffice does not offer a dialogue to comfortably choose fonts. However, you can use the dropdown box in LibreOffice Writer to choose a font and copy-paste its name here. 
 
 ## Paths, executables etc.
+
+![config-paths-01](https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/config-paths-01.png)
 
 ### Include statement(s)
 
@@ -108,10 +115,15 @@ Only if no image could be created at all, this will be indicated by an error mes
 
 ## Format
 
+![format-dropdown-01](https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/format-dropdown-01.png)
+
 This dropdown box lets you choose which graphic file format OLy will use to insert musical snippets into your document. 
 There is a dedicated page for this subject: [File formats](https://github.com/openlilylib/LO-ly/wiki/File-formats#file-formats).
 
 ## Buttons
+
+![config-buttons-01](https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/config-buttons-01.png)
+
 ### Restore Templates
 restores the original templates delivered with OLy. Your actual template files will be backed up in a subfolder, so nothing will be lost if you accidentally hit this button. You can delete that subfolder if you don't need to keep it. 
 
