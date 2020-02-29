@@ -51,7 +51,7 @@ These checkboxes can "switch" sections of your template on or off. See [Understa
 * ### Custom 1
 * ### Custom 2
 These four fields provide access to certain sections of the actual template. 
-(See [Templates](https://github.com/openlilylib/LO-ly/wiki/Introduction#templates) for more information OLy's template-based concept.)
+(See [Templates](https://github.com/openlilylib/LO-ly/wiki/Tutorial#templates) for more information OLy's template-based concept.)
 
 The "**Default**" checkboxes below will get unmarked once you apply changes to those fields. Clicking on them brings back the default contents.
 
@@ -78,7 +78,7 @@ Here you can pre-configure how LibreOffice / OpenOffice will treat the resulting
 
 If you are editing an existing OLy object, this option makes OLy remember its dimensions and settings for eventually cropped edges. The same settings will be re-applied to the image after editing. 
 
-This option can be helpful when you use the SVG file format which requires [manual cropping](https://github.com/openlilylib/LO-ly/wiki/SVG-requirements#1-manual-cropping).
+This option can be helpful when you use the SVG file format which requires [manual cropping](https://github.com/openlilylib/LO-ly/wiki/SVG:-Manual-cropping#svg-manual-cropping).
 
 ## Insert as separate images (system-by-system)
 
