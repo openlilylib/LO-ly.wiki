@@ -66,7 +66,7 @@ When splitting a score into separate images, LilyPond cannot adjust spacing betw
 
 
 In
-<a id="choosing-images">
+<a id="selecting-images">
 case </a>
 you only need a subset of the images belonging to your snippet, you can simply erase the ones you don't want to keep. But once your snippet gets re-compiled, all of the images will be back again.
 
