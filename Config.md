@@ -39,7 +39,7 @@ choose if this option in the OLy editor will be turned on or off by default.
 
 The language of the user interface can be changed by selecting a language file in the <em>Config</em> dialog.
 
-At the moment, English, French and German are available, and we have a partial translation into Spanish. OLy will offer you all files that it can find in the [language file path](https://github.com/openlilylib/LO-ly/wiki/Config/_edit#language-file-path) (its location can be found below in the <em>Config</em> dialog). Those language files contain all the strings that OLy needs for dialogs and messages.
+At the moment, English, French and German are available, and we have a partial translation into Spanish. OLy will offer you all files that it can find in the [language file path](https://github.com/openlilylib/LO-ly/wiki/Config#language-file-path) (its location can be found below in the <em>Config</em> dialog). Those language files contain all the strings that OLy needs for dialogs and messages.
 
 In case you think that your native language is missing here, and you feel like contributing some work, you can translate one of [those files](https://github.com/openlilylib/LO-ly/tree/master/extension/Language) into your language. They contain some helpful comments (that don't need to be translated), so you will easily find your way.
 If you are interested in doing such a work, you can [contact me](https://github.com/openlilylib/LO-ly/wiki#envelope) or open an [issue](https://github.com/openlilylib/LO-ly/issues) here on GitHub.
@@ -70,7 +70,7 @@ In addition, OLy will first look for include files in the folder where your Libr
 
 ### Language file path
 
-The path where OLy looks for [language files](https://github.com/openlilylib/LO-ly/wiki/Config/_edit#language-file). Usually, there is no need to change the default setting. 
+The path where OLy looks for [language files](https://github.com/openlilylib/LO-ly/wiki/Config#language-file). Usually, there is no need to change the default setting. 
 
 ### Template path
 
