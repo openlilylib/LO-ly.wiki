@@ -83,7 +83,7 @@ To avoid this problem, you can uncheck the _"insert as separate images"_ checkbo
 
 Alternatively, if you want to create a new snippet based on an existing one, you can copy its _code_ from the OLy editor window into the clipboard. Now create a new OLy object and insert the code from the clipboard.
 
-## Batch button (only in Writer)
+## Batch processing (only in Writer)
 
 
 <img src="https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/batch-button-01.png">
