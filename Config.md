@@ -74,7 +74,7 @@ The path where OLy looks for [language files](https://github.com/openlilylib/LO-
 
 ### Template path
 
-The path where OLy looks for [templates](https://github.com/openlilylib/LO-ly/wiki/Introduction#templates). Again, there is no need to change the default setting. 
+The path where OLy looks for [templates](https://github.com/openlilylib/LO-ly/wiki/Tutorial#templates). Again, there is no need to change the default setting. 
 
 Like include files, templates received from other users can be placed in the folder of the containing Office document. When opening an OLy object, here is the first place where OLy looks for a matching template. 
 
@@ -85,7 +85,7 @@ Templates in subfolders are recognized, but they won't be listed in the Editor w
 
 ### Ext. Editor Executable
 
-Here you can specify the executable file of an [external text editor](https://github.com/openlilylib/LO-ly/wiki/Introduction#easier-editing). With the "Select" button you can use a dialogue window from your OS to pick the right file. 
+Here you can specify the executable file of an [external text editor](https://github.com/openlilylib/LO-ly/wiki/Advanced-features#using-an-external-editor). With the "Select" button you can use a dialogue window from your OS to pick the right file. 
 
 For **Windows**, the complete path must be given. 
 
@@ -95,7 +95,7 @@ For **Linux** and **Mac**, the name of the executable file without path should b
 
 As of Version 0.5.11, OLy supports calling an external PDF-to-SVG conversion software. Its command line can be configured here. 
 
-A detailed explanation can be found in the [PDF to SVG section](https://github.com/openlilylib/LO-ly/wiki/Config#pdf-to-svg) of this page. 
+A detailed explanation can be found in [File formats: PDF to SVG](https://github.com/openlilylib/LO-ly/wiki/File-formats#pdf-to-svg) of this page. 
 
 ### LilyPond Executable
 
