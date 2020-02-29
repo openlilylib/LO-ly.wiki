@@ -26,7 +26,7 @@
 
 ### [Editor (main window reference)](https://github.com/openlilylib/LO-ly/wiki/Editor-(main-window-reference)#editor-main-window-reference)
 
-### [**Configuration dialogue**](https://github.com/openlilylib/LO-ly/wiki/Config#configuration-dialogue)
+### [**Configuration dialogue (reference)**](https://github.com/openlilylib/LO-ly/wiki/Config#configuration-dialogue)
 + [Default values](https://github.com/openlilylib/LO-ly/wiki/Config#default-values-for-writer--for-impress-and-draw)
 + [Appearance](https://github.com/openlilylib/LO-ly/wiki/Config#appearance)
 + [Paths, executables etc.](https://github.com/openlilylib/LO-ly/wiki/Config#paths-executables-etc)
