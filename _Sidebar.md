@@ -14,7 +14,7 @@
 + [Using an external editor](https://github.com/openlilylib/LO-ly/wiki/Advanced-features#using-an-external-editor)
 + [Other graphic file formats](https://github.com/openlilylib/LO-ly/wiki/Advanced-features#other-graphic-file-formats)
 + [Separate images](https://github.com/openlilylib/LO-ly/wiki/Advanced-features#insert-as-separate-images-system-by-system)
-+ [Batch processing](https://github.com/openlilylib/LO-ly/wiki/Advanced-features/_edit#batch-processing-only-in-writer)
++ [Batch processing](https://github.com/openlilylib/LO-ly/wiki/Advanced-features#batch-processing-only-in-writer)
 
 ### [Understanding templates](https://github.com/openlilylib/LO-ly/wiki/Understanding-templates#understanding-templates)
 + [Input fields](https://github.com/openlilylib/LO-ly/wiki/Understanding-templates#input-fields)
