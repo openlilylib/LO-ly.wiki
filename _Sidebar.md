@@ -34,6 +34,7 @@
 + [Buttons](https://github.com/openlilylib/LO-ly/wiki/Config#buttons)
 
 ### [File formats](https://github.com/openlilylib/LO-ly/wiki/File-formats#file-formats)
+[PNG](https://github.com/openlilylib/LO-ly/wiki/File-formats#png) | [PNG to SVG](https://github.com/openlilylib/LO-ly/wiki/File-formats#pdf-to-svg) | [SVG](https://github.com/openlilylib/LO-ly/wiki/File-formats#svg-and-svg--dcrop) | [EPS](https://github.com/openlilylib/LO-ly/wiki/File-formats#eps)
 + [SVG: providing fonts](https://github.com/openlilylib/LO-ly/wiki/SVG-formats:-Providing-fonts#svg-formats-providing-fonts)
 + [SVG: adapting older templates](https://github.com/openlilylib/LO-ly/wiki/SVG:-Adapting-older-templates#svg-adapting-older-templates)
 + [SVG: manual cropping](https://github.com/openlilylib/LO-ly/wiki/SVG:-Manual-cropping#svg-manual-cropping)
