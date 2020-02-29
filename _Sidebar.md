@@ -4,12 +4,11 @@
 
 ### [**Installation**](https://github.com/openlilylib/LO-ly/wiki/Installation#installation)
 
-### [**Introduction**](https://github.com/openlilylib/LO-ly/wiki/Introduction#introduction)
-+ [Launching for the first time](https://github.com/openlilylib/LO-ly/wiki/Introduction#launching-for-the-first-time)
-+ [How to work with OLy](https://github.com/openlilylib/LO-ly/wiki/Introduction#how-to-work-with-oly)
-+ [Templates](https://github.com/openlilylib/LO-ly/wiki/Introduction#templates)
-+ [Easier editing](https://github.com/openlilylib/LO-ly/wiki/Introduction#easier-editing)
-+ [Graphic file formats](https://github.com/openlilylib/LO-ly/wiki/Introduction#graphic-file-formats)
+### [**Tutorial**](https://github.com/openlilylib/LO-ly/wiki/Tutorial#tutorial)
++ [Launching for the first time](https://github.com/openlilylib/LO-ly/wiki/Tutorial#launching-for-the-first-time)
++ [How to work with OLy](https://github.com/openlilylib/LO-ly/wiki/Tutorial#how-to-work-with-oly)
++ [Templates](https://github.com/openlilylib/LO-ly/wiki/Tutorial#templates)
++ [Language settings](https://github.com/openlilylib/LO-ly/wiki/Tutorial#language-settings)
 
 ### [Editor (main window reference)](https://github.com/openlilylib/LO-ly/wiki/Editor-(main-window-reference)#editor-main-window-reference)
 
