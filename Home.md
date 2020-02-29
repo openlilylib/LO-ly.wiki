@@ -6,10 +6,10 @@ OOoLilyPond (OLy) is a LibreOffice/OpenOffice extension to include LilyPond musi
 
 ## Installation
 
-Being a [LibreOffice]/[OpenOffice] extension, you need a version of LibreOffice / OpenOffice installed on your computer, first.  
-  Second, the music engraving software [LilyPond] must be installed on your system.  
-  Then just download the latest OLy release from the [download] page.  
-  The extension can be installed either by opening it with LibreOffice or by following these steps in the menu:
+* Being a [LibreOffice]/[OpenOffice] extension, you need a version of LibreOffice / OpenOffice installed on your computer, first.  
+* Second, the music engraving software [LilyPond] must be installed on your system.  
+* Then just download the latest OLy release from the [download] page.  
+* The extension can be installed either by opening it with LibreOffice or by following these steps in the menu:
 
 *Extras > Extension Manager… > Add…*
 
@@ -39,8 +39,7 @@ OOoLilyPond (OLy) works with recent versions of LibreOffice and OpenOffice. Olde
 
 Update: Some partial incompatibilities have occured in LibreOffice 6.1.0 to 6.1.4 - see [Issue 22].
 
-Any content (LilyPond code, templates, OLy configuration files) created with/for OLy 0.4.x will work with OLy 0.5.x - and vice versa. (Fully compatible, forward and backward.)
-Older snippets created with OLy 0.3.x will also work with 0.4.x and 0.5.x, but not (necessarily) vice versa.
+Any content (LilyPond code, templates, OLy configuration files) created with/for older OLy versions (OLy 0.3.x, OLy 0.4.x, OLy 0.5.x) will work with OLy 1.0.x, but not necessarily vice versa.
 
 
 [LibreOffice]: http://libreoffice.org/
