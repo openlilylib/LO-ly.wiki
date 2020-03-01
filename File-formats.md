@@ -50,7 +50,7 @@ No additional steps have to be taken before using it.
 
 The **Resolution** for PNG images can be specified. The default value (300) should be usable. Increasing this value will raise image quality, but also the file size.
 
-However, PNG is not the best choice with regard to image quality: [File formats - bitmap vs. vector](https://github.com/openlilylib/LO-ly/wiki/File-formats:-bitmap-vs.-vector#file-formats-bitmap-vs-vector).
+However, PNG is not the best choice with regard to image quality: [File formats - bitmap vs. vector](https://github.com/openlilylib/LO-ly/wiki/File-formats-bitmap-vs.-vector#file-formats-bitmap-vs-vector).
 
 Furthermore, PNG does not support the *"insert as separate images (system-by-system)"* option.
 
@@ -112,14 +112,14 @@ Windows 10 has a built-in printer driver named _"Microsoft Print to PDF"_ that w
 There are two different ways to use the SVG file format. It is only supported by LibreOffice (and not by OpenOffice. The latter cannot import SVG files produced by LilyPond). 
 
 * SVG format requires templates marked [SVG] in their name, SVG [-dcrop] format requires templates marked [SVG -dcrop].
-* probably you have to install some fonts, for detailed instructions see [SVG formats: Providing fonts](https://github.com/openlilylib/LO-ly/wiki/SVG-formats:-Providing-fonts#svg-formats-providing-fonts)
+* probably you have to install some fonts, for detailed instructions see [SVG formats: Providing fonts](https://github.com/openlilylib/LO-ly/wiki/SVG-formats-Providing-fonts#svg-formats-providing-fonts)
 
 The "**SVG [-dcrop]**" format might be the recommended option for you if you don't want to install additional conversion software (which would be necessary for using "PDF to SVG", see below.)
 Attention, this requires LilyPond V. 2.19 or newer. Older LilyPond versions up to 2.18 didn't yet know the `-dcrop` parameter.
 
-The "**SVG**" format is the only one that has no automatic cropping, so it requires you to do that manually. See [SVG: Manual cropping](https://github.com/openlilylib/LO-ly/wiki/SVG:-Manual-cropping#svg-manual-cropping).
+The "**SVG**" format is the only one that has no automatic cropping, so it requires you to do that manually. See [SVG: Manual cropping](https://github.com/openlilylib/LO-ly/wiki/SVG-Manual-cropping#svg-manual-cropping).
 
-"[SVG]" templates that date from an OLy version starting with 0.5 need some additional modification. If you haven't already done that in the past, here is a step-by-step guide: [SVG - Adapting older templates](https://github.com/openlilylib/LO-ly/wiki/SVG:-Adapting-older-templates#svg-adapting-older-templates).
+"[SVG]" templates that date from an OLy version starting with 0.5 need some additional modification. If you haven't already done that in the past, here is a step-by-step guide: [SVG - Adapting older templates](https://github.com/openlilylib/LO-ly/wiki/SVG-Adapting-older-templates#svg-adapting-older-templates).
 
 ------
 
