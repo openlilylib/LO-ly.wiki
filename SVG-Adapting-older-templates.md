@@ -56,5 +56,5 @@ Phew! Now you should be able to use that SVG feature without further issues.
 [\*<sup>1)</sup>](#footnote1source)
 <a id="footnote1">Unfortunately</a>, the LilyPond developers decided to make another change after V. 2.18: <code>.svg</code> graphic files created by LilyPond 2.19 no more contain font names by default. Instead, they use aliases like "serif", "sans-serif" and "monospace". While there might be <a href="http://lilypond.1069038.n5.nabble.com/markup-sans-does-not-always-give-sans-serif-output-in-svgs-in-2-19-36-td187143.html">some reasons for that decision</a>, we are therefore required to make the adjustments described above.
 
-To simplify this whole mess, as of version 1.0.0 OLy will assume that you have installed the necessary fonts as described in *[SVG formats: Providing fonts](https://github.com/openlilylib/LO-ly/wiki/SVG-formats:-Providing-fonts#svg-formats-providing-fonts)*. All `[SVG]` and `[SVG -dcrop]` templates already contain the required declarations. 
+To simplify this whole mess, as of version 1.0.0 OLy will assume that you have installed the necessary fonts as described in *[SVG formats: Providing fonts](https://github.com/openlilylib/LO-ly/wiki/SVG-formats-Providing-fonts#svg-formats-providing-fonts)*. All `[SVG]` and `[SVG -dcrop]` templates already contain the required declarations. 
 [<sup>(back)</sup>](#footnote1source)
