@@ -15,7 +15,7 @@ However, there are some requirements:
 * The snippet must include `lilypond-book-preamble.ly`. The preamble not only removes white borders but also produces separate image files. Instead of one file `OOoLilyPond.*` you get multiple files `OOoLilyPond-1.*`, `OOoLilyPond-2.*` etc. OLy inserts them and starts new paragraphs between them.
 * For this to work, the "Anchor" setting must be "as character".
 * The "Insert images" method should be set to "Direct (LibreOffice)". Inserting "via Clipboard" combined with inserting paragraphs sometimes leads to wrong positioning of objects.
-* File format must be ["pdf to svg"](https://github.com/openlilylib/LO-ly/wiki/Config#pdf-to-svg) (recommended, additional software required for Windows) or "eps" (not usable in LibreOffice). (`lilypond-book-preamble.ly` only produces separate `eps` and `pdf` files.)
+* File format must be ["pdf to svg"](https://github.com/openlilylib/LO-ly/wiki/File-formats#pdf-to-svg) (recommended, additional software required for Windows) or "eps" (not usable in LibreOffice). (`lilypond-book-preamble.ly` only produces separate `eps` and `pdf` files.)
 
 <img src="https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/separate-images-checkbox-01.png">
 
@@ -58,7 +58,7 @@ ToDo:
 
 ## New graphic file format: svg [-dcrop]
 
-OLy now offers an additional way to use the **svg** graphic file format together with the `-dcrop` parameter. As with the "normal" **svg** format, it [requires some additional fonts to be installed](https://github.com/KlausBlum/OLy-resources/blob/master/pages/SVG%20requirements%20100.md), but there is automatic cropping due to the `-dcrop` parameter. 
+OLy now offers an additional way to use the **svg** graphic file format together with the `-dcrop` parameter. As with the "normal" **svg** format, it [requires some additional fonts to be installed](https://github.com/openlilylib/LO-ly/wiki/SVG-formats-Providing-fonts#svg-formats-providing-fonts), but there is automatic cropping due to the `-dcrop` parameter. 
 
 However, the *"insert as separate images (system-by-system)"* option cannot be used with both svg formats.
 
@@ -171,7 +171,7 @@ Likewise, code between the tags `%{OOoLilyPondOption3False%}` and `%{OOoLilyPond
 
 You can use both those pairs of tags in a template, but none of them can be used multiple times. 
 
-Here is an example from a [demo template](https://raw.githubusercontent.com/openlilylib/LO-ly/Multiple_images/extension/templates/2.12/Option%20CheckBox%20Demo.ly). When *Option 3* is set to `##t`, this is what will be passed to LilyPond:
+Here is an example from a [demo template](https://raw.githubusercontent.com/openlilylib/LO-ly/master/extension/templates/2.12/Option%20CheckBox%20Demo.ly). When *Option 3* is set to `##t`, this is what will be passed to LilyPond:
 
 
 <pre id="document"><b>\layout {
