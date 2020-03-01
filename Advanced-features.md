@@ -46,7 +46,7 @@ However, there are some requirements:
 * The snippet must include `lilypond-book-preamble.ly`. The preamble not only removes white borders but also produces separate image files. Instead of one file `OOoLilyPond.*` you get multiple files `OOoLilyPond-1.*`, `OOoLilyPond-2.*` etc. OLy inserts them and starts new paragraphs between them.
 * For this to work, the "Anchor" setting must be "as character".
 * The "Insert images" method should be set to "Direct (LibreOffice)". Inserting "via Clipboard" combined with inserting paragraphs sometimes leads to wrong positioning of objects.
-* File format must be ["pdf to svg"](https://github.com/openlilylib/LO-ly/wiki/Config#pdf-to-svg) (recommended, additional software required for Windows) or "eps" (not usable in LibreOffice). (`lilypond-book-preamble.ly` only produces separate `eps` and `pdf` files.)
+* File format must be ["pdf to svg"](https://github.com/openlilylib/LO-ly/wiki/File-formats#pdf-to-svg) (recommended, additional software required for Windows) or "eps" (not usable in LibreOffice). (`lilypond-book-preamble.ly` only produces separate `eps` and `pdf` files.)
 
 <img src="https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/separate-images-checkbox-01.png">
 
@@ -65,10 +65,7 @@ When splitting a score into separate images, LilyPond cannot adjust spacing betw
 <img src="https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/erase-siblings-03.png">
 
 
-In
-<a id="selecting-images">
-case </a>
-you only need a subset of the images belonging to your snippet, you can simply erase the ones you don't want to keep. But once your snippet gets re-compiled, all of the images will be back again.
+In <a id="selecting-images"> case </a> you only need a subset of the images belonging to your snippet, you can simply erase the ones you don't want to keep. But once your snippet gets re-compiled, all of the images will be back again.
 
 There is a better way to achieve this: Use the "from" and "to" fields to specify a first and a last image number, and OLy will only insert the images belonging to the specified range. 
 
