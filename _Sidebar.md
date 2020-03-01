@@ -37,9 +37,9 @@
 | [PNG](https://github.com/openlilylib/LO-ly/wiki/File-formats#png) | [PDF to SVG](https://github.com/openlilylib/LO-ly/wiki/File-formats#pdf-to-svg) |
 
 | [SVG (dcrop)](https://github.com/openlilylib/LO-ly/wiki/File-formats#svg-and-svg--dcrop) | [EPS](https://github.com/openlilylib/LO-ly/wiki/File-formats#eps) |
-+ [SVG: providing fonts](https://github.com/openlilylib/LO-ly/wiki/SVG-formats:-Providing-fonts#svg-formats-providing-fonts)
-+ [SVG: adapting older templates](https://github.com/openlilylib/LO-ly/wiki/SVG:-Adapting-older-templates#svg-adapting-older-templates)
-+ [SVG: manual cropping](https://github.com/openlilylib/LO-ly/wiki/SVG:-Manual-cropping#svg-manual-cropping)
++ [SVG: providing fonts](https://github.com/openlilylib/LO-ly/wiki/SVG-formats-Providing-fonts#svg-formats-providing-fonts)
++ [SVG: adapting older templates](https://github.com/openlilylib/LO-ly/wiki/SVG-Adapting-older-templates#svg-adapting-older-templates)
++ [SVG: manual cropping](https://github.com/openlilylib/LO-ly/wiki/SVG-Manual-cropping#svg-manual-cropping)
 + [Bitmap vs. vector](https://github.com/openlilylib/LO-ly/wiki/File-formats---bitmap-vs.-vector#file-formats---bitmap-vs-vector)
 
 ### [V 1.0 - What's new](https://github.com/openlilylib/LO-ly/wiki/Development-versions-and-experimental-features#development-versions-and-experimental-features)
