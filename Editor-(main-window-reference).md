@@ -4,7 +4,7 @@
 
 The white editor pane at the top offers a simple text editor. 
 
-When editing an existing snippet, you will find its actual LilyPond code here. 
+When editing an existing snippet, you will find its current LilyPond code here. 
 When creating a new snippet, the editor will contain some default code from the [template](https://github.com/openlilylib/LO-ly/wiki/Editor-(main-window-reference)#template) you've chosen. 
 
 ![editor-top-01](https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/editor-top-01.png)
@@ -50,7 +50,7 @@ These checkboxes can "switch" sections of your template on or off. See [Understa
 * ### Staff Size
 * ### Custom 1
 * ### Custom 2
-These four fields provide access to certain sections of the actual template. 
+These four fields provide access to certain sections of the current template. 
 (See [Templates](https://github.com/openlilylib/LO-ly/wiki/Tutorial#templates) for more information OLy's template-based concept.)
 
 The "**Default**" checkboxes below will get unmarked once you apply changes to those fields. Clicking on them brings back the default contents.

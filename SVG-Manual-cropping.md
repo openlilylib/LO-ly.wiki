@@ -19,7 +19,7 @@ The green dots turn into red cropping marks that can be dragged to a new positio
 
 <a href="http://lilypondblog.org/wp-content/uploads/2017/04/OLy02-Cropping-02.gif"><img src="http://lilypondblog.org/wp-content/uploads/2017/04/OLy02-Cropping-02-300x133.gif" alt="OLy02-Cropping-02" class="aligncenter size-medium wp-image-4750" width="300" height="133"></a>
 
-When editing an existing OLy object, you won't always have to repeat the cropping procedure. In the main OLy window, you can choose to keep the object's actual size and crop settings:
+When editing an existing OLy object, you won't always have to repeat the cropping procedure. In the main OLy window, you can choose to keep the object's current size and crop settings:
 
 
 <img src="https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/keep-size-01.png">

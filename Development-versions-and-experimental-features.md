@@ -111,7 +111,7 @@ This "Batch" function will not care about which objects are selected in Writer. 
 * The changes you requested are now applied to the content of the search field. (You can also choose "No change". This can be useful if you only want objects to be re-compiled, e.g. after editing a template or an include file.)
 * Finally, LilyPond is called to create a new image which will replace the existing one. (Just like when clicking the "LilyPond" button in the OLy editor window)
 
-During batch compilation, "anchor" and "wrap" settings will not be changed. You can choose to "Keep size & crop settings". For "Insert as separate images" and "include template in object", apart from _yes_ or _no_ you can choose to keep the actual object's settings. 
+During batch compilation, "anchor" and "wrap" settings will not be changed. You can choose to "Keep size & crop settings". For "Insert as separate images" and "include template in object", apart from _yes_ or _no_ you can choose to keep the object's current settings. 
 
 <img src="https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/batch-right-02.png">
 

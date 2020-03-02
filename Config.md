@@ -23,7 +23,7 @@ choose which options will be pre-selected in the OLy editor window. Those settin
 
 ### Insert Images
 OLy knows two different methods to insert images into your document. By default, the "direct" method is used. 
-Usually there should be no need to change this setting. It should work well in LibreOffice and actual versions of OpenOffice. 
+Usually there should be no need to change this setting. It should work well in LibreOffice and current versions of OpenOffice. 
 
 Only if you have an old version of OpenOffice (prior to 3.4.1) it might be necessary to choose the "via clipboard" method. (Maybe it's even better to update OpenOffice?) 
 
@@ -125,10 +125,10 @@ There is a dedicated page for this subject: [File formats](https://github.com/op
 ![config-buttons-01](https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/config-buttons-01.png)
 
 ### Restore Templates
-restores the original templates delivered with OLy. Your actual template files will be backed up in a subfolder, so nothing will be lost if you accidentally hit this button. You can delete that subfolder if you don't need to keep it. 
+restores the original templates delivered with OLy. Your current template files will be backed up in a subfolder, so nothing will be lost if you accidentally hit this button. You can delete that subfolder if you don't need to keep it. 
 
 ### Restore Language files
-restores the original language files delivered with OLy. As above, actual language files are backed up in a subfolder.
+restores the original language files delivered with OLy. As above, current language files are backed up in a subfolder.
 
 ### Reset to Default
 Reset all controls in the configuration dialogue to their built-in default values.
