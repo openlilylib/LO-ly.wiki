@@ -92,7 +92,7 @@ Alternatively, if you want to create a new snippet based on an existing one, you
 Besides the "OLy" button, there is a new "Batch" button. 
 It opens a new dialogue that lets you specify search-and-replace expressions. 
 
-<img src="https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/batch-left-01.png">
+<img src="https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/batch-left-03.png">
 
 This "Batch" function will not care about which objects are selected in Writer. Once you hit the "Start" button, it will iterate through all OLy objects in the document. 
 
