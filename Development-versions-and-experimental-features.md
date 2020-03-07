@@ -98,7 +98,7 @@ You can now directly type in a template's name. This also works with templates i
 Besides the "OLy" button, there is a new "Batch" button. 
 It opens a new dialogue that lets you specify search-and-replace expressions. 
 
-<img src="https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/batch-left-01.png">
+<img src="https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/batch-left-03.png">
 
 This "Batch" function will not care about which objects are selected in Writer. Once you hit the "Start" button, it will iterate through all OLy objects in the document. 
 
@@ -111,11 +111,21 @@ This "Batch" function will not care about which objects are selected in Writer. 
 * The changes you requested are now applied to the content of the search field. (You can also choose "No change". This can be useful if you only want objects to be re-compiled, e.g. after editing a template or an include file.)
 * Finally, LilyPond is called to create a new image which will replace the existing one. (Just like when clicking the "LilyPond" button in the OLy editor window)
 
-During batch compilation, "anchor" and "wrap" settings will not be changed. You can choose to "Keep size & crop settings". For "Insert as separate images" and "include template in object", apart from _yes_ or _no_ you can choose to keep the object's current settings. 
+During batch compilation, ["anchor" and "wrap" settings](https://github.com/openlilylib/LO-ly/wiki/Editor-(main-window-reference)#anchor-and-wrap-options) will not be changed. 
 
-<img src="https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/batch-right-02.png">
+<img src="https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/batch-right-04.png">
 
-The following settings will be applied as specified in the OLy config dialogue:
+If you activate the "Create backup" option, OLy will save a copy of your text document first. This option only is available if the document has already been saved and thus already has a file name. 
+
+You will find this backup in the same folder with a timestamp added to the file name. For example, if your document is named `Test.odt` and a backup is created on March 7th 2020 at 15:55:02, the latter will be named
+
+`Test_2020-03-07_15-55-02.odt`.
+
+You can choose to ["Keep size & crop settings"](https://github.com/openlilylib/LO-ly/wiki/Editor-(main-window-reference)#keep-size--crop-settings). 
+
+For ["Insert as separate images"](https://github.com/openlilylib/LO-ly/wiki/Editor-(main-window-reference)#insert-as-separate-images-system-by-system) and ["include template in object"](https://github.com/openlilylib/LO-ly/wiki/Understanding-templates#include-template-in-oly-object), apart from _yes_ or _no_ you can choose to keep the object's current settings. 
+
+The following settings will be applied as specified in the OLy [config dialogue](https://github.com/openlilylib/LO-ly/wiki/Config#configuration-dialogue):
 * default template (Writer)
 * default line width and staff size 
 * insert images: Via clipboard (OpenOffice) / Direct (LibreOffice)
