@@ -60,7 +60,7 @@ Using <a href="http://lilypond.org/doc/v2.19/Documentation/notation/including-li
 
 When including a file that is <em>not</em> located in the same folder as the main <code>.ly</code> file (or in one of LilyPond's default folders), its path must be specified. Apart from providing the absolute path in every include statement, there is a more elegant solution: LilyPond allows to specify a list of folders where it looks for include files. IDEs like Frescobaldi make use of that option.
 
-In the OLy Config dialog, you can specify a string containing one or more of such paths. That string may contain one or multiple include statements as described in the <a href="http://lilypond.org/doc/v2.18/Documentation/usage/command_002dline-usage#basic-command-line-options-for-lilypond">LilyPond usage manual</a>: <code>-I"<em>path</em>"</code>
+In the OLy Config dialog, you can specify a string containing one or more of such paths. That string may contain one or multiple include statements as described in the <a href="http://lilypond.org/doc/v2.18/Documentation/usage/command_002dline-usage#basic-command-line-options-for-lilypond">LilyPond usage manual</a>: <code>-I"<em>path</em>"</code> (In short: *minus* sign, *capital* letter *i*, quotation mark, *path*, quotation mark)
 
 For example, if I need to specify two paths <code>C:\Users\Klaus\Documents\MyScores</code> and <code>D:\MyLibrary</code>, the resulting string reads:
 <code>-I"C:/Users/Klaus/Documents/MyScores/" -I"D:/MyLibrary/</code>
