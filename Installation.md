@@ -12,7 +12,7 @@ In LibreOffice,
 * After successful installing, close the extension manager.
 * Probably you will now be requested to restart LibreOffice.
 
-After restarting, LibreOffice will have a new "OLy" toolbar in Writer, Draw and Impress. It contains an "OLy" button that launches the extension. (The "Batch" button will only appear in Writer.)
+After restarting, LibreOffice will have a new "OLy" toolbar in Writer, Draw and Impress. It contains an "OLy" button that launches the extension. (The "Batch" button will only appear in Writer. It is discussed in a later chapter: [Advanced features - Batch processing](https://github.com/openlilylib/LO-ly/wiki/Advanced-features#batch-processing-only-in-writer))
 
 ![OLy button](https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/oly-button-01.png)
 
