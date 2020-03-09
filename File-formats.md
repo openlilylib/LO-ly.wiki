@@ -9,23 +9,11 @@ If you don't mind installing a small piece of additional software, I would recom
 
 Currently, OLy supports the following formats: 
 
-**[PNG](#png)**
-* `-`  limited image quality (bitmap format)
-* `+` works immediately, no further preparations required
-* `-` does not support inserting as separate images (system-by-system)
-* `+` usable in both LibreOffice and OpenOffice
-
 **[PDF to SVG](#pdf-to-svg)** (recommended)
 * `+` good image quality (vector format)
 * `+` no dedicated templates and no additional fonts required
 * `-`  requires third-party conversion software
 * `+` supports inserting as separate images (system-by-system)
-
-**[EPS](#eps)**
-* `+` good image quality (vector format)
-* `-`  only usable in OpenOffice (not in LibreOffice)
-* `+` supports inserting as separate images (system-by-system)
-* `-`  images are not displayed on screen and in PDF export (only in printout).
 
 **[SVG [-dcrop]](#svg-and-svg--dcrop)**
 * `+` good image quality (vector format)
@@ -43,16 +31,17 @@ Currently, OLy supports the following formats:
 * `-` does not support inserting as separate images (system-by-system)
 * only usable in LibreOffice (not in OpenOffice)
 
-### **PNG**
+**[PNG](#png)**
+* `-`  limited image quality (bitmap format)
+* `+` works immediately, no further preparations required
+* `-` does not support inserting as separate images (system-by-system)
+* `+` usable in both LibreOffice and OpenOffice
 
-This file format is used by default, because it works equally in LibreOffice and OpenOffice, on Windows, Linux or Mac. 
-No additional steps have to be taken before using it. 
-
-The **Resolution** for PNG images can be specified. The default value (300) should be usable. Increasing this value will raise image quality, but also the file size.
-
-However, PNG is not the best choice with regard to image quality: [File formats - bitmap vs. vector](https://github.com/openlilylib/LO-ly/wiki/File-formats-bitmap-vs.-vector#file-formats-bitmap-vs-vector).
-
-Furthermore, PNG does not support the *"insert as separate images (system-by-system)"* option.
+**[EPS](#eps)**
+* `+` good image quality (vector format)
+* `-`  only usable in OpenOffice (not in LibreOffice)
+* `+` supports inserting as separate images (system-by-system)
+* `-`  images are not displayed on screen and in PDF export (only in printout).
 
 ### **PDF to SVG**
 
@@ -98,16 +87,6 @@ In my case ("Klaus" is my user name) the resulting command line is:
 
 That's it. 
 
-### **EPS**
-EPS is a vector format. However, there are several reasons why I would not recommend it for daily use:
-
-At the moment, EPS is only usable in OpenOffice. LibreOffice cannot handle it. 
-
-EPS images are printed correctly, but OpenOffice does not display them on screen. It's helpful to use PNG format at first. Once the musical snippets look as indended, they can be recompiled using the EPS format.
-
-EPS images also are missing in PDF export. At least on Windows, there is a workaround for that: Printing the document with a "print to pdf" driver leads to correct results. Those printer drivers create a PDF file instead of printing on paper. 
-Windows 10 has a built-in printer driver named _"Microsoft Print to PDF"_ that works well here. 
-
 ### **SVG** and **SVG [-dcrop]**
 There are two different ways to use the SVG file format. It is only supported by LibreOffice (and not by OpenOffice. The latter cannot import SVG files produced by LilyPond). 
 
@@ -120,6 +99,27 @@ Attention, this requires LilyPond V. 2.19 or newer. Older LilyPond versions up t
 The "**SVG**" format is the only one that has no automatic cropping, so it requires you to do that manually. See [SVG: Manual cropping](https://github.com/openlilylib/LO-ly/wiki/SVG-Manual-cropping#svg-manual-cropping).
 
 "[SVG]" templates that date from an OLy version starting with 0.5 need some additional modification. If you haven't already done that in the past, here is a step-by-step guide: [SVG - Adapting older templates](https://github.com/openlilylib/LO-ly/wiki/SVG-Adapting-older-templates#svg-adapting-older-templates).
+
+### **PNG**
+
+This file format is used by default, because it works equally in LibreOffice and OpenOffice, on Windows, Linux or Mac. 
+No additional steps have to be taken before using it. 
+
+The **Resolution** for PNG images can be specified. The default value (300) should be usable. Increasing this value will raise image quality, but also the file size.
+
+However, PNG is not the best choice with regard to image quality: [File formats - bitmap vs. vector](https://github.com/openlilylib/LO-ly/wiki/File-formats-bitmap-vs.-vector#file-formats-bitmap-vs-vector).
+
+Furthermore, PNG does not support the *"insert as separate images (system-by-system)"* option.
+
+### **EPS**
+EPS is a vector format. However, there are several reasons why I would not recommend it for daily use:
+
+At the moment, EPS is only usable in OpenOffice. LibreOffice cannot handle it. 
+
+EPS images are printed correctly, but OpenOffice does not display them on screen. It's helpful to use PNG format at first. Once the musical snippets look as indended, they can be recompiled using the EPS format.
+
+EPS images also are missing in PDF export. At least on Windows, there is a workaround for that: Printing the document with a "print to pdf" driver leads to correct results. Those printer drivers create a PDF file instead of printing on paper. 
+Windows 10 has a built-in printer driver named _"Microsoft Print to PDF"_ that works well here. 
 
 ------
 
