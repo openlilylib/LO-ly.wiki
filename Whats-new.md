@@ -11,7 +11,7 @@ If you don't use the new features, everything will behave just as before - excep
 Any content (LilyPond code, templates, OLy configuration files) created with/for older OLy versions (OLy 0.3.x, OLy 0.4.x, OLy 0.5.x) will work with OLy 1.0.x, but not necessarily vice versa.
 
 A word on forward compatibility: 
-Versions 0.4.x and 0.5.x will simply ignore anything related to new features. However, as versions up to 0.5.12 don't know the new ["Option" tags](https://github.com/openlilylib/LO-ly/wiki/Understanding-templates#option-checkboxes), they will ignore the tag pairs as well as the code enclosed by them. This will only be a problem if both tag pairs (...True and ...False) for a checkbox are in use and must not both be omitted at the same time.
+Versions 0.4.x and 0.5.x will simply ignore anything related to new features. However, there could be an [issue with the new "Option" tags](https://github.com/openlilylib/LO-ly/wiki/Whats-new#forward).
 
 OLy 0.3.x is a really prehistoric version. There should be no reason not to update.
 
@@ -67,10 +67,6 @@ To avoid this problem, you can uncheck the _"insert as separate images"_ checkbo
 
 Alternatively, if you want to create a new snippet based on an existing one, you can copy its _code_ from the OLy editor window into the clipboard. Now create a new OLy object and insert the code from the clipboard.
 
-ToDo: 
-
-* Provide an option to prevent erasing the "old" images or to instantly set a new timestamp?
-
 ## New graphic file format: svg [-dcrop]
 
 OLy now offers an additional way to use the **svg** graphic file format together with the `-dcrop` parameter. As with the "normal" **svg** format, it [requires some additional fonts to be installed](https://github.com/openlilylib/LO-ly/wiki/SVG-formats-Providing-fonts#svg-formats-providing-fonts), but there is automatic cropping due to the `-dcrop` parameter. 
@@ -111,7 +107,7 @@ You can now directly type in a template's name. This also works with templates i
 <img src="https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/batch-button-01.png">
 
 Besides the "OLy" button, there is a new "Batch" button. 
-It opens a new dialogue that lets you specify search-and-replace expressions. 
+It opens a dialogue that lets you specify search-and-replace expressions. 
 
 <img src="https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/batch-left-03.png">
 
@@ -153,11 +149,6 @@ Regarding multi-image objects (using the "insert as separate images" option), on
 
 The Batch button is only available in Writer documents. (Batch processing requires access to all graphic objects in the document. Unfortunately, in LibreOffice and OpenOffice only Writer documents have that feature, but it's not available in Draw or Impress.)
 
-ToDo:
-
-* Are two search rules enough or do we need a third rule for the batch window?
-* During batch processing, there is no query if the user wants to save an included template. It might be lost when recompiling without including the template. What "intended behavior" would be suitable?
-
 ## Customizing captions for input fields
 
 <img src="https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/custom-fields-unlabeled-03.png"> 
@@ -196,7 +187,7 @@ Likewise, code between the tags `%{OOoLilyPondOption3False%}` and `%{OOoLilyPond
 
 You can use both those pairs of tags in a template, but none of them can be used multiple times. 
 
-Here is an example from a [demo template](https://raw.githubusercontent.com/openlilylib/LO-ly/master/extension/templates/2.12/Option%20CheckBox%20Demo.ly). When *Option 3* is set to `##t`, this is what will be passed to LilyPond:
+Here is an example from a [demo template](https://raw.githubusercontent.com/openlilylib/LO-ly/master/extension/templates/2.12/School%20Demo.ly). When *Option 3* is set to `##t`, this is what will be passed to LilyPond:
 
 
 <pre id="document"><b>\layout {
@@ -230,6 +221,6 @@ A similar mechanism is used for providing a default value in the template:
 
 <pre id="document">% <b>%{OOoLilyPondOption3Value%}</b>##t<b>%{OOoLilyPondEnd%}</b></pre>
 
-A word on backwards compatibility: Can templates that contain those new tags be used with older OLy versions? Short answer: It depends. 
+<a id="forward">Regarding forward compatibility</a>: Can templates that contain those new tags be used with older OLy versions? Short answer: It depends. 
 
 Versions up to 0.5.12 don't know those new "Option" tags. They will ignore the tag pairs as well as the code enclosed by them. This will only be a problem if both tag pairs (...True and ...False) for a checkbox are in use and must not both be omitted at the same time. 
