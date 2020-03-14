@@ -58,7 +58,7 @@ There are two ways to achieve this:
 
 2. (The easier way) As in other templates, make use of <code>\include "lilypond-book-preamble.ly"</code>.
 
-Most templates (the ones without `SVG` inside the file name) contain the line <code>\include "lilypond-book-preamble.ly"</code> which will make the compilation result in a cropped image. That means, any whitespace around the sheet music is automatically removed. 
+Typical templates (the ones without `SVG` inside the file name) contain the line <code>\include "lilypond-book-preamble.ly"</code> which will make the compilation result in a cropped image. That means, any whitespace around the sheet music is automatically removed. 
 
 (In [SVG -dcrop] versions of OLy's templates, you won't find the "preamble" line. Here the cropping is achieved by calling LilyPond with an additional `-dcrop` parameter. With [SVG] templates, there is no cropping.)
 
@@ -79,16 +79,16 @@ You can have direct access to your template files by opening the template folder
 
 ## How to use tags
 
-When you create templates of your own, make sure you have a LilyPond file that compiles without errors. The part of your code that you want to be accessible through the big editor pane in the OLy window must be enclosed in the tag pair
+When you create templates of your own, make sure you have a LilyPond file that compiles without errors. The part of your code that you want to be accessible through the big editor pane in the OLy window must be enclosed in the tag pair  
 <code>%{OOoLilyPond<b>Code</b>%}  ...  %{OOoLilyPond<b>End</b>%}</code>. If you want to use the small text fields, do the same with the `LineWidth`, `StaffSize`, `Custom1` and `Custom2` tag pairs. 
 
 The tags themselves don't disturb your Ly file because they are **block comments**, that means anything between the character sequence `%{` and `%}` is ignored by LilyPond upon compilation.
 
-You might have noticed above that the "StaffSize" tag pair looks somewhat different: 
-
+You might have noticed above that the "StaffSize" tag pair looks somewhat different:  
 <code><b>#!</b>OOoLilyPondStaffSize<b>!#</b>  ...  <b>#!</b>OOoLilyPondEnd<b>!#</b></code>
 
-The sequences `#!` and `!#` are the ***scheme*** block comments. This is required because a line like `#(set-global-staff-size 20)` is a command in *scheme* (a programming language that you don't necessarily have to love, but that you cannot avoid either when working with LilyPond).
+The sequences `#!` and `!#` are the ***scheme*** block comments. This is required because a line like  
+`#(set-global-staff-size 20)` is a command in *scheme* (a programming language that you don't necessarily have to love, but that you cannot avoid either when working with LilyPond).
 
 Therefore, no matter if your templates use the <code><b>#!</b>OOoLilyPond...<b>!#</b></code> or <code><b>%{</b>OOoLilyPond...<b>%}</b></code> writing, OLy will use the *scheme* version for the "StaffSize" tags and the normal version for anything else.
 
@@ -96,10 +96,8 @@ Therefore, no matter if your templates use the <code><b>#!</b>OOoLilyPond...<b>!
 
 <img src="https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/custom-field-01.png">
 
-The four input fields _Line Width_, _Staff Size_, _Custom 1_ and _Custom 2_ will change from text input fields to checkboxes if they are filled with a boolean value (`##t` or `##f`) AND if the current template intends to use a boolean value there. This can be helpful for usages like
-
-`ragged-right = %{OOoLilyPondCustom2%}##t%{OOoLilyPondEnd%}`
-
+The four input fields _Line Width_, _Staff Size_, _Custom 1_ and _Custom 2_ will change from text input fields to checkboxes if they are filled with a boolean value (`##t` or `##f`) AND if the current template intends to use a boolean value there. This can be helpful for usages like  
+`ragged-right = %{OOoLilyPondCustom2%}##t%{OOoLilyPondEnd%}`  
 which can now be treated like this:
 
 <img src="https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/custom-checkbox-03.png">
@@ -113,8 +111,7 @@ As setting the staff size in LilyPond requires a scheme command, the *Staff Size
 
 <img src="https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/custom-fields-unlabeled-03.png"> 
 
-The captions of the four input fields can be customized inside the template using the new `OOoLilyPond...Label` command. For example, to change the "Custom 1" caption into "Transpose:", put the following line into the template code: 
-
+The captions of the four input fields can be customized inside the template using the new `OOoLilyPond...Label` command. For example, to change the "Custom 1" caption into "Transpose:", put the following line into the template code:  
 <code>% <b>%{OOoLilyPondCustom1Label%}</b>Transpose:<b>%{OOoLilyPondEnd%}</b></code>
 
 <img src="https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/custom-fields-labeled-02.png">
@@ -206,7 +203,8 @@ To save an included template as `*.ly` file again, click the "Edit" button at th
 
 <img src="https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/template-included-01.png">
 
-Below the "Template" field, OLy will indicate if the template is found in a location other than the template folder, i.e. a subfolder or the containing LO document's folder or included in the OLy object. There is also a hint if no template with the given name is found.
+Below the "Template" field, OLy will indicate if the template is found in a location other than the template folder, i.e. a subfolder or the containing LO document's folder or included in the OLy object.  
+There is also a hint if no template with the given name is found.
 
 If you have old templates that you don't actively use anymore, but which might still be needed for older documents, you can put them in an subfolder of your regular template folder. They won't be shown in the template list of the editor window, but OLy will still find them if an object needs them.
 
