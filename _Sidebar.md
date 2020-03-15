@@ -46,4 +46,4 @@
 [SVG: manual cropping](https://github.com/openlilylib/LO-ly/wiki/SVG-Manual-cropping#svg-manual-cropping)  
 [Bitmap vs. vector](https://github.com/openlilylib/LO-ly/wiki/File-formats---bitmap-vs.-vector#file-formats---bitmap-vs-vector)  
 
-### [V 1.0 - What's new](https://github.com/openlilylib/LO-ly/wiki/Whats-new)
+### [V 1.0 - What's new](https://github.com/openlilylib/LO-ly/wiki/Whats-new#v-100---whats-new)
