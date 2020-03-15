@@ -3,6 +3,7 @@
 The most recent OLy version can always be found at the top of the <a href="https://github.com/openlilylib/LO-ly/wiki/Downloads">Download</a> page. (You can also look at the [Releases](https://github.com/openlilylib/LO-ly/releases) page.)
 
 In LibreOffice, 
+
 * open the extension manager (Tools -&gt; Extension Manager),
 * click the "Add" button which will open a file dialog,
 * select the <code>*.oxt</code> file you've just downloaded,
@@ -12,7 +13,8 @@ In LibreOffice,
 * After successful installing, close the extension manager.
 * Probably you will now be requested to restart LibreOffice.
 
-After restarting, LibreOffice will have a new "OLy" toolbar in Writer, Draw and Impress. It contains an "OLy" button that launches the extension. (The "Batch" button will only appear in Writer. It is discussed in a later chapter: [Advanced features - Batch processing](https://github.com/openlilylib/LO-ly/wiki/Advanced-features#batch-processing-only-in-writer))
+After restarting, LibreOffice will have a new "OLy" toolbar in Writer, Draw and Impress. It contains an "OLy" button that launches the extension.  
+(The "Batch" button will only appear in Writer. It is discussed in a later chapter: [Advanced features - Batch processing](https://github.com/openlilylib/LO-ly/wiki/Advanced-features#batch-processing-only-in-writer))
 
 ![OLy button](https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/oly-button-01.png)
 

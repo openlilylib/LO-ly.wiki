@@ -8,7 +8,8 @@ Here we go: Create a new Writer document and click the OLy button.
 
 ![OLy button](https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/oly-button-01.png)
 
-At the very first launch you will get two message boxes telling you that some folders ("language" and "templates") have been created. Just click "OK" to close the message boxes. Next time they won't show up again.
+At the very first launch you will get two message boxes telling you that some folders ("language" and "templates") have been created.  
+Just click "OK" to close the message boxes. Next time they won't show up again.
 
 Also don't worry if one message box says that LilyPond could not be executed. Again, just click "OK". We'll fix that in a moment.
 
@@ -24,7 +25,10 @@ A new window will pop up:
 
 Of course, you need to have LilyPond installed on your system. In the "LilyPond Executable" field, you need to specify the executable file for LilyPond. On startup, OLy has tried to guess its correct (default) location. If that didn't work, you already got an error message. In that case, you will have to correct it manually.
 
-* For a **Windows** system, you need to know the program folder (probably <code>C:\Program Files (x86)\LilyPond</code> on 64-bit Windows or <code>C:\Program Files\LilyPond</code> on 32-bit Windows systems). In the subfolder <code>\usr\bin</code> you will find the executable file <code>lilypond.exe</code>. If you have installed LilyPond to a different location, enter it here. The "Select" button launches a dialogue that helps you to pick the right file. 
+* For a **Windows** system, you need to know the program folder (probably  
+<code>C:\Program Files (x86)\LilyPond</code> on 64-bit Windows or  
+<code>C:\Program Files\LilyPond</code> on 32-bit Windows systems).  
+In the subfolder <code>\usr\bin</code> you will find the executable file <code>lilypond.exe</code>. If you have installed LilyPond to a different location, enter it here. The "Select" button launches a dialogue that helps you to pick the right file. 
 
 * If you are working with **Linux**, relax and smile. Usually, you simply need to specify <code>lilypond</code> as command, without any path settings. As far as I know, that also applies for the **Mac OS** family which is based on Unix as well.
 
@@ -64,7 +68,8 @@ Let's have a look at an example: The snippet you just created is based on the te
 
 <img src="https://github.com/KlausBlum/OLy-resources/blob/master/images/oly-template-03.svg">
 
-In the Editor window, there are five text fields: the big "Code" area on top, and four additional small fields named "Line Width", "Staff Size", "Custom 1" and "Custom 2" by default. They contain the template parts that are enclosed by <em>tags</em>, i.e. preceeded by <code>%{OOoLilyPond<strong>Code</strong>%}</code>, <code>%{OOoLilyPond<strong>LineWidth</strong>%}</code>, <code>%{OOoLilyPond<strong>StaffSize</strong>%}</code>, <code>%{OOoLilyPond<strong>Custom1</strong>%}</code> and <code>%{OOoLilyPond<strong>Custom2</strong>%}</code> respectively, each terminated by <code>%{OOoLilyPond<strong>End</strong>%}</code>. (Those tags themselves are ignored by LilyPond because they are comments.)
+In the Editor window, there are five text fields: the big "Code" area on top, and four additional small fields named "Line Width", "Staff Size", "Custom 1" and "Custom 2" by default. They contain the template parts that are enclosed by <em>tags</em>, i.e. preceeded by <code>%{OOoLilyPond<strong>Code</strong>%}</code>, <code>%{OOoLilyPond<strong>LineWidth</strong>%}</code>, <code>%{OOoLilyPond<strong>StaffSize</strong>%}</code>, <code>%{OOoLilyPond<strong>Custom1</strong>%}</code> and <code>%{OOoLilyPond<strong>Custom2</strong>%}</code> respectively, each terminated by <code>%{OOoLilyPond<strong>End</strong>%}</code>.  
+(Those tags themselves are ignored by LilyPond because they are comments.)
 
 The last line changes the appearance of the editor window. It tells OLy to replace the "Custom 1" caption by "Transpose:". The comment (percent) sign at the beginning is necessary to keep the line invisible for LilyPond. As of version 0.5.12, OLy can use this mechanism to replace the caption of the _Line Width_, _Staff Size_, _Custom 1_ and _Custom 2_ Fields. Older OLy versions will simply ignore that.
 
@@ -85,7 +90,7 @@ If you want to modify templates or create your own, here is a detailed explanati
 
 The language of the user interface can be changed by selecting a [language file](https://github.com/openlilylib/LO-ly/wiki/Config#language-file) in the Config dialog. 
 
-At the moment, apart from English, there are complete translations into French and German and a partial translation into Spanish.
+At the moment, apart from English, there are translations into French, German and Spanish.
 
 ------
 

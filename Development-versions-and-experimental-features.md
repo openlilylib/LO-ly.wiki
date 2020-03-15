@@ -12,18 +12,27 @@ If the snippet contains multiple lines, OLy can insert each of them as a separat
 However, there are some requirements:
 
 * This feature only is available in Writer documents. (It requires a macro iterating through all embedded images which is not possible in Draw or Impress.)
-* The snippet must include `lilypond-book-preamble.ly`. The preamble not only removes white borders but also produces separate image files. Instead of one file `OOoLilyPond.*` you get multiple files `OOoLilyPond-1.*`, `OOoLilyPond-2.*` etc. OLy inserts them and starts new paragraphs between them.
+* The snippet must include `lilypond-book-preamble.ly`.  
+The preamble not only removes white borders but also produces separate image files.  
+Instead of one file `OOoLilyPond.*` you get multiple files  
+`OOoLilyPond-1.*`, `OOoLilyPond-2.*` etc.  
+OLy inserts them and starts new paragraphs between them.
 * For this to work, the "Anchor" setting must be "as character".
-* The "Insert images" method should be set to "Direct (LibreOffice)". Inserting "via Clipboard" combined with inserting paragraphs sometimes leads to wrong positioning of objects.
-* File format must be ["pdf to svg"](https://github.com/openlilylib/LO-ly/wiki/File-formats#pdf-to-svg) (recommended, additional software required for Windows) or "eps" (not usable in LibreOffice). (`lilypond-book-preamble.ly` only produces separate `eps` and `pdf` files.)
+* The "Insert images" method should be set to "Direct (LibreOffice)".  
+Inserting "via Clipboard" combined with inserting paragraphs sometimes leads to wrong positioning of objects.
+* File format must be ["pdf to svg"](https://github.com/openlilylib/LO-ly/wiki/File-formats#pdf-to-svg) (recommended, additional software required for Windows) or "eps" (not usable in LibreOffice).  
+(`lilypond-book-preamble.ly` only produces separate `eps` and `pdf` files.)
 
 <img src="https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/separate-images-checkbox-01.png">
 
-A checkbox in the OLy Editor window lets you choose whether you want your snippet to be inserted as separate images. In the Config dialogue, you can specify a default setting which will be applied to new snippets. (Oly will not change this setting for existing snippets by itself. However, you can also change it during batch processing.)
+A checkbox in the OLy Editor window lets you choose whether you want your snippet to be inserted as separate images.  
+In the Config dialogue, you can specify a default setting which will be applied to new snippets.  
+(Oly will not change this setting for existing snippets by itself. However, you can also change it during batch processing.)
 
 The contents of the Editor fields (code, staff size, line width etc.) are stored in each of the images belonging to the snippet, so you won't lose anything if some of the images are erased. 
 
-When splitting a score into separate images, LilyPond cannot adjust spacing between them. For better looking results, it can be helpful to use a paragraph style in LibreOffice that adds a small amount of space below the paragraph.
+When splitting a score into separate images, LilyPond cannot adjust spacing between them.  
+For better looking results, it can be helpful to use a paragraph style in LibreOffice that adds a small amount of space below the paragraph.
 
 <img src="https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/spacing-below-01.png">
 
@@ -33,17 +42,20 @@ When splitting a score into separate images, LilyPond cannot adjust spacing betw
 
 <img src="https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/erase-siblings-03.png">
 
-In case you only need a subset of the images belonging to your snippet, you can simply erase the ones you don't want to keep. But once your snippet gets re-compiled, all of the images will be back again.
+In case you only need a subset of the images belonging to your snippet, you can simply erase the ones you don't want to keep.  
+But once your snippet gets re-compiled, all of the images will be back again.
 
 There is a better way to achieve this: Use the "from" and "to" fields to specify a first and a last image number, and OLy will only insert the images belonging to the specified range. 
 
 <img src="https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/from-to-01.png">
 
-To quickly find out the image number of an existing image, just select it and launch OLy. If it belongs to a multi-image snippet, you can read its file name in the title bar of the Editor window. If, for example, the file name "OOoLilyPond-2.svg" is displayed, this is the 2nd image of your snippet.
+To quickly find out the image number of an existing image, just select it and launch OLy.  
+If it belongs to a multi-image snippet, you can read its file name in the title bar of the Editor window.  
+If, for example, the file name "OOoLilyPond-2.svg" is displayed, this is the 2nd image of your snippet.
 
 <img src="https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/title-bar-03.png">
 
-How can OLy recognize which images belong to the same snippet?
+How can OLy recognize which images belong to the same snippet?  
 Multi-image objects have a timestamp (date and time) indicating when the Ly file was compiled. Images with the same timestamp are assumed to belong to the same object. 
 
 Attention, there is a trap: If you copy an image from a multi-image object, it still has the same timestamp as the "original". When you edit and compile it, only the "original" image that you copied will remain, the other images that belong to the original object will disappear. Don't worry: The "copy" you just compiled has got a new timestamp. You can now re-compile the remaining image from the "original" object to get the missing images back. Now both objects are complete again. 
@@ -76,7 +88,8 @@ To save an included template as `*.ly` file again, click the "Edit" button at th
 
 <img src="https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/template-included-01.png">
 
-Below the "Template" field, OLy will now indicate if the template is found in a location other than the template folder, i.e. a subfolder or the containing LO document's folder or included in the OLy object. There is also a hint if no template with the given name is found.
+Below the "Template" field, OLy will now indicate if the template is found in a location other than the template folder, i.e. a subfolder or the containing LO document's folder or included in the OLy object.  
+There is also a hint if no template with the given name is found.
 
 If you have old templates that you don't actively use anymore, but which might still be needed for older documents, you can put them in an subfolder of your regular template folder. They won't be shown in the template list of the editor window, but OLy will still find them if an object needs them.
 
@@ -84,8 +97,10 @@ If you have old templates that you don't actively use anymore, but which might s
 
 When an OLy object is opened for editing, OLy will look for a template with a matching name in the following order: 
 
-1. Templates that are included in the object have highest priority. They will be used even if a template with the same name can be found inside the template folder. 
-2. Next, OLy checks if a matching template file can be found in the folder where the LibreOffice / OpenOffice document file is stored. Templates that are located there will also have priority over the built-in ones. 
+1. Templates that are included in the object have highest priority.  
+They will be used even if a template with the same name can be found inside the template folder. 
+2. Next, OLy checks if a matching template file can be found in the folder where the LibreOffice / OpenOffice document file is stored.  
+Templates that are located there will also have priority over the built-in ones. 
 3. Now OLy looks in its regular template folder. 
 4. If the template folder does not contain a matching file, its subfolders will be scanned.
 
@@ -108,8 +123,10 @@ This "Batch" function will not care about which objects are selected in Writer. 
 
 <img src="https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/ask-dialog-01.png">
 
-* The changes you requested are now applied to the content of the search field. (You can also choose "No change". This can be useful if you only want objects to be re-compiled, e.g. after editing a template or an include file.)
-* Finally, LilyPond is called to create a new image which will replace the existing one. (Just like when clicking the "LilyPond" button in the OLy editor window)
+* The changes you requested are now applied to the content of the search field.  
+(You can also choose "No change". This can be useful if you only want objects to be re-compiled, e.g. after editing a template or an include file.)
+* Finally, LilyPond is called to create a new image which will replace the existing one.  
+(Just like when clicking the "LilyPond" button in the OLy editor window)
 
 During batch compilation, ["anchor" and "wrap" settings](https://github.com/openlilylib/LO-ly/wiki/Editor-(main-window-reference)#anchor-and-wrap-options) will not be changed. 
 
@@ -125,7 +142,8 @@ You can choose to ["Keep size & crop settings"](https://github.com/openlilylib/L
 
 For ["Insert as separate images"](https://github.com/openlilylib/LO-ly/wiki/Editor-(main-window-reference)#insert-as-separate-images-system-by-system) and ["include template in object"](https://github.com/openlilylib/LO-ly/wiki/Understanding-templates#include-template-in-oly-object), apart from _yes_ or _no_ you can choose to keep the object's current settings. 
 
-The following settings will be applied as specified in the OLy [config dialogue](https://github.com/openlilylib/LO-ly/wiki/Config#configuration-dialogue):
+The following settings will be applied as specified in the OLy [config dialogue](https://github.com/openlilylib/LO-ly/wiki/Config#configuration-dialogue):  
+
 * default template (Writer)
 * default line width and staff size 
 * insert images: Via clipboard (OpenOffice) / Direct (LibreOffice)
@@ -134,9 +152,11 @@ The following settings will be applied as specified in the OLy [config dialogue]
 * format for image files
 * (for png format: resolution (dpi) and settings for transparent background)
 
-Regarding multi-image objects (using the "insert as separate images" option), only one of the corresponding images (the one with the lowest image number) is selected and recompiled. During this process, all other images belonging to the same object will be erased and the compilation process will produce new images (see above).
+Regarding multi-image objects (using the "insert as separate images" option), only one of the corresponding images (the one with the lowest image number) is selected and recompiled.   
+During this process, all other images belonging to the same object will be erased and the compilation process will produce new images (see above).
 
-The Batch button is only available in Writer documents. (Batch processing requires access to all graphic objects in the document. Unfortunately, in LibreOffice and OpenOffice only Writer documents have that feature, but it's not available in Draw or Impress.)
+The Batch button is only available in Writer documents.  
+(Batch processing requires access to all graphic objects in the document. Unfortunately, in LibreOffice and OpenOffice only Writer documents have that feature, but it's not available in Draw or Impress.)
 
 ToDo:
 
@@ -147,7 +167,8 @@ ToDo:
 
 <img src="https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/custom-fields-unlabeled-03.png"> 
 
-The captions of the four input fields can be customized inside the template using the new `OOoLilyPond...Label` command. For example, to change the "Custom 1" caption into "Transpose:", put the following line into the template code: 
+The captions of the four input fields can be customized inside the template using the new `OOoLilyPond...Label` command.  
+ For example, to change the "Custom 1" caption into "Transpose:", put the following line into the template code: 
 
 `% %{OOoLilyPondCustom1Label%}Transpose:%{OOoLilyPondEnd%}`
 

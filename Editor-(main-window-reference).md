@@ -4,13 +4,13 @@
 
 The white editor pane at the top offers a simple text editor. 
 
-When editing an existing snippet, you will find its current LilyPond code here. 
+When editing an existing snippet, you will find its current LilyPond code here.  
 When creating a new snippet, the editor will contain some default code from the [template](https://github.com/openlilylib/LO-ly/wiki/Editor-(main-window-reference)#template) you've chosen. 
 
 ![editor-top-01](https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/editor-top-01.png)
 
 ### Default Code
-This checkbox shows if the editor still shows the unchanged default code from the selected template. The mark is removed once you apply any change to the code. 
+This checkbox shows if the editor still shows the unchanged default code from the selected template. The mark is removed once you apply any change to the code.  
 When clicking on the checkbox, you will be asked if you want to reset your code to the template's default code. Be careful: If you confirm now, your changes will be lost. 
 
 Below the editor pane there are two buttons that support the use of an external code editor (see [Using an external editor](https://github.com/openlilylib/LO-ly/wiki/Advanced-features#using-an-external-editor)):
@@ -42,7 +42,8 @@ Clicking this button opens a simple text editor that lets you modify the selecte
 * ### Option 3
 * ### Option 4
 
-These checkboxes can "switch" sections of your template on or off. See [Understanding templates - "Option" checkboxes](https://github.com/openlilylib/LO-ly/wiki/Understanding-templates#option-checkboxes).
+These checkboxes can "switch" sections of your template on or off.  
+See [Understanding templates - "Option" checkboxes](https://github.com/openlilylib/LO-ly/wiki/Understanding-templates#option-checkboxes).
 
 ### Input fields
 
@@ -50,7 +51,8 @@ These checkboxes can "switch" sections of your template on or off. See [Understa
 * ### Staff Size
 * ### Custom 1
 * ### Custom 2
-These four fields provide access to certain sections of the current template. 
+
+These four fields provide access to certain sections of the current template.  
 (See [Templates](https://github.com/openlilylib/LO-ly/wiki/Tutorial#templates) for more information OLy's template-based concept.)
 
 The "**Default**" checkboxes below will get unmarked once you apply changes to those fields. Clicking on them brings back the default contents.
@@ -62,7 +64,9 @@ This button opens the [Configuration dialogue](https://github.com/openlilylib/LO
 ### "LilyPond" button
 This button calls LilyPond to render the contents of the editor window into musical notation. If an image file has been created, it will be inserted into the document. 
 
-If LilyPond has reported errors or warnings, the editor will remain visible and LilyPond's messages will be displayed. As long as there are no messages from LilyPond, the editor window will disappear. In your office document, you should now see the musical snippet you've just created.
+If LilyPond has reported errors or warnings, the editor will remain visible and LilyPond's messages will be displayed.   
+As long as there are no messages from LilyPond, the editor window will disappear.  
+In your office document, you should now see the musical snippet you've just created.
 
 ------
 
@@ -72,7 +76,8 @@ If LilyPond has reported errors or warnings, the editor will remain visible and 
 ## "Anchor" and "Wrap" options
 (only for Writer documents)
 
-Here you can pre-configure how LibreOffice / OpenOffice will treat the resulting image inside your text document. These options are the same as those you can apply to existing images inside the text.
+Here you can pre-configure how LibreOffice / OpenOffice will treat the resulting image inside your text document.  
+These options are the same as those you can apply to existing images inside the text.
 
 ## Keep Size & Crop Settings
 
@@ -92,7 +97,8 @@ These fields allow [specifying a first and last image number to be inserted](htt
 ## Buttons at the bottom
 ### < (left arrow)
 ### > (right arrow)
-When LilyPond reported errors during compilation, they are displayed at the bottom of the editor window. The blinking cursor will be placed at the location where LilyPond has found an error. 
+When LilyPond reported errors during compilation, they are displayed at the bottom of the editor window.  
+The blinking cursor will be placed at the location where LilyPond has found an error. 
 
 Use the left / right arrow buttons here to switch to the previous / next error.
 
