@@ -59,7 +59,7 @@ Unfortunately, LibreOffice does not offer a dialogue to comfortably choose fonts
 
 Despite being designed for "small" snippets that don't exceed one page, OLy can be used for demanding tasks.
 
-Using <a href="http://lilypond.org/doc/v2.19/Documentation/notation/including-lilypond-files.de.html">include files</a> helps keeping your main LilyPond file clear and comprehensible. If you have definitions for functions or variables that you use in multiple LilyPond documents, it's always a good option to have them in a separate include file. For example, <em><a href="https://github.com/openlilylib">openLilyLib</a></em> entirely relies on include files.
+Using <a href="http://lilypond.org/doc/v2.19/Documentation/notation/including-lilypond-files.de.html">include files</a> helps keeping your main LilyPond file clear and comprehensible. If you have definitions for functions or variables that you use in multiple LilyPond documents, it's always a good option to have them in a separate include file. For example, <em><a href="https://openlilylib.org/index.html">openLilyLib</a></em> entirely relies on include files.
 
 When including a file that is <em>not</em> located in the same folder as the main <code>.ly</code> file (or in one of LilyPond's default folders), its path must be specified. Apart from providing the absolute path in every include statement, there is a more elegant solution: LilyPond allows to specify a list of folders where it looks for include files. IDEs like Frescobaldi make use of that option.
 
