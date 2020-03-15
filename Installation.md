@@ -1,6 +1,6 @@
 # Installation
 
-The most recent OLy version can always be found at the top of the <a href="https://github.com/openlilylib/LO-ly/wiki/Downloads">Download</a> page. (You can also look at the [Releases](https://github.com/openlilylib/LO-ly/releases) page.)
+The most recent OLy version can always be found at the top of the <a href="https://github.com/openlilylib/LO-ly/wiki/Downloads#downloads">Download</a> page. (You can also look at the [Releases](https://github.com/openlilylib/LO-ly/releases) page.)
 
 In LibreOffice, 
 
