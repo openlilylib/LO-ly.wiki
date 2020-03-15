@@ -5,7 +5,7 @@
 ### [**Installation**](https://github.com/openlilylib/LO-ly/wiki/Installation#installation)  
 
 ### [**Tutorial**](https://github.com/openlilylib/LO-ly/wiki/Tutorial#tutorial)  
-[Launching for the first time](https://github.com/openlilylib/LO-ly/wiki/Tutorial#launching-for-the-first-time)  
+[Launching for the 1<sup>st</sup> time](https://github.com/openlilylib/LO-ly/wiki/Tutorial#launching-for-the-first-time)  
 [How to work with OLy](https://github.com/openlilylib/LO-ly/wiki/Tutorial#how-to-work-with-oly)  
 [Templates](https://github.com/openlilylib/LO-ly/wiki/Tutorial#templates)  
 [Language settings](https://github.com/openlilylib/LO-ly/wiki/Tutorial#language-settings)  
@@ -42,7 +42,7 @@
 |  
 
 [SVG: providing fonts](https://github.com/openlilylib/LO-ly/wiki/SVG-formats-Providing-fonts#svg-formats-providing-fonts)  
-[SVG: adapting older templates](https://github.com/openlilylib/LO-ly/wiki/SVG-Adapting-older-templates#svg-adapting-older-templates)  
+[SVG: older templates](https://github.com/openlilylib/LO-ly/wiki/SVG-Adapting-older-templates#svg-adapting-older-templates)  
 [SVG: manual cropping](https://github.com/openlilylib/LO-ly/wiki/SVG-Manual-cropping#svg-manual-cropping)  
 [Bitmap vs. vector](https://github.com/openlilylib/LO-ly/wiki/File-formats---bitmap-vs.-vector#file-formats---bitmap-vs-vector)  
 
