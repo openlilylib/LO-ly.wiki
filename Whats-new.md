@@ -1,5 +1,8 @@
 # V. 1.0.0 - What's new
 
++++ coming soon +++  
+If no more bugs are found, the current pre-release [OOoLilyPond 0.5.12rc9](https://github.com/openlilylib/LO-ly/releases/download/0.5.12rc9/OOoLilyPond-0.5.12rc9.oxt) will be published as V. 1.0.0
+
 ### Compatibility
 
 **Fully backward compatible. Promised.**
