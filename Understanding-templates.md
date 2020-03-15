@@ -142,7 +142,7 @@ Likewise, code between the tags `%{OOoLilyPondOption3False%}` and `%{OOoLilyPond
 
 You can use both those pairs of tags in a template, but none of them can be used multiple times. 
 
-Here is a (simplified) example from a [demo template](https://raw.githubusercontent.com/openlilylib/LO-ly/Multiple_images/extension/templates/2.12/School%20Demo.ly). When *Option 3* is set to `##t`, this is what will be passed to LilyPond:
+Here is a (simplified) example from a [demo template](https://raw.githubusercontent.com/openlilylib/LO-ly/master/extension/templates/2.12/School%20Demo.ly). When *Option 3* is set to `##t`, this is what will be passed to LilyPond:
 
 
 <pre id="document"><b>\layout {
