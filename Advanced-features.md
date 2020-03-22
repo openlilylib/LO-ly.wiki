@@ -7,13 +7,13 @@ OLy has some more features that go beyond the basic use you have learned in the 
 Probably you are used to a particular text editor when working on LilyPond files. Of course you can use it for OLy templates as well.  
 The path to the template files can be found (and changed) in the configuration dialog. 
 
-![external editor](https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/template-path-01.png)
+![external editor](https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/template-path-02.gif)
 
 Here you can also specify where your text editor's executable file is located. You can use any text editor like Mousepad, Notepad etc., but if you don't yet know <a href="http://frescobaldi.org/">Frescobaldi</a>, you really should give it a try.
 
 Back in the main OLy window, another button might be useful: "Open as temp. file in Ext. Editor". It saves the <em>entire</em> snippet into a temporary <code>*.ly</code> file - not only the contents of the "Code" field, but including the other fields and the "invisible" parts between them. This file is opened in the external editor you've specified before. If you use an IDE like Frescobaldi, you can instantly preview your changes.
 
-![external editor](https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/external-editor-01.png)
+![external editor](https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/external-editor-02.gif)
 
 As soon as editing is finished, save your changes (without changing the file name). You can now close your external editor.
 
@@ -55,7 +55,7 @@ OLy inserts them and starts new paragraphs between them.
 Inserting "via Clipboard" combined with inserting paragraphs sometimes leads to wrong positioning of objects.
 * File format must be ["pdf to svg"](https://github.com/openlilylib/LO-ly/wiki/File-formats#pdf-to-svg) (recommended, additional software required for Windows) or "eps" (not usable in LibreOffice). (`lilypond-book-preamble.ly` only produces separate `eps` and `pdf` files.)
 
-<img src="https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/separate-images-checkbox-01.png">
+<img src="https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/separate-images-checkbox-02.gif">
 
 A checkbox in the OLy Editor window lets you choose whether you want your snippet to be inserted as separate images.  
 In the Config dialogue, you can specify a default setting which will be applied to new snippets.  
@@ -72,14 +72,14 @@ For better looking results, it can be helpful to use a paragraph style in LibreO
 * After compiling, OLy will search for all images belonging to the snippet (except for the one you selected) and erase them (as well as the line breaks between them). 
 * Then the currently selected image (i.e. the last remaining one) is replaced by the newly created images (with new line breaks in between). 
 
-<img src="https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/erase-siblings-03.png">
+<img src="https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/erase-siblings-04.gif">
 
 
 In <a id="selecting-images"> case </a> you only need a subset of the images belonging to your snippet, you can simply erase the ones you don't want to keep. But once your snippet gets re-compiled, all of the images will be back again.
 
 There is a better way to achieve this: Use the "from" and "to" fields to specify a first and a last image number, and OLy will only insert the images belonging to the specified range. 
 
-<img src="https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/from-to-01.png">
+<img src="https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/from-to-02.gif">
 
 To quickly find out the image number of an existing image, just select it and launch OLy. If it belongs to a multi-image snippet, you can read its file name in the title bar of the Editor window.  
 If, for example, the file name "OOoLilyPond-2.svg" is displayed, this is the 2nd image of your snippet.

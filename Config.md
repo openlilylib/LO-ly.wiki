@@ -2,14 +2,14 @@
 
 This dialogue window offers the settings to customize OLy to your needs.
 
-![config-default-01](https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/config-default-01.png)
+![config-default-01](https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/config-default-02.gif)
 
 ## Default values for Writer / for Impress and Draw
 
 Here you can set the default values for OLy.  
 There are independent settings for Writer and for Impress/Draw.
 
-![config-default-values-01](https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/config-default-values-01.png)
+![config-default-values-01](https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/config-default-values-02.gif)
 
 ### Template
 Choose the template that will be selected when creating a new OLy object. 

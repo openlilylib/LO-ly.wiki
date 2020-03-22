@@ -87,7 +87,7 @@ In the first edit field, specify the complete path to the executable file, wrapp
 `"C:\Portable\poppler-0.68.0\bin\pdftocairo.exe"`.  
 The checkbox should not be activated, the second edit field must be empty.
 
-<img src="https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/pdf2svg-windows-01.png">
+<img src="https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/pdf2svg-windows-02.gif">
 
 As above, OLy inserts the PDF file name including its path.  
 In my case ("Klaus" is my user name) the resulting command line is:  

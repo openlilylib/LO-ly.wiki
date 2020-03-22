@@ -15,13 +15,13 @@ Also don't worry if one message box says that LilyPond could not be executed. Ag
 
 Now you should see the OOoLilyPond Editor window.
 
-![Editor two-buttons](https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/editor-two-buttons-01.png)
+![Editor two-buttons](https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/editor-two-buttons-02.gif)
 
 First, let's open the configuration dialog by clicking the "Config" button at the bottom.
 
 A new window will pop up:
 
-![Config basic](https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/config-basic-01.png)
+![Config basic](https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/config-basic-02.gif)
 
 Of course, you need to have LilyPond installed on your system. In the "LilyPond Executable" field, you need to specify the executable file for LilyPond. On startup, OLy has tried to guess its correct (default) location. If that didn't work, you already got an error message. In that case, you will have to correct it manually.
 
@@ -48,7 +48,7 @@ After a few seconds, the editor window should disappear, and a newly created ima
 
 If you want to modify an existing OLy object, click on it to select it in Writer. Then, hit the "OLy" button.
 
-![editor object](https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/editor-object-01.png)
+![editor object](https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/editor-object-02.gif)
 
 The Editor window will show the code as it has been entered before. Here you can modify it, e.g. change some pitches (there's also no need to keep the comments) and click the "LilyPond" button again. OLy will generate a new image and replace the old one.
 
@@ -64,14 +64,14 @@ The concept of templates is to show you only relevant parts of a LilyPond file w
 
 Let's have a look at an example: The snippet you just created is based on the template <code>Default.ly</code>. The editor window and the template content look (more or less) like this:
 
-<a href="https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/oly-fields-01.png"><img class="aligncenter size-full wp-image-4673" src="https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/oly-fields-01.png" alt="oly-fields-01" width="509" height="439" /></a>
+<a href="https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/oly-fields-02.gif"><img class="aligncenter size-full wp-image-4673" src="https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/oly-fields-02.gif" alt="oly-fields-01" width="509" height="439" /></a>
 
-<img src="https://github.com/KlausBlum/OLy-resources/blob/master/images/oly-template-03.svg">
+<img src="https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/oly-template-04.svg">
 
-In the Editor window, there are five text fields: the big "Code" area on top, and four additional small fields named "Line Width", "Staff Size", "Custom 1" and "Custom 2" by default. They contain the template parts that are enclosed by <em>tags</em>, i.e. preceeded by <code>%{OOoLilyPond<strong>Code</strong>%}</code>, <code>%{OOoLilyPond<strong>LineWidth</strong>%}</code>, <code>%{OOoLilyPond<strong>StaffSize</strong>%}</code>, <code>%{OOoLilyPond<strong>Custom1</strong>%}</code> and <code>%{OOoLilyPond<strong>Custom2</strong>%}</code> respectively, each terminated by <code>%{OOoLilyPond<strong>End</strong>%}</code>.  
+In the Editor window, there are seven text fields: the big "Code" area on top, and six additional small fields named "Line Width", "Staff Size", "Custom 1", "Custom 2", "Custom 3" and "Custom 4" by default. They contain the template parts that are enclosed by <em>tags</em>, i.e. preceeded by <code>%{OOoLilyPond<strong>Code</strong>%}</code>, <code>%{OOoLilyPond<strong>LineWidth</strong>%}</code>, <code>%{OOoLilyPond<strong>StaffSize</strong>%}</code>, <code>%{OOoLilyPond<strong>Custom1</strong>%}</code>, <code>%{OOoLilyPond<strong>Custom2</strong>%}</code>, <code>%{OOoLilyPond<strong>Custom3</strong>%}</code> and <code>%{OOoLilyPond<strong>Custom4</strong>%}</code> respectively, each terminated by <code>%{OOoLilyPond<strong>End</strong>%}</code>.  
 (Those tags themselves are ignored by LilyPond because they are comments.)
 
-The last line changes the appearance of the editor window. It tells OLy to replace the "Custom 1" caption by "Transpose:". The comment (percent) sign at the beginning is necessary to keep the line invisible for LilyPond. As of version 0.5.12, OLy can use this mechanism to replace the caption of the _Line Width_, _Staff Size_, _Custom 1_ and _Custom 2_ Fields. Older OLy versions will simply ignore that.
+The last line changes the appearance of the editor window. It tells OLy to replace the "Custom 1" caption by "Transpose:". The comment (percent) sign at the beginning is necessary to keep the line invisible for LilyPond. As of version 0.5.12, OLy can use this mechanism to replace the caption of the _Line Width_, _Staff Size_, _Custom 1_, _Custom 2_, _Custom 3_ and _Custom 4_ Fields. Older OLy versions will simply ignore that.
 
 All remaining parts of the template stay "invisible" to the user and cannot be changed. Don't worry, you can modify existing templates and create your own.
 

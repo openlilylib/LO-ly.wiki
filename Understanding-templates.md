@@ -4,7 +4,7 @@ Templates are `*.ly` files that are located in OLy's template folder. You can vi
 
 ## Input fields
 
-As explained in the [tutorial](https://github.com/openlilylib/LO-ly/wiki/Tutorial#templates), each input field (Code, Line width, Staff size, Custom1, Custom2) has a corresponding pair of **tags** in the template:
+As explained in the [tutorial](https://github.com/openlilylib/LO-ly/wiki/Tutorial#templates), each input field (Code, Line width, Staff size, Custom1, Custom2, Custom3, Custom4) has a corresponding pair of **tags** in the template:
 
 <pre class="lilypond">
 %{OOoLilyPond<b>Code</b>%}  ........  %{OOoLilyPond<b>End</b>%}
@@ -12,6 +12,8 @@ As explained in the [tutorial](https://github.com/openlilylib/LO-ly/wiki/Tutoria
 #!OOoLilyPond<b>StaffSize</b>!#  ...  #!OOoLilyPond<b>End</b>!#
 %{OOoLilyPond<b>Custom1</b>%}  .....  %{OOoLilyPond<b>End</b>%}
 %{OOoLilyPond<b>Custom2</b>%}  .....  %{OOoLilyPond<b>End</b>%}
+%{OOoLilyPond<b>Custom3</b>%}  .....  %{OOoLilyPond<b>End</b>%}
+%{OOoLilyPond<b>Custom4</b>%}  .....  %{OOoLilyPond<b>End</b>%}
 </pre>
 
 Whatever is enclosed by such a pair of tags will be displayed and can be edited in the corresponding field of the OLy Editor window. 
@@ -46,9 +48,9 @@ Whatever is enclosed by such a pair of tags will be displayed and can be edited 
 
 When you hit the "LilyPond" button, OLy inserts the contents of the editor fields at their position in the template and saves all this to a file `OOoLilyPond.ly`. Then LilyPond is called to compile this file to an image which is then inserted into your document. 
 
-Of course, the "Code" section must be in use. All other tag pairs can be omitted if you don't need them. The example above does not use the "Custom2" tag pair. Then this field appears greyed out in the Editor window: 
+Of course, the "Code" section must be in use. All other tag pairs can be omitted if you don't need them. The example above does not use the "Custom2" to "Custom4" tag pairs. Then those field appear greyed out in the Editor window: 
 
-<a href="https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/oly-fields-01.png"><img class="aligncenter size-full wp-image-4673" src="https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/oly-fields-01.png" alt="oly-fields-01" width="509" height="439" /></a>
+<a href="https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/oly-fields-01.png"><img class="aligncenter size-full wp-image-4673" src="https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/oly-fields-02.gif" alt="oly-fields-01" width="509" height="439" /></a>
 
 **If you want to paste ordinary code from existing `*.ly`files** into OLy, use the template `Direct to LilyPond`. It only consists of a "Code" tag pair and contains no "invisible" parts at all. But please keep in mind that the resulting graphic should be **smaller than your paper size**.
 
@@ -80,7 +82,7 @@ You can have direct access to your template files by opening the template folder
 ## How to use tags
 
 When you create templates of your own, make sure you have a LilyPond file that compiles without errors. The part of your code that you want to be accessible through the big editor pane in the OLy window must be enclosed in the tag pair  
-<code>%{OOoLilyPond<b>Code</b>%}  ...  %{OOoLilyPond<b>End</b>%}</code>. If you want to use the small text fields, do the same with the `LineWidth`, `StaffSize`, `Custom1` and `Custom2` tag pairs. 
+<code>%{OOoLilyPond<b>Code</b>%}  ...  %{OOoLilyPond<b>End</b>%}</code>. If you want to use the small text fields, do the same with the `LineWidth`, `StaffSize`, `Custom1`, `Custom2`, `Custom3`  and `Custom4` tag pairs. 
 
 The tags themselves don't disturb your Ly file because they are **block comments**, that means anything between the character sequence `%{` and `%}` is ignored by LilyPond upon compilation.
 
@@ -94,13 +96,13 @@ Therefore, no matter if your templates use the <code><b>#!</b>OOoLilyPond...<b>!
 
 ## Input fields can be turned to checkboxes
 
-<img src="https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/custom-field-01.png">
+<img src="https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/custom-field-02.gif">
 
-The four input fields _Line Width_, _Staff Size_, _Custom 1_ and _Custom 2_ will change from text input fields to checkboxes if they are filled with a boolean value (`##t` or `##f`) AND if the current template intends to use a boolean value there. This can be helpful for usages like  
+The six input fields _Line Width_, _Staff Size_, _Custom 1_, _Custom 2_, _Custom 3_ and _Custom 4_ will change from text input fields to checkboxes if they are filled with a boolean value (`##t` or `##f`) AND if the current template intends to use a boolean value there. This can be helpful for usages like  
 `ragged-right = %{OOoLilyPondCustom2%}##t%{OOoLilyPondEnd%}`  
 which can now be treated like this:
 
-<img src="https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/custom-checkbox-03.png">
+<img src="https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/custom-checkbox-04.gif">
 
 As setting the staff size in LilyPond requires a scheme command, the *Staff Size* field uses scheme block comments `#!` and `!#`. Therefore, when turned into a checkbox, it also produces the scheme versions of boolean values: `#t` and `#f`.
 
@@ -109,19 +111,21 @@ As setting the staff size in LilyPond requires a scheme command, the *Staff Size
 ## Customizing captions for input fields
 
 
-<img src="https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/custom-fields-unlabeled-03.png"> 
+<img src="https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/custom-fields-unlabeled-04.gif"> 
 
 The captions of the four input fields can be customized inside the template using the new `OOoLilyPond...Label` command. For example, to change the "Custom 1" caption into "Transpose:", put the following line into the template code:  
 <code>% <b>%{OOoLilyPondCustom1Label%}</b>Transpose:<b>%{OOoLilyPondEnd%}</b></code>
 
-<img src="https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/custom-fields-labeled-02.png">
+<img src="https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/custom-fields-labeled-03.gif">
 
-Similar tag pairs also exist for the "LineWidth", "StaffSize" and "Custom2" fields:
+Similar tag pairs also exist for the "LineWidth", "StaffSize" and "Custom2" to "Custom4" fields:
 
 <pre class="lilypond">
 % <b>%{OOoLilyPondLineWidthLabel%}</b> ... <b>%{OOoLilyPondEnd%}</b>
 % <b>%{OOoLilyPondStaffSizeLabel%}</b> ... <b>%{OOoLilyPondEnd%}</b>
 % <b>%{OOoLilyPondCustom2Label%}</b> ..... <b>%{OOoLilyPondEnd%}</b>
+% <b>%{OOoLilyPondCustom3Label%}</b> ..... <b>%{OOoLilyPondEnd%}</b>
+% <b>%{OOoLilyPondCustom4Label%}</b> ..... <b>%{OOoLilyPondEnd%}</b>
 </pre>
 
 
@@ -133,16 +137,16 @@ Similar tag pairs also exist for the "LineWidth", "StaffSize" and "Custom2" fiel
 
 ## "Option" checkboxes
 
-<img src="https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/options-unlabeled-02.png">
+<img src="https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/options-unlabeled-03.gif">
 
-In addition to the input fields, there are four checkboxes that produce the boolean values `##t` or `##f`.
-Those values can "switch" sections of code on or off. For example, any code between the two tags `%{OOoLilyPondOption3True%}` and `%{OOoLilyPondEnd%}` will stay visible to LilyPond if *Option 3* is `##t`. It will be commented out using block comments `%{` and `%}` if *Option 3* is `##f`. Therefore it must not contain any further block comment signs.
+In addition to the input fields, there are four checkboxes that produce the boolean values `True` or `False`.
+Those values can "switch" sections of code on or off. For example, any code between the two tags `%{OOoLilyPondOption3True%}` and `%{OOoLilyPondEnd%}` will stay visible to LilyPond if *Option 3* is `True`. It will be commented out using block comments `%{` and `%}` if *Option 3* is `False`. Therefore it must not contain any further block comment signs.
 
-Likewise, code between the tags `%{OOoLilyPondOption3False%}` and `%{OOoLilyPondEnd%}` will stay visible to LilyPond if *Option 3* is `##f` and will be commented out if *Option 3* is `##t`.
+Likewise, code between the tags `%{OOoLilyPondOption3False%}` and `%{OOoLilyPondEnd%}` will stay visible to LilyPond if *Option 3* is `False` and will be commented out if *Option 3* is `True`.
 
 You can use both those pairs of tags in a template, but none of them can be used multiple times. 
 
-Here is a (simplified) example from a [demo template](https://raw.githubusercontent.com/openlilylib/LO-ly/master/extension/templates/2.12/School%20Demo.ly). When *Option 3* is set to `##t`, this is what will be passed to LilyPond:
+Here is a (simplified) example from a [demo template](https://raw.githubusercontent.com/openlilylib/LO-ly/master/extension/templates/2.12/School%20Demo.ly). When *Option 3* is set to `True`, this is what will be passed to LilyPond:
 
 
 <pre id="document"><b>\layout {
@@ -153,7 +157,7 @@ Here is a (simplified) example from a [demo template](https://raw.githubusercont
 <b>  }
 }</b></pre>
 
-With *Option 3* set to `##f`, you will get
+With *Option 3* set to `False`, you will get
 
 <pre id="document"><b>
 \layout {
@@ -175,7 +179,7 @@ The captions for option checkboxes can be customized in the same way as for the 
 
 Again, don't forget the comment sign `%` at the beginning of the line. 
 
-<img src="https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/options-labeled-02.png">
+<img src="https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/options-labeled-05.gif">
 
 A similar mechanism is used for providing a default value in the template:
 
@@ -195,20 +199,20 @@ Versions up to 0.5.12 don't know those new "Option" tags. They will ignore the t
 
 It's also possible to include a template inside the OLy object (the config dialogue offers you a checkbox to switch on this feature).
 
-<img src="https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/include-template-checkbox-01.png">
+<img src="https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/include-template-checkbox-02.gif">
 
 If you send your document to someone else, now you don't have to worry about missing templates.
 
 To save an included template as `*.ly` file again, click the "Edit" button at the template section of the OLy Editor window. The template editor opens and shows the content of the template. Here you can modify it and save it under the default name or a new name. 
 
-<img src="https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/template-included-01.png">
+<img src="https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/template-included-02.gif">
 
 Below the "Template" field, OLy will indicate if the template is found in a location other than the template folder, i.e. a subfolder or the containing LO document's folder or included in the OLy object.  
 There is also a hint if no template with the given name is found.
 
 If you have old templates that you don't actively use anymore, but which might still be needed for older documents, you can put them in an subfolder of your regular template folder. They won't be shown in the template list of the editor window, but OLy will still find them if an object needs them.
 
-<img src="https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/template-subfolder-01.png">
+<img src="https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/template-subfolder-02.gif">
 
 When an OLy object is opened for editing, OLy will look for a template with a matching name in the following order: 
 

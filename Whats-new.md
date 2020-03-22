@@ -49,7 +49,7 @@ When splitting a score into separate images, LilyPond cannot adjust spacing betw
 * After compiling, OLy will search for all images belonging to the snippet (except for the one you selected) and erase them (as well as the line breaks between them). 
 * Then the currently selected image (i.e. the last remaining one) is replaced by the newly created images (with new line breaks in between). 
 
-<img src="https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/erase-siblings-03.png">
+<img src="https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/erase-siblings-04.gif">
 
 In case you only need a subset of the images belonging to your snippet, you can simply erase the ones you don't want to keep. But once your snippet gets re-compiled, all of the images will be back again.
 
@@ -82,19 +82,19 @@ However, the *"insert as separate images (system-by-system)"* option cannot be u
 ## Include template in OLy object
 It's now possible to include a template inside the OLy object (the config dialogue offers you a checkbox to switch on this feature).
 
-<img src="https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/include-template-checkbox-01.png">
+<img src="https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/include-template-checkbox-02.gif">
 
 If you send your document to someone else, now you don't have to worry about missing templates.
 
 To save an included template as `*.ly` file again, click the "Edit" button at the template section of the OLy Editor window. The template editor opens and shows the content of the template. Here you can modify it and save it under the default name or a new name. 
 
-<img src="https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/template-included-01.png">
+<img src="https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/template-included-02.gif">
 
 Below the "Template" field, OLy will now indicate if the template is found in a location other than the template folder, i.e. a subfolder or the containing LO document's folder or included in the OLy object. There is also a hint if no template with the given name is found.
 
 If you have old templates that you don't actively use anymore, but which might still be needed for older documents, you can put them in an subfolder of your regular template folder. They won't be shown in the template list of the editor window, but OLy will still find them if an object needs them.
 
-<img src="https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/template-subfolder-01.png">
+<img src="https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/template-subfolder-02.gif">
 
 When an OLy object is opened for editing, OLy will look for a template with a matching name in the following order: 
 
@@ -167,15 +167,15 @@ The captions of the four input fields can be customized inside the template usin
 
 ## Input fields auto-change to checkboxes
 
-<img src="https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/custom-field-01.png">
+<img src="https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/custom-field-02.gif">
 
-The four input fields _Line Width_, _Staff Size_, _Custom 1_ and _Custom 2_ will change from text input fields to checkboxes if they are filled with a boolean value (`##t` or `##f`) AND if the current template intends to use a boolean value there. This can be helpful for usages like
+The six input fields _Line Width_, _Staff Size_, _Custom 1_ , _Custom 2_ , _Custom 3_ and _Custom 4_ will change from text input fields to checkboxes if they are filled with a boolean value (`##t` or `##f`) AND if the current template intends to use a boolean value there. This can be helpful for usages like
 
 `ragged-right = %{OOoLilyPondCustom2%}##t%{OOoLilyPondEnd%}`
 
 which can now be treated like this:
 
-<img src="https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/custom-checkbox-01.png">
+<img src="https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/custom-checkbox-04.gif">
 
 As setting the staff size in LilyPond requires a scheme command, the *Staff Size* field uses scheme block comments `#!` and `!#`. Therefore, when turned into a checkbox, it also produces the scheme versions of boolean values: `#t` and `#f`.
 
@@ -183,14 +183,14 @@ As setting the staff size in LilyPond requires a scheme command, the *Staff Size
 
 <img src="https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/options-unlabeled-02.png">
 
-In addition to the input fields, there are four checkboxes that produce the boolean values `##t` or `##f`.
-Those values can "switch" sections of code on or off. For example, any code between the two tags `%{OOoLilyPondOption3True%}` and `%{OOoLilyPondEnd%}` will stay visible to LilyPond if *Option 3* is `##t`. It will be commented out using block comments `%{` and `%}` if *Option 3* is `##f`. Therefore it must not contain any further block comment signs.
+In addition to the input fields, there are four checkboxes that produce the boolean values `True` or `False`.
+Those values can "switch" sections of code on or off. For example, any code between the two tags `%{OOoLilyPondOption3True%}` and `%{OOoLilyPondEnd%}` will stay visible to LilyPond if *Option 3* is `True`. It will be commented out using block comments `%{` and `%}` if *Option 3* is `False`. Therefore it must not contain any further block comment signs.
 
-Likewise, code between the tags `%{OOoLilyPondOption3False%}` and `%{OOoLilyPondEnd%}` will stay visible to LilyPond if *Option 3* is `##f` and will be commented out if *Option 3* is `##t`.
+Likewise, code between the tags `%{OOoLilyPondOption3False%}` and `%{OOoLilyPondEnd%}` will stay visible to LilyPond if *Option 3* is `False` and will be commented out if *Option 3* is `True`.
 
 You can use both those pairs of tags in a template, but none of them can be used multiple times. 
 
-Here is a (simplified) example from a [demo template](https://raw.githubusercontent.com/openlilylib/LO-ly/master/extension/templates/2.12/School%20Demo.ly). When *Option 3* is set to `##t`, this is what will be passed to LilyPond:
+Here is a (simplified) example from a [demo template](https://raw.githubusercontent.com/openlilylib/LO-ly/master/extension/templates/2.12/School%20Demo.ly). When *Option 3* is set to `True`, this is what will be passed to LilyPond:
 
 
 <pre id="document"><b>\layout {
@@ -201,7 +201,7 @@ Here is a (simplified) example from a [demo template](https://raw.githubusercont
 <b>  }
 }</b></pre>
 
-With *Option 3* set to `##f`, you will get
+With *Option 3* set to `False`, you will get
 
 <pre id="document"><b>
 \layout {
