@@ -23,7 +23,7 @@ re-imports the contents of the same file back into OLy's editor.
 
 ------
 
-![editor-right-01](https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/editor-right-01.png)
+![editor-right-01](https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/editor-right-02.gif)
 
 ### Template
 This dropdown box lets you choose a template on which your snippet will be based. 
@@ -71,7 +71,7 @@ In your office document, you should now see the musical snippet you've just crea
 ------
 
 
-![editor-left-01](https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/editor-left-01.png)
+![editor-left-01](https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/editor-left-02.gif)
 
 ## "Anchor" and "Wrap" options
 (only for Writer documents)

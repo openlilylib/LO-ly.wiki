@@ -5,7 +5,7 @@ Standard templates in OLy make use of <code>include "lilypond-book-preamble.ly"<
 That means, however, there's no automatic **cropping** (removing empty whitespace around the musical snippet).
 Those templates use the <em>Line Width</em> field for "paper" width, and a "paper" height must be specified as well:
 
-<img src="https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/image-height-01.png">
+<img src="https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/image-height-02.gif">
 
 After compiling, the resulting image will have <em>exactly</em> the intended dimensions:
 
@@ -22,6 +22,6 @@ The green dots turn into red cropping marks that can be dragged to a new positio
 When editing an existing OLy object, you won't always have to repeat the cropping procedure. In the main OLy window, you can choose to keep the object's current size and crop settings:
 
 
-<img src="https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/keep-size-01.png">
+<img src="https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/keep-size-02.gif">
 
 In the <em>Config</em> dialog, you can specify if you want this option to be turned on or off by default. There are independent settings for Writer and Impress/Draw.
