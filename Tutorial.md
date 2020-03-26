@@ -65,7 +65,7 @@ The concept of templates is to show you only relevant parts of a LilyPond file w
 Let's have a look at an example: The snippet you just created is based on the template <code>Default.ly</code>. The editor window and the template content look (more or less) like this:
 
 <a href="https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/oly-fields-02.gif"><img class="aligncenter size-full wp-image-4673" src="https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/oly-fields-02.gif" alt="oly-fields-01" width="509" height="439" /></a>  
-<img src="https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/oly-template-04.svg">
+<img src="https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/oly-template-05.svg">
 
 In the Editor window, there are seven text fields: the big "Code" area on top, and six additional small fields named "Line Width", "Staff Size", "Custom 1", "Custom 2", "Custom 3" and "Custom 4" by default. They contain the template parts that are enclosed by <em>tags</em>, i.e. preceeded by <code>%{OOoLilyPond<strong>Code</strong>%}</code>, <code>%{OOoLilyPond<strong>LineWidth</strong>%}</code>, <code>%{OOoLilyPond<strong>StaffSize</strong>%}</code>, <code>%{OOoLilyPond<strong>Custom1</strong>%}</code>, <code>%{OOoLilyPond<strong>Custom2</strong>%}</code>, <code>%{OOoLilyPond<strong>Custom3</strong>%}</code> and <code>%{OOoLilyPond<strong>Custom4</strong>%}</code> respectively, each terminated by <code>%{OOoLilyPond<strong>End</strong>%}</code>.  
 (Those tags themselves are ignored by LilyPond because they are comments.)
