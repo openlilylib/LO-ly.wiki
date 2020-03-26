@@ -76,7 +76,7 @@ All remaining parts of the template stay "invisible" to the user and cannot be c
 
 Below the code view, there is a dropdown field that lets you choose which template to use:
 
-<img src="https://github.com/KlausBlum/OLy-resources/blob/master/images/template-dropdown-02.png">
+<img src="https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/template-dropdown-03.gif">
 
 Now you can select another template, compile (i.e. hit the "LilyPond" button) and see what you'll get. Just make sure you select templates *without* `SVG` in their name (they should only be used if you've switched to a SVG format, see [Advanced features - Other graphic file formats](https://github.com/openlilylib/LO-ly/wiki/Advanced-features#other-graphic-file-formats).
 
