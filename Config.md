@@ -34,6 +34,8 @@ choose if this option in the OLy editor will be turned on or off by default.
 
 ### Include template in OLy object
 
+This setting is used for Writer *and* for Impress/Draw documents.
+
 <img src="https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/include-template-checkbox-02.gif">
 
 OLy can save the content of the current template file inside an OLy object. This feature is described here:  
