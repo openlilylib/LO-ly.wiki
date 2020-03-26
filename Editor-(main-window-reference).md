@@ -32,6 +32,10 @@ Changing the template will complete the editor with the default code from the ne
 
 (See [Templates](https://github.com/openlilylib/LO-ly/wiki/Tutorial#templates) for more information OLy's template-based concept.)
 
+If a template is found in a location other than the default template folder, this is indicated below the template dropdown box. This feature is described here:  
+[Understanding templates - Include template in OLy object](https://github.com/openlilylib/LO-ly/wiki/Understanding-templates#include-template-in-oly-object)
+
+
 ### "Edit" button
 Clicking this button opens a simple text editor that lets you modify the selected template or create a new one. Attention: Changes will affect every document on your system that uses this template, so be careful! 
 

@@ -2,14 +2,14 @@
 
 This dialogue window offers the settings to customize OLy to your needs.
 
-![config-default-01](https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/config-default-02.gif)
+![config-default-01](https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/config-default-03.gif)
 
 ## Default values for Writer / for Impress and Draw
 
 Here you can set the default values for OLy.  
 There are independent settings for Writer and for Impress/Draw.
 
-![config-default-values-01](https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/config-default-values-02.gif)
+![config-default-values-01](https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/config-default-values-03.gif)
 
 ### Template
 Choose the template that will be selected when creating a new OLy object. 
@@ -31,6 +31,13 @@ Only if you have an old version of OpenOffice (prior to 3.4.1) it might be neces
 ### Keep Size & Crop Settings
 
 choose if this option in the OLy editor will be turned on or off by default.
+
+### Include template in OLy object
+
+<img src="https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/include-template-checkbox-02.gif">
+
+OLy can save the content of the current template file inside an OLy object. This feature is described here:  
+[Understanding templates - Include template in OLy object](https://github.com/openlilylib/LO-ly/wiki/Understanding-templates#include-template-in-oly-object)
 
 ## Appearance
 

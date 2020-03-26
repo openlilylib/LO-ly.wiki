@@ -18,9 +18,15 @@ Versions 0.4.x and 0.5.x will simply ignore anything related to new features. Ho
 
 OLy 0.3.x is a really prehistoric version. There should be no reason not to update.
 
-# New features:
+# New features: 
 
 Here is a summary of all new features that come with OLy 1.0.0:
+
+## Two more "custom" input fields
+
+<img src="https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/custom-field-02.gif">
+
+In addition to the _Custom 1_ and _Custom 2_ input fields, there is a new  _Custom 3_ and _Custom 4_ input field. 
 
 ## Insert as separate images (system-by-system)
 If the snippet contains multiple lines, OLy can insert each of them as a separate image (like the system-by-system insertion mode does in lyLuaTEX). Between these images, OLy then starts new paragraphs.
@@ -181,7 +187,7 @@ As setting the staff size in LilyPond requires a scheme command, the *Staff Size
 
 ## "Option" checkboxes
 
-<img src="https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/options-unlabeled-02.png">
+<img src="https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/options-unlabeled-03.gif">
 
 In addition to the input fields, there are four checkboxes that produce the boolean values `True` or `False`.
 Those values can "switch" sections of code on or off. For example, any code between the two tags `%{OOoLilyPondOption3True%}` and `%{OOoLilyPondEnd%}` will stay visible to LilyPond if *Option 3* is `True`. It will be commented out using block comments `%{` and `%}` if *Option 3* is `False`. Therefore it must not contain any further block comment signs.
@@ -218,7 +224,7 @@ The captions for option checkboxes can be customized as described above:
 
 Again, don't forget the comment sign `%` at the beginning of the line. 
 
-<img src="https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/options-labeled-02.png">
+<img src="https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/options-labeled-05.gif">
 
 A similar mechanism is used for providing a default value in the template:
 
