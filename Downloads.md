@@ -3,7 +3,7 @@
 All downloads including release notes can also be found on the [Release page](https://github.com/openlilylib/LO-ly/releases).
 
 The **most recent version** is a pre-release (development version): 
-* [OOoLilyPond 0.5.12rc10](https://github.com/openlilylib/LO-ly/releases/download/0.5.12rc10/OOoLilyPond-0.5.12rc10.oxt)
+* [OOoLilyPond 0.5.12rc11](https://github.com/openlilylib/LO-ly/releases/download/0.5.12rc11/OOoLilyPond-0.5.12rc11.oxt)
 
 Once no further bugs appear, this version will be released as OOoLilyPond 1.0.0 as I now would consider it as stable.
 
@@ -31,6 +31,7 @@ Description see https://github.com/openlilylib/LO-ly/wiki/Development-versions-a
 
 ### Development
 
+* [OOoLilyPond 0.5.12rc11](https://github.com/openlilylib/LO-ly/releases/download/0.5.12rc11/OOoLilyPond-0.5.12rc11.oxt)
 * [OOoLilyPond 0.5.12rc10](https://github.com/openlilylib/LO-ly/releases/download/0.5.12rc10/OOoLilyPond-0.5.12rc10.oxt)
 * [OOoLilyPond 0.5.12rc9](https://github.com/openlilylib/LO-ly/releases/download/0.5.12rc9/OOoLilyPond-0.5.12rc9.oxt)
 * [OOoLilyPond 0.5.12rc8](https://github.com/openlilylib/LO-ly/releases/download/0.5.12rc8/OOoLilyPond-0.5.12rc8.oxt)
