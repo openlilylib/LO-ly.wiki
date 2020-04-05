@@ -83,8 +83,8 @@ Direct download: http://blog.alivate.com.au/wp-content/uploads/2018/10/poppler-0
 There is no installation, you just unpack its contents to a location of your choice (for example `C:\Portable\`).
 
 Back to the Config dialogue: 
-In the first edit field, specify the complete path to the executable file, wrapped in quotation marks (for example  
-`"C:\Portable\poppler-0.68.0\bin\pdftocairo.exe"`.  
+In the first edit field, specify the complete path to the executable file, wrapped in quotation marks, add a whitespace and the parameter `-svg` (for example  
+`"C:\Portable\poppler-0.68.0\bin\pdftocairo.exe" -svg`.  
 The checkbox should not be activated, the second edit field must be empty.
 
 <img src="https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/pdf2svg-windows-02.gif">
