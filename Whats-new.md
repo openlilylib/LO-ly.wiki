@@ -41,7 +41,7 @@ However, there are some requirements:
 * The "Insert images" method should be set to "Direct (LibreOffice)". Inserting "via Clipboard" combined with inserting paragraphs sometimes leads to wrong positioning of objects.
 * File format must be ["pdf to svg"](https://github.com/openlilylib/LO-ly/wiki/File-formats#pdf-to-svg) (recommended, additional software required for Windows) or "eps" (not usable in LibreOffice). (`lilypond-book-preamble.ly` only produces separate `eps` and `pdf` files.)
 
-<img src="https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/separate-images-checkbox-01.png">
+<img src="https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/separate-images-checkbox-02.gif">
 
 A checkbox in the OLy Editor window lets you choose whether you want your snippet to be inserted as separate images. In the Config dialogue, you can specify a default setting which will be applied to new snippets. (Oly will not change this setting for existing snippets by itself. However, you can also change it during batch processing.)
 
@@ -61,7 +61,7 @@ In case you only need a subset of the images belonging to your snippet, you can 
 
 There is a better way to achieve this: Use the "from" and "to" fields to specify a first and a last image number, and OLy will only insert the images belonging to the specified range. 
 
-<img src="https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/from-to-01.png">
+<img src="https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/from-to-02.gif">
 
 To quickly find out the image number of an existing image, just select it and launch OLy. If it belongs to a multi-image snippet, you can read its file name in the title bar of the Editor window. If, for example, the file name "OOoLilyPond-2.svg" is displayed, this is the 2nd image of your snippet.
 
@@ -160,13 +160,13 @@ The Batch button is only available in Writer documents. (Batch processing requir
 
 ## Customizing captions for input fields
 
-<img src="https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/custom-fields-unlabeled-03.png"> 
+<img src="https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/custom-fields-unlabeled-04.gif"> 
 
 The captions of the four input fields can be customized inside the template using the new `OOoLilyPond...Label` command. For example, to change the "Custom 1" caption into "Transpose:", put the following line into the template code: 
 
 `% %{OOoLilyPondCustom1Label%}Transpose:%{OOoLilyPondEnd%}`
 
-<img src="https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/custom-fields-labeled-02.png">
+<img src="https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/custom-fields-labeled-03.gif">
 
 * The comment sign `%` at the beginning of the line is necessary because otherwise the `Transpose:` string would be "visible" to LilyPond and certainly cause a compilation error. 
 * `OOoLilyPond` tags cannot be nested, so the above `OOoLilyPond...Label` command cannot be used inside another tag pair, e.g. the `OOoLilyPondCode` section.
