@@ -19,9 +19,9 @@ As soon as editing is finished, save your changes (without changing the file nam
 
 Back in OLy, hit the "Import from temp. file" button to load the updated file back into OLy. In the text fields you will recognize the changes you have applied. Hit the "LilyPond" button to insert the graphic into your document.
 
-A word of caution: Only changes to the <em>Code,</em> <em>Line Width</em>, <em>Staff Size</em>, <em>Custom 1</em> and <em>Custom 2</em> fields are recognized. Changes to the "invisible" parts of the template are ignored! If you intend to modify those sections as well, you need to create a new template.
+**A word of caution:** Only changes to the <em>Code,</em> <em>Line Width</em>, <em>Staff Size</em>, <em>Custom 1</em>, <em>Custom 2</em>, <em>Custom 3</em> and <em>Custom 4</em> fields are recognized. Changes to the "invisible" parts of the template are ignored! If you intend to modify those sections as well, you need to create a new template.
 
-A very last word of caution: If you use a template that is modified or created by yourself, and you share your Office document with other collaborators, you have to share your template as well. 
+A very last word of caution: If you use a template that is modified or created by yourself, and you **share your Office document with other collaborators**, you have to share your template as well. 
 As an alternative, you can also [include your template in the document](https://github.com/openlilylib/LO-ly/wiki/Understanding-templates#include-template-in-oly-object).
 
 ## Other graphic file formats
@@ -35,7 +35,7 @@ By default, OLy is pre-configured to produce PNG images, but there are more opti
 This wiki has a dedicated page for all graphic file formats that can be used with OLy. Here you can find a detailed comparison with the advantages and disadvantages of each format, as well as a description of additional preparations that might be required.  
 See [File formats](https://github.com/openlilylib/LO-ly/wiki/File-formats#file-formats). 
 
-If you don't mind installing a small piece of additional software, I would recommend to choose the **[PDF to SVG](https://github.com/openlilylib/LO-ly/wiki/File-formats#pdf-to-svg)** format.
+If you don't mind installing a small piece of additional software, **I would recommend to choose the [PDF to SVG](https://github.com/openlilylib/LO-ly/wiki/File-formats#pdf-to-svg) format**.
 
 ## Insert as separate images (system-by-system)
 
@@ -68,29 +68,29 @@ For better looking results, it can be helpful to use a paragraph style in LibreO
 
 <img src="https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/spacing-below-01.png">
 
-* To edit such a multi-image snippet, just select *one* of its images and launch OLy, perform your changes and click the LilyPond button as usual. 
+* **To edit such a multi-image snippet**, just select *one* of its images and launch OLy, perform your changes and click the LilyPond button as usual. 
 * After compiling, OLy will search for all images belonging to the snippet (except for the one you selected) and erase them (as well as the line breaks between them). 
 * Then the currently selected image (i.e. the last remaining one) is replaced by the newly created images (with new line breaks in between). 
 
 <img src="https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/erase-siblings-04.gif">
 
 
-In <a id="selecting-images"> case </a> you only need a subset of the images belonging to your snippet, you can simply erase the ones you don't want to keep. But once your snippet gets re-compiled, all of the images will be back again.
+**In <a id="selecting-images"> case </a> you only need a subset of the images** belonging to your snippet, you can simply erase the ones you don't want to keep. But once your snippet gets re-compiled, all of the images will be back again.
 
 There is a better way to achieve this: Use the "from" and "to" fields to specify a first and a last image number, and OLy will only insert the images belonging to the specified range. 
 
 <img src="https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/from-to-02.gif">
 
-To quickly find out the image number of an existing image, just select it and launch OLy. If it belongs to a multi-image snippet, you can read its file name in the title bar of the Editor window.  
+To quickly **find out the image number of an existing image**, just select it and launch OLy. If it belongs to a multi-image snippet, you can read its file name in the title bar of the Editor window.  
 If, for example, the file name "OOoLilyPond-2.svg" is displayed, this is the 2nd image of your snippet.
 
 <img src="https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/title-bar-03.png">
 
-How can OLy recognize which images belong to the same snippet?
+How can OLy recognize **which images belong to the same snippet**?
 Multi-image objects have a timestamp (date and time) indicating when the Ly file was compiled. Images with the same timestamp are assumed to belong to the same object. 
 
 Attention, there is a trap:  
-If you copy an image from a multi-image object, it still has the same timestamp as the "original". When you edit and compile it, only the "original" image that you copied will remain, the other images that belong to the original object will disappear.  
+**If you copy an image from a multi-image object**, it still has the same timestamp as the "original". When you edit and compile it, only the "original" image that you copied will remain, the other images that belong to the original object will disappear.  
 Don't worry: The "copy" you just compiled has got a new timestamp. You can now re-compile the remaining image from the "original" object to get the missing images back. Now both objects are complete again. 
 
 To avoid this problem, you can uncheck the _"insert as separate images"_ checkbox and re-compile your snippet before copying it. Afterwards, you can re-open and re-compile both snippets ("original" and "copy") using the _"insert as separate images"_ option again.
@@ -128,7 +128,7 @@ During batch compilation, ["anchor" and "wrap" settings](https://github.com/open
 
 <img src="https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/batch-right-04.png">
 
-If you activate the "Create backup" option, OLy will save a copy of your text document first.  
+If you activate the **"Create backup" option**, OLy will save a copy of your text document first.  
 This option only is available if the document has already been saved and thus already has a file name. 
 
 You will find this backup in the same folder with a timestamp added to the file name.  
@@ -152,5 +152,5 @@ The following settings will be applied as specified in the OLy [config dialogue]
 Regarding multi-image objects (using the "insert as separate images" option), only one of the corresponding images (the one with the lowest image number) is selected and recompiled.  
 During this process, all other images belonging to the same object will be erased and the compilation process will produce new images (see above).
 
-The Batch button is only available in Writer documents.  
+The Batch button is **only available in Writer documents**.  
 (Batch processing requires access to all graphic objects in the document. Unfortunately, in LibreOffice and OpenOffice only Writer documents have that feature, but it's not available in Draw or Impress.)
