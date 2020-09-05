@@ -2,7 +2,7 @@
 
 This dialogue window offers the settings to customize OLy to your needs.
 
-![config-default-01](https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/config-default-03.gif)
+![config-default-01](https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/config-default-04.gif)
 
 ## Default values for Writer / for Impress and Draw
 
@@ -62,7 +62,7 @@ Unfortunately, LibreOffice does not offer a dialogue to comfortably choose fonts
 
 ## Paths, executables etc.
 
-![config-paths-01](https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/config-paths-01.png)
+![config-paths-01](https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/config-paths-02.gif)
 
 ### Include statement(s)
 
@@ -134,7 +134,7 @@ Only if no image could be created at all, this will be indicated by an error mes
 
 ## Format
 
-![format-dropdown-01](https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/format-dropdown-01.png)
+![format-dropdown-01](https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/format-dropdown-02.gif)
 
 This dropdown box lets you choose which graphic file format OLy will use to insert musical snippets into your document.  
 There is a dedicated page for this subject: [File formats](https://github.com/openlilylib/LO-ly/wiki/File-formats#file-formats).

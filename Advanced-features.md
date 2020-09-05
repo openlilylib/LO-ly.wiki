@@ -7,7 +7,7 @@ OLy has some more features that go beyond the basic use you have learned in the 
 Probably you are used to a particular text editor when working on LilyPond files. Of course you can use it for OLy templates as well.  
 The path to the template files can be found (and changed) in the configuration dialog. 
 
-![external editor](https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/template-path-04.gif)
+![external editor](https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/template-path-05.gif)
 
 Here you can also specify where your text editor's executable file is located. You can use any text editor like Mousepad, Notepad etc., but if you don't yet know <a href="http://frescobaldi.org/">Frescobaldi</a>, you really should give it a try.
 
