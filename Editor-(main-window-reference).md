@@ -62,7 +62,9 @@ These four fields provide access to certain sections of the current template.
 The "**Default**" checkboxes below will get unmarked once you apply changes to those fields. Clicking on them brings back the default contents.
 
 ### "Ly Output" button
-Every time LilyPond is called, its command line output will be stored in a file. This button opens a dialogue that display the output from the last time LilyPond has been called. 
+Every time LilyPond is called, its command line output will be stored in a file. This button opens a dialogue that displays the output from the last time LilyPond has been called.  
+Here you can find any warnings or error messages that LilyPond has displayed.
+
 ### "Config" button
 This button opens the [Configuration dialogue](https://github.com/openlilylib/LO-ly/wiki/Config#configuration-dialogue). 
 ### "LilyPond" button
@@ -83,7 +85,7 @@ In your office document, you should now see the musical snippet you've just crea
 Here you can pre-configure how LibreOffice / OpenOffice will treat the resulting image inside your text document.  
 These options are the same as those you can apply to existing images inside the text.
 
-## Keep Size & Crop Settings
+## Keep size & crop settings
 
 If you are editing an existing OLy object, this option makes OLy remember its dimensions and settings for eventually cropped edges. The same settings will be re-applied to the image after editing. 
 

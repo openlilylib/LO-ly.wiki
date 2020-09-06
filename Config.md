@@ -12,7 +12,7 @@ There are independent settings for Writer and for Impress/Draw.
 ![config-default-values-01](https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/config-default-values-03.gif)
 
 ### Template
-Choose the template that will be selected when creating a new OLy object. 
+Choose the template that will be pre-selected when creating a new OLy object. 
 
 * ### Line Width
 * ### Staff Size
@@ -107,6 +107,19 @@ Here you can specify the executable file of an [external text editor](https://gi
 
 For **Windows**, the complete path must be given.   
 For **Linux** and **Mac**, the name of the executable file without path should be sufficient. 
+
+### Temporary file in document folder
+
+OLy always looks for include files in the folder of the containing LibreOffice document (so there is no need to put that folder into the include statement.)  
+However, an external editor cannot know the document's location and thus won't find any include files from there.
+
+Therefore this option allows to put the temporary file for the external editor into the same folder as the containing document (instead of the system's standard "temp" folder).  
+Then LilyPond finds all include files which are now in the same folder, and you can compile your snippet from within your external editor without problems.
+
+**Attention:** With this option selected, files whose names start with `OOoLilyPondTemp` are likely to be overwritten. 
+ 
+After successful compiling, `OOoLilyPondTemp.ly` and other files matching `OOoLilyPondTemp*.*` are erased. However, if OLy is aborted without hitting the "LilyPond" button, those temporary files can still be left in the document's folder. You can manually delete them, there is no need to keep them.
+
 
 ### External PDF to SVG conversion command
 
