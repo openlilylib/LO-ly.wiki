@@ -1,6 +1,6 @@
 # V. 1.0.0 - What's new
 
-| Announcement | 
+| ANNOUNCEMENT | 
 | :---: |
 | OOoLilyPond has moved to a new repository: |
 | **https://github.com/OOoLilyPond** |
