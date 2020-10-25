@@ -7,9 +7,11 @@ OLy has some more features that go beyond the basic use you have learned in the 
 Probably you are used to a particular text editor when working on LilyPond files. Of course you can use it for OLy templates as well.  
 The path to the template files can be found (and changed) in the configuration dialog. 
 
-![external editor](https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/template-path-04.gif)
+![external editor](https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/template-path-05.gif)
 
 Here you can also specify where your text editor's executable file is located. You can use any text editor like Mousepad, Notepad etc., but if you don't yet know <a href="http://frescobaldi.org/">Frescobaldi</a>, you really should give it a try.
+
+If your snippets use [Include files](https://github.com/openlilylib/LO-ly/wiki/Config#include-statements), it can be helpful to turn on the "[Temporary file in document folder](https://github.com/openlilylib/LO-ly/wiki/Config#temporary-file-in-document-folder)" option. 
 
 Back in the main OLy window, another button might be useful: "Open as temp. file in Ext. Editor". It saves the <em>entire</em> snippet into a temporary <code>*.ly</code> file - not only the contents of the "Code" field, but including the other fields and the "invisible" parts between them. This file is opened in the external editor you've specified before. If you use an IDE like Frescobaldi, you can instantly preview your changes.
 
@@ -22,7 +24,8 @@ Back in OLy, hit the "Import from temp. file" button to load the updated file ba
 **A word of caution:** Only changes to the <em>Code,</em> <em>Line Width</em>, <em>Staff Size</em>, <em>Custom 1</em>, <em>Custom 2</em>, <em>Custom 3</em> and <em>Custom 4</em> fields are recognized. Changes to the "invisible" parts of the template are ignored! If you intend to modify those sections as well, you need to create a new template.
 
 A very last word of caution: If you use a template that is modified or created by yourself, and you **share your Office document with other collaborators**, you have to share your template as well. 
-As an alternative, you can also [include your template in the document](https://github.com/openlilylib/LO-ly/wiki/Understanding-templates#include-template-in-oly-object).
+As an alternative, you can also [include your template in the document](https://github.com/openlilylib/LO-ly/wiki/Understanding-templates#include-template-in-oly-object).  
+Also, don't forget to share any [include files](https://github.com/openlilylib/LO-ly/wiki/Config#include-statements) used by your snippet.
 
 ## Other graphic file formats
 

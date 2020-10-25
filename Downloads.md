@@ -1,6 +1,10 @@
 # Downloads
 
-All downloads including release notes can also be found on the [Release page](https://github.com/openlilylib/LO-ly/releases).
+The installation files on this page are recommended for LibreOffice.
+
+For OpenOffice, there are special versions. 
+The only difference is the method of automatic toolbar creation during the installation of the extension (provided in `Addons.xcu`). The extension code in both files is the same.  
+All downloads including versions for OpenOffice and release notes can also be found on the [Release page](https://github.com/openlilylib/LO-ly/releases).
 
 ## Download the latest version:
 

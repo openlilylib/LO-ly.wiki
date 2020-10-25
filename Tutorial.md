@@ -21,7 +21,7 @@ First, let's open the configuration dialog by clicking the "Config" button at th
 
 A new window will pop up:
 
-![Config basic](https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/config-basic-03.gif)
+![Config basic](https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/config-basic-04.gif)
 
 Of course, you need to have LilyPond installed on your system. In the "LilyPond Executable" field, you need to specify the executable file for LilyPond. On startup, OLy has tried to guess its correct (default) location. If that didn't work, you already got an error message. In that case, you will have to correct it manually.
 
@@ -78,7 +78,7 @@ Below the code view, there is a dropdown field that lets you choose which templa
 
 <img src="https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/template-dropdown-03.gif">
 
-Now you can select another template, compile (i.e. hit the "LilyPond" button) and see what you'll get. Just make sure you select templates *without* `SVG` in their name (they should only be used if you've switched to a SVG format, see [Advanced features - Other graphic file formats](https://github.com/openlilylib/LO-ly/wiki/Advanced-features#other-graphic-file-formats).
+Now you can select another template, compile (i.e. hit the "LilyPond" button) and see what you'll get. Just make sure you select templates *without* `SVG` in their name (they should only be used if you've switched to a SVG format, see [Advanced features - Other graphic file formats](https://github.com/openlilylib/LO-ly/wiki/Advanced-features#other-graphic-file-formats).)
 
 Of course, different templates have different default code in their <em>Code</em> sections.
 When switching the template, the code field always will update to the corresponding default code - as long as you haven't made any edits yet. However, this will not happen automatically if you already made any changes. To have your current code replaced anyway, click the "Default Code" checkbox.

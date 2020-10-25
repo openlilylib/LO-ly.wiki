@@ -2,7 +2,7 @@
 
 This dialogue window offers the settings to customize OLy to your needs.
 
-![config-default-01](https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/config-default-03.gif)
+![config-default-01](https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/config-default-04.gif)
 
 ## Default values for Writer / for Impress and Draw
 
@@ -12,7 +12,7 @@ There are independent settings for Writer and for Impress/Draw.
 ![config-default-values-01](https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/config-default-values-03.gif)
 
 ### Template
-Choose the template that will be selected when creating a new OLy object. 
+Choose the template that will be pre-selected when creating a new OLy object. 
 
 * ### Line Width
 * ### Staff Size
@@ -62,7 +62,7 @@ Unfortunately, LibreOffice does not offer a dialogue to comfortably choose fonts
 
 ## Paths, executables etc.
 
-![config-paths-01](https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/config-paths-01.png)
+![config-paths-01](https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/config-paths-02.gif)
 
 ### Include statement(s)
 
@@ -108,6 +108,19 @@ Here you can specify the executable file of an [external text editor](https://gi
 For **Windows**, the complete path must be given.   
 For **Linux** and **Mac**, the name of the executable file without path should be sufficient. 
 
+### Temporary file in document folder
+
+OLy always looks for include files in the folder of the containing LibreOffice document (so there is no need to put that folder into the include statement.)  
+However, an external editor cannot know the document's location and thus won't find any include files from there.
+
+Therefore this option allows to put the temporary file for the external editor into the same folder as the containing document (instead of the system's standard "temp" folder).  
+Then LilyPond finds all include files which are now in the same folder, and you can compile your snippet from within your external editor without problems.
+
+**Attention:** With this option selected, files whose names start with `OOoLilyPondTemp` are likely to be overwritten. 
+ 
+After successful compiling, `OOoLilyPondTemp.ly` and other files matching `OOoLilyPondTemp*.*` are erased. However, if OLy is aborted without hitting the "LilyPond" button, those temporary files can still be left in the document's folder. You can manually delete them, there is no need to keep them.
+
+
 ### External PDF to SVG conversion command
 
 As of Version 0.5.11, OLy supports calling an external PDF-to-SVG conversion software. Its command line can be configured here.  
@@ -134,7 +147,7 @@ Only if no image could be created at all, this will be indicated by an error mes
 
 ## Format
 
-![format-dropdown-01](https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/format-dropdown-01.png)
+![format-dropdown-01](https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/format-dropdown-02.gif)
 
 This dropdown box lets you choose which graphic file format OLy will use to insert musical snippets into your document.  
 There is a dedicated page for this subject: [File formats](https://github.com/openlilylib/LO-ly/wiki/File-formats#file-formats).

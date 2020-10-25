@@ -1,5 +1,9 @@
 # V. 1.0.0 - What's new
 
+| New location | 
+| --- |
+| OOoLilyPond has moved to a new location: https://github.com/OOoLilyPond |
+
 ## Compatibility
 
 **Fully backward compatible. Promised.**
