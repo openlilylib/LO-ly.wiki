@@ -11,6 +11,12 @@
 
 # Development versions and experimental features
 
+| ANNOUNCEMENT | 
+| :---: |
+| OOoLilyPond has moved to a new repository: |
+| **https://github.com/OOoLilyPond** |
+| All past/present/future development can be found at the new location. The page you are viewing right here containes all development up to V. 1.0.1, but it will no longer be maintained. |
+
 * [OOoLilyPond 0.5.12rc8](https://github.com/openlilylib/LO-ly/releases/download/0.5.12rc8/OOoLilyPond-0.5.12rc8.oxt)
 
 The features described here will be available in the next regular release 1.0.0

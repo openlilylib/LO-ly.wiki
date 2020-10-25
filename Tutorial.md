@@ -1,5 +1,11 @@
 # Tutorial
 
+| ANNOUNCEMENT | 
+| :---: |
+| OOoLilyPond has moved to a new repository: |
+| **https://github.com/OOoLilyPond** |
+| All past/present/future development can be found at the new location. The page you are viewing right here containes all development up to V. 1.0.1, but it will no longer be maintained. |
+
 This page will guide you through your first steps with OLy.
 
 <h2>Launching for the first time</h2>

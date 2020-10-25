@@ -1,5 +1,11 @@
 # SVG: Adapting older templates
 
+| ANNOUNCEMENT | 
+| :---: |
+| OOoLilyPond has moved to a new repository: |
+| **https://github.com/OOoLilyPond** |
+| All past/present/future development can be found at the new location. The page you are viewing right here containes all development up to V. 1.0.1, but it will no longer be maintained. |
+
 If you have updated your templates during the installation of OLy 1.0.0 or later (with the "Restore templates" button) or this OLy version was the first you have ever installed, you can leave this page because there is nothing more to prepare.
 
 If your templates come from an OLy version starting with 0.5 and you did not yet prepare the templates with an `[SVG]` in their name, here is some more work for you.

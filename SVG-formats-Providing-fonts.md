@@ -1,5 +1,11 @@
 # SVG formats: Providing fonts
 
+| ANNOUNCEMENT | 
+| :---: |
+| OOoLilyPond has moved to a new repository: |
+| **https://github.com/OOoLilyPond** |
+| All past/present/future development can be found at the new location. The page you are viewing right here containes all development up to V. 1.0.1, but it will no longer be maintained. |
+
 When using the `svg` or `svg [-dcrop]` format instead of the `png` format, it could happen to you that LilyPond's default text fonts appear to be replaced by <a id=footnote1source>different fonts</a>[\*<sup>1</sup>](#footnote1): 
 
 <a href="http://lilypondblog.org/wp-content/uploads/2017/04/OLy02-Fonts-01.gif"><img src="http://lilypondblog.org/wp-content/uploads/2017/04/OLy02-Fonts-01-300x191.gif" alt="OLy02-Fonts-01" class="aligncenter size-medium wp-image-4762" width="300" height="191"></a>

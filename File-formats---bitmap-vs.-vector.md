@@ -1,5 +1,11 @@
 # File formats - bitmap vs. vector
 
+| ANNOUNCEMENT | 
+| :---: |
+| OOoLilyPond has moved to a new repository: |
+| **https://github.com/OOoLilyPond** |
+| All past/present/future development can be found at the new location. The page you are viewing right here containes all development up to V. 1.0.1, but it will no longer be maintained. |
+
 This page is an explanation of the general difference between bitmap formats (`.png`) and vector formats (`.pdf`, `.svg`, `.eps`) in OLy.
 
 OLy allows you to choose between different [file formats](https://github.com/openlilylib/LO-ly/wiki/File-formats#file-formats). What reasons are there to switch from PNG files to another format? 
