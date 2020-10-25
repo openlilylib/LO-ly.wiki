@@ -8,10 +8,11 @@ All downloads including versions for OpenOffice and release notes can also be fo
 
 ## Download the latest version:
 
-* [OOoLilyPond 1.0.0](https://github.com/openlilylib/LO-ly/releases/download/1.0.0/OOoLilyPond-1.0.0.oxt)
+* [OOoLilyPond 1.0.1](https://github.com/openlilylib/LO-ly/releases/download/1.0.1/OOoLilyPond-1.0.1.oxt)
 
 ### Older Releases
 
+* [OOoLilyPond 1.0.0](https://github.com/openlilylib/LO-ly/releases/download/1.0.0/OOoLilyPond-1.0.0.oxt)
 * [OOoLilyPond 0.5.11](https://github.com/openlilylib/LO-ly/releases/download/0.5.11/OOoLilyPond-0.5.11.oxt)
 * [OOoLilyPond 0.5.10](https://github.com/openlilylib/LO-ly/releases/download/0.5.10/OOoLilyPond-0.5.10.oxt)
 * [OOoLilyPond 0.5.9](https://github.com/openlilylib/LO-ly/releases/download/0.5.9/OOoLilyPond-0.5.9.oxt)
