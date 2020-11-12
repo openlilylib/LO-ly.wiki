@@ -4,7 +4,7 @@
 | :---: |
 | OOoLilyPond has moved to a new repository: |
 | **https://github.com/OOoLilyPond** |
-| All past/present/future development can be found at the new location. The page you are viewing right here containes all development up to V. 1.0.1, but it will no longer be maintained. |
+| All past/present/future development can be found at the new location. The page you are viewing right here contains all development up to V. 1.0.1, but it will no longer be maintained. |
 
 When using the `svg` or `svg [-dcrop]` format instead of the `png` format, it could happen to you that LilyPond's default text fonts appear to be replaced by <a id=footnote1source>different fonts</a>[\*<sup>1</sup>](#footnote1): 
 
