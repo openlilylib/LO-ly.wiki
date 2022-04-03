@@ -1,10 +1,11 @@
 # Advanced features
 
-| ANNOUNCEMENT | 
+| *ANNOUNCEMENT* | 
 | :---: |
-| OOoLilyPond has moved to a new repository: |
+| **OOoLilyPond has moved to a new repository:** |
 | **https://github.com/OOoLilyPond** |
-| All past/present/future development can be found at the new location. The page you are viewing right here contains all development up to V. 1.0.1, but it will no longer be maintained. |
+| **All past/present/future development can be found at the new location. The page you are viewing right here contains all development up to V. 1.0.1, but it will no longer be maintained.** |
+
 
 OLy has some more features that go beyond the basic use you have learned in the [tutorial](https://github.com/openlilylib/LO-ly/wiki/Tutorial#tutorial). 
 
