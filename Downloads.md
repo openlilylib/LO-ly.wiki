@@ -15,9 +15,21 @@ All downloads including versions for OpenOffice and release notes can also be fo
 
 ## Download the latest version:
 
+| *ANNOUNCEMENT* | 
+| :---: |
+| **OOoLilyPond has moved to a new repository:** |
+| **https://github.com/OOoLilyPond** |
+| **All past/present/future development can be found at the new location. The page you are viewing right here contains all development up to V. 1.0.1, but it will no longer be maintained.** |
+
 * [OOoLilyPond 1.0.1](https://github.com/openlilylib/LO-ly/releases/download/1.0.1/OOoLilyPond-1.0.1.oxt)
 
 ### Older Releases
+
+| *ANNOUNCEMENT* | 
+| :---: |
+| **OOoLilyPond has moved to a new repository:** |
+| **https://github.com/OOoLilyPond** |
+| **All past/present/future development can be found at the new location. The page you are viewing right here contains all development up to V. 1.0.1, but it will no longer be maintained.** |
 
 * [OOoLilyPond 1.0.0](https://github.com/openlilylib/LO-ly/releases/download/1.0.0/OOoLilyPond-1.0.0.oxt)
 * [OOoLilyPond 0.5.11](https://github.com/openlilylib/LO-ly/releases/download/0.5.11/OOoLilyPond-0.5.11.oxt)
@@ -35,6 +47,12 @@ All downloads including versions for OpenOffice and release notes can also be fo
 * [OOoLilyPond 0.4.0](https://sourceforge.net/projects/ooolilypond/files/ooolilypond/OOoLilyPond-0.4.0/OOoLilyPond-0.4.0.oxt/download "sourceforge.net")
 
 ### Development
+
+| *ANNOUNCEMENT* | 
+| :---: |
+| **OOoLilyPond has moved to a new repository:** |
+| **https://github.com/OOoLilyPond** |
+| **All past/present/future development can be found at the new location. The page you are viewing right here contains all development up to V. 1.0.1, but it will no longer be maintained.** |
 
 * [OOoLilyPond 0.5.12rc12](https://github.com/openlilylib/LO-ly/releases/download/0.5.12rc12/OOoLilyPond-0.5.12rc12.oxt)
 * [OOoLilyPond 0.5.12rc11](https://github.com/openlilylib/LO-ly/releases/download/0.5.12rc11/OOoLilyPond-0.5.12rc11.oxt)
